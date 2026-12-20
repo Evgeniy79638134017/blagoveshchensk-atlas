@@ -21,6 +21,9 @@ for(const page of pages){
  const how=find('HowTo');assert(how?.step[0].text.includes(expectedVisaYear)&&!how.step[0].text.includes('2027'),`${page}: visa HowTo`);assert(!how.estimatedCost,`${page}: stale HowTo cost`);
  for(const [key,amount] of Object.entries(fares))assert(new RegExp(`${key}:\\{label:'[^']+',cost:${amount}\\}`).test(html),`${page}: ${key} fare`);
  assert(html.includes('setView([50.266,127.535],13)')&&html.includes('map-fit-all'),`${page}: map zoom/control`);
+ const mapLead=html.match(/<section[^>]*id="map-s"[^>]*>[\s\S]*?<p class="section-lead" style="margin:0">([^<]+)/)?.[1];
+ const goLead=html.match(/<section[^>]*id="go"[^>]*>[\s\S]*?<p class="section-lead">([^<]+)/)?.[1];
+ assert(mapLead&&/крупный масштаб|closer zoom|放大市中心/.test(mapLead)&&goLead&&/5 595|5,595|5595/.test(goLead),`${page}: section leads`);
  assert(html.includes('>${i+1}</text>')&&!html.includes(">'+(i+1)+'</text>"),`${page}: story marker`);
  for(const link of ['/stati/medical-tourism-heihe.html','/stati/checklist-lechenie-zubov-v-heihe.html'])assert(html.includes(`href="${link}"`)&&fs.existsSync(path.join(base,link.slice(1))),`${page}: medical link ${link}`);
  assert.equal((html.match(/id="medical-tourism"/g)||[]).length,1,`${page}: medical section`);

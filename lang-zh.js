@@ -687,3 +687,5 @@ Object.assign(window.ZH, {
 });
 
 Object.assign(window.ZH, {"от 7 750 ₽*":"7,750 卢布起*","Точки рядом":"附近地点"});
+
+Object.assign(window.ZH,{"по расписанию":"按班次"});
