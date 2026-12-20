@@ -561,14 +561,7 @@ window.EN = {
   'Ошибка на сайте': `A mistake on the site`,
   'Цифра, дата или координата не сходятся — скажите, поправлю': `A figure, a date or a coordinate does not add up — tell me and I will fix it`,
   'Написать автору': `Write to the author`,
-  'Заявка уходит мне в Telegram. Отвечаю обычно в тот же день.': `The message goes straight to my Telegram. I usually reply the same day.`,
-  'Как вас зовут': `Your name`,
-  'Telegram, телефон или почта': `Telegram, phone or email`,
-  'Повод': `Topic`,
-  'Что важно сказать сразу': `What matters to say right away`,
   'Другое': `Something else`,
-  'Согласен на обработку данных на условиях <a href="privacy.html" target="_blank" rel="noopener">Политики</a>. Заявка идёт через сервисы за пределами России — подробности там же.': `I agree to my data being processed under the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. The message travels through services outside Russia — details are there too.`,
-  'Отправить <span>→</span>': `Send <span>→</span>`,
   'Сотрудничество': `Working together`,
   'Факты сверены и обновлены 31 августа 2026': `Facts checked and updated on 31 August 2026`,
 
@@ -765,4 +758,10 @@ Object.assign(window.EN,{
   "Перемещайте линию на каждой паре. Слева архивный снимок, справа — тот же объект в 2024 году. Ракурсы близкие, не всегда идентичные.": "Drag each slider. An archival view on the left, the same building in 2024 on the right. Viewpoints are close, not always identical.",
   "Китайский стоматолог с моделью зубов в современном кабинете": "Chinese dentist holding a dental model in a modern dental office",
   "ИИ-иллюстрация, не фотография конкретного врача или клиники.": "AI-generated illustration; not a photograph of a specific dentist or clinic."
+});
+
+Object.assign(window.EN, {
+  "Связь с автором": "Contact the author",
+  "Евгений Ищенко": "Evgeny Ishchenko",
+  "Политика обработки данных": "Data processing policy"
 });
