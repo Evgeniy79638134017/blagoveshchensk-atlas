@@ -729,3 +729,5 @@ Object.assign(window.EN, {
 });
 
 Object.assign(window.EN, {"от 7 750 ₽*":"from 7,750 ₽*","Точки рядом":"Nearby places"});
+
+Object.assign(window.EN,{"по расписанию":"scheduled"});
