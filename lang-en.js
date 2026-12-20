@@ -4,7 +4,7 @@
 window.EN = {
   "Афиша проверена 19.12.2026. Время — благовещенское. Расписание и билеты уточняйте у организаторов. Изображения — тематические ИИ-иллюстрации, не фотографии конкретных предстоящих событий.": "Listings checked 19 Dec 2026. Times are local. Check schedule and tickets with organisers. Images are themed AI illustrations, not photographs of the actual upcoming events.",
   '@title': `Blagoveshchensk: what to see, trips and a visit to Heihe — Amur Atlas guide`,
-  '@desc': `A local's guide to Blagoveshchensk: 23 map points, a trip planner with a budget, how to cross into China's Heihe visa-free, the cable car, seasons and prices. Verified facts, July 2026.`,
+  '@desc': `A local's guide to Blagoveshchensk: 24 map points, a trip planner with a budget, how to cross into China's Heihe visa-free, the cable car, seasons and prices. Verified facts, December 2026.`,
 
   /* --- ДИНАМИКА: панель маршрута, конструктор, события (служебное) --- */
   'Ваш маршрут на карте': `Your route on the map`,
@@ -194,7 +194,7 @@ window.EN = {
   'Благовещенск — 750 метров воды до китайского Хэйхэ, купеческий «Амурский Чикаго», кухня двух стран, космодром Восточный и городское кладбище динозавров. Соберём маршрут под ваши интересы, сезон и бюджет.': `Blagoveshchensk sits just 750 metres of water from China's Heihe: a merchant-era "Amur Chicago", the cuisine of two countries, the Vostochny Cosmodrome, and a dinosaur graveyard right inside town. Let's build a trip around your interests, season and budget.`,
   'Собрать маршрут <span>→</span>': `Plan a trip <span>→</span>`,
   'Открыть карту': `Open the map`,
-  '<b>23</b> точки на карте': `<b>23</b> points on the map`,
+  '<b>24</b> точки на карте': `<b>24</b> points on the map`,
   '<b>4</b> эпохи истории': `<b>4</b> eras of history`,
   '<b>2</b> страны на тарелке': `<b>2</b> countries on a plate`,
   'RU ↔ CN<span>Амур · граница</span>': `RU ↔ CN<span>Amur · border</span>`,
@@ -267,7 +267,7 @@ window.EN = {
   'Городское «кладбище динозавров» и старты ракет в 180 км — прошлое и будущее Приамурья рядом.': `A city dinosaur graveyard and rocket launches 180 km away — the Amur region's past and future side by side.`,
 
   /* карта — фильтры и панель */
-  'Все 23': `All 23`,
+  'Все 24': `All 24`,
   '<span class="dot" style="background:var(--c-nat)"></span>Природа': `<span class="dot" style="background:var(--c-nat)"></span>Nature`,
   '<span class="dot" style="background:var(--c-sea)"></span>Река': `<span class="dot" style="background:var(--c-sea)"></span>River`,
   '<span class="dot" style="background:var(--c-his)"></span>История': `<span class="dot" style="background:var(--c-his)"></span>History`,
@@ -275,7 +275,7 @@ window.EN = {
   '<span class="dot" style="background:var(--c-spa)"></span>Отдых': `<span class="dot" style="background:var(--c-spa)"></span>Leisure`,
   '<span class="dot" style="background:var(--c-city)"></span>Город': `<span class="dot" style="background:var(--c-city)"></span>City`,
   'Точки по категориям': `Points by category`,
-  'Из чего складываются 23 места': `What the 23 spots break down into`,
+  'Из чего складываются 24 места': `What the 24 spots break down into`,
 
   /* события — вкладки */
   'афиша сезона': `this season's lineup`,
@@ -707,7 +707,7 @@ Object.assign(window.EN, {
   "Сроки запуска уже переносили. По сообщению Росгранстроя от 15 декабря 2026 года продолжается строительство пункта пропуска. Объявления о начале пассажирского сообщения и официального тарифа нет. Не планируйте поездку на канатке до официального открытия.": "The opening date has slipped before. On 15 December 2026 Rosgranstroy reported checkpoint construction. No passenger opening or official fare has been confirmed. Do not plan a cable-car trip until the official opening.",
   "Пока доступны автобусы через постоянный мост и сезонное речное сообщение при наличии рейсов — смотрите <a href=\"#heihe\">варианты переправы и бюджет</a>.": "For now use the permanent bridge buses or seasonal river transport subject to availability — see <a href=\"#heihe\">crossing options and budget</a>.",
   "Переправы и языковые версии обновлены 20 декабря 2026": "Crossing guidance and language versions updated on 20 December 2026",
-  "Показать все 23 точки": "Show all 23 places",
+  "Показать все 24 точки": "Show all 24 places",
   "Точки рядом": "Nearby places",
   "Объединённые метки: число показывает количество мест. При увеличении они раскрываются.": "Grouped markers: the number shows how many places are nearby. Zoom in to expand them.",
   "Кликайте на маркеры — описание и фото. В центре крупный масштаб; фильтруйте категории или покажите все точки города.": "Click markers for descriptions and photos. The city centre is shown at a closer zoom; filter by category or show all places.",
@@ -758,6 +758,114 @@ Object.assign(window.EN,{
   "Перемещайте линию на каждой паре. Слева архивный снимок, справа — тот же объект в 2024 году. Ракурсы близкие, не всегда идентичные.": "Drag each slider. An archival view on the left, the same building in 2024 on the right. Viewpoints are close, not always identical.",
   "Китайский стоматолог с моделью зубов в современном кабинете": "Chinese dentist holding a dental model in a modern dental office",
   "ИИ-иллюстрация, не фотография конкретного врача или клиники.": "AI-generated illustration; not a photograph of a specific dentist or clinic."
+});
+
+/* history comparison translations v2 */
+Object.assign(window.EN, {
+  "Ещё девять исторических зданий": "Nine more historical buildings",
+  "Гид обновлён в 2026 году. Нажмите на название или плюс, чтобы открыть сравнение. Передвигайте линию: слева архив, справа современный вид. Ракурсы близкие, но не всегда одинаковые.": "Guide updated in 2026. Select a building or the plus sign to open its comparison. Drag the divider: archival view on the left, modern view on the right. Camera angles are close but not always identical.",
+  "Архив": "Archive",
+  "Современный вид": "Modern view",
+  "Архив: Амурский областной краеведческий музей. Современная фотография: Амур.инфо, <a href=\"https://amur.info/2024/01/05/blagoveshhensk-togda-i-sejchas-fotoreportazh-s-istoricheskih-mest-goroda/\" target=\"_blank\" rel=\"noopener noreferrer\">репортаж от 05.01.2024</a>.": "Archive: Amur Regional Museum of Local Lore. Modern photograph: Amur.info, <a href=\"https://amur.info/2024/01/05/blagoveshhensk-togda-i-sejchas-fotoreportazh-s-istoricheskih-mest-goroda/\" target=\"_blank\" rel=\"noopener noreferrer\">report published 5 January 2024</a>.",
+  "Железнодорожный вокзал": "Railway station",
+  "Ул. Станционная, 70 · здание 1915 года. Центральный шатёр и арочные окна узнаются и на архивном снимке.": "70 Stantsionnaya St · the building dates to 1915. Its central roof and arched windows are recognisable in the archival photograph.",
+  "Железнодорожный вокзал — архивная фотография": "Railway station — archival photograph",
+  "Железнодорожный вокзал — современная фотография из репортажа 2024 года": "Railway station — modern photograph from the 2024 report",
+  "Сравнение: Железнодорожный вокзал, архив и современный вид": "Compare Railway station, archive and modern view",
+  "Торговые ряды «Мавритания»": "Mauritania market arcades",
+  "Ул. Богдана Хмельницкого, 2 · построены в 1907 году. Готические щипцы сохранились. Здесь размещается институт ДВО РАН.": "2 Bogdana Khmelnitskogo St · built in 1907. The Gothic-style gables survive; the building houses a research institute of the Far Eastern Branch of the Russian Academy of Sciences.",
+  "Торговые ряды «Мавритания» — архивная фотография": "Mauritania market arcades — archival photograph",
+  "Торговые ряды «Мавритания» — современная фотография из репортажа 2024 года": "Mauritania market arcades — modern photograph from the 2024 report",
+  "Сравнение: Торговые ряды «Мавритания», архив и современный вид": "Compare Mauritania market arcades, archive and modern view",
+  "Бывший окружной суд": "Former district court",
+  "Ул. Зейская, 239 · конец XIX — начало XX века. С 1909 года здесь находился окружной суд.": "239 Zeyskaya St · late 19th to early 20th century. From 1909 the building housed the district court.",
+  "Бывший окружной суд — архивная фотография": "Former district court — archival photograph",
+  "Бывший окружной суд — современная фотография из репортажа 2024 года": "Former district court — modern photograph from the 2024 report",
+  "Сравнение: Бывший окружной суд, архив и современный вид": "Compare Former district court, archive and modern view",
+  "Торговый дом Чурина": "Churin trading house",
+  "Ул. Святителя Иннокентия, 4 · бывший торговый дом «И. Я. Чурин и Ко». Сейчас здесь центр эстетического воспитания детей имени В. В. Белоглазова; фасад легко узнать по куполам.": "4 Svyatitelya Innokentiya St · former I. Ya. Churin & Co. trading house. It now houses the V. V. Beloglazov children’s arts education centre; its domes remain recognisable.",
+  "Торговый дом Чурина — архивная фотография": "Churin trading house — archival photograph",
+  "Торговый дом Чурина — современная фотография из репортажа 2024 года": "Churin trading house — modern photograph from the 2024 report",
+  "Сравнение: Торговый дом Чурина, архив и современный вид": "Compare Churin trading house, archive and modern view",
+  "Мужская гимназия": "Former boys’ gymnasium",
+  "Ул. Ленина, 104 · каменное здание начали строить в 1909 году. После пожара 1961–1962 годов надстроили четвёртый этаж. Сейчас здесь педагогический университет.": "104 Lenina St · construction of the masonry building began in 1909. A fourth floor was added after the fire of 1961–1962. It now houses the pedagogical university.",
+  "Мужская гимназия — архивная фотография": "Former boys’ gymnasium — archival photograph",
+  "Мужская гимназия — современная фотография из репортажа 2024 года": "Former boys’ gymnasium — modern photograph from the 2024 report",
+  "Сравнение: Мужская гимназия, архив и современный вид": "Compare Former boys’ gymnasium, archive and modern view",
+  "Дом купца Ларина": "Merchant Larin’s house",
+  "Ул. Ленина, 133 · дом построен в 1890-е годы. Позже появился третий этаж и пристройка. Теперь в здании городская администрация.": "133 Lenina St · the house was built in the 1890s. A third floor and an extension were added later. It now houses the city administration.",
+  "Дом купца Ларина — архивная фотография": "Merchant Larin’s house — archival photograph",
+  "Дом купца Ларина — современная фотография из репортажа 2024 года": "Merchant Larin’s house — modern photograph from the 2024 report",
+  "Сравнение: Дом купца Ларина, архив и современный вид": "Compare Merchant Larin’s house, archive and modern view",
+  "Алексеевская женская гимназия": "Alexeyevskaya girls’ gymnasium",
+  "Ул. Горького, 153 · здание построено в 1910–1911 годах. Сейчас здесь Алексеевская гимназия; его характерный фасад сохранился.": "153 Gorkogo St · built in 1910–1911. The Alexeyevskaya Gymnasium occupies the building today; its distinctive facade survives.",
+  "Алексеевская женская гимназия — архивная фотография": "Alexeyevskaya girls’ gymnasium — archival photograph",
+  "Алексеевская женская гимназия — современная фотография из репортажа 2024 года": "Alexeyevskaya girls’ gymnasium — modern photograph from the 2024 report",
+  "Сравнение: Алексеевская женская гимназия, архив и современный вид": "Compare Alexeyevskaya girls’ gymnasium, archive and modern view",
+  "Училище памяти войны 1812 года": "School commemorating the War of 1812",
+  "Ул. Горького, 231 · до революции здесь было училище памяти Отечественной войны 1812 года. В здании разместился факультет БГПУ.": "231 Gorkogo St · before the revolution this was a school commemorating the Patriotic War of 1812. The building later became a faculty of the pedagogical university.",
+  "Училище памяти войны 1812 года — архивная фотография": "School commemorating the War of 1812 — archival photograph",
+  "Училище памяти войны 1812 года — современная фотография из репортажа 2024 года": "School commemorating the War of 1812 — modern photograph from the 2024 report",
+  "Сравнение: Училище памяти войны 1812 года, архив и современный вид": "Compare School commemorating the War of 1812, archive and modern view",
+  "Духовная семинария": "Former theological seminary",
+  "Ул. Политехническая, 86, корп. 2 · семинария открылась в 1885 году. Теперь здесь Дальневосточный государственный аграрный университет.": "86 Politekhnicheskaya St, building 2 · the seminary opened in 1885. It now houses the Far Eastern State Agrarian University.",
+  "Духовная семинария — архивная фотография": "Former theological seminary — archival photograph",
+  "Духовная семинария — современная фотография из репортажа 2024 года": "Former theological seminary — modern photograph from the 2024 report",
+  "Сравнение: Духовная семинария, архив и современный вид": "Compare Former theological seminary, archive and modern view"
+});
+/* end history comparison translations v2 */
+
+/* Fact thumbnail alt translations */
+Object.assign(window.EN, {
+  "Амур и Хэйхэ с набережной Благовещенска": "The Amur and Heihe seen from the Blagoveshchensk embankment",
+  "ИИ-иллюстрация: автомобиль с правым рулём": "AI illustration: right-hand-drive car",
+  "ИИ-иллюстрация: образ челночного торговца, не фото памятника": "AI illustration of a shuttle trader, not a photograph of the monument",
+  "Солнечная улица Хэйхэ с гостиницей": "Sunlit street in Heihe with a hotel",
+  "Скульптура пса Дружка на набережной Благовещенска": "Druzhok the dog sculpture on the Blagoveshchensk embankment",
+  "Триумфальная арка Благовещенска": "Triumphal Arch of Blagoveshchensk",
+  "Проектная визуализация канатной дороги через Амур": "Design rendering of the cross-Amur cable car",
+  "ИИ-иллюстрация: русская балалайка и китайская пипа, не фото памятника": "AI illustration of a Russian balalaika and a Chinese pipa, not a monument photograph",
+  "ИИ-иллюстрация: китайский стоматолог в современном кабинете": "AI illustration: Chinese dentist in a modern dental office",
+  "ИИ-иллюстрация: блюдо китайской кухни гобаожоу": "AI illustration: Chinese guobaorou dish",
+  "Триумфальная арка на архивной фотографии 1904 года, исторический контекст": "The Triumphal Arch in an archival 1904 photograph, historical context",
+  "Светомузыкальный фонтан на площади Ленина": "Musical light fountain on Lenin Square",
+  "Солнечный летний день у Триумфальной арки Благовещенска": "Sunny summer day by the Triumphal Arch in Blagoveshchensk",
+  "ИИ-иллюстрация: смартфон с помощником в музее": "AI illustration: a smartphone with an assistant in a museum"
+});
+
+Object.assign(window.EN,{
+  "Сердце города после реконструкции: пешеходный светомузыкальный фонтан (~3 000 м², летний сезон), 75-метровый флагшток, прогулочная зона и культурные пространства «Трибуна Холл». Динопарк и Дом российско-китайской дружбы отмечены отдельно.": "The rebuilt city centre: a walk-through musical light fountain (around 3,000 m², summer), a 75-metre flagpole, promenade and Tribuna Hall cultural spaces. The dinosaur park and friendship house are marked separately.",
+  "Сердце города после реконструкции: пешеходный светомузыкальный фонтан (~3 000 м², летний сезон), 75-метровый флагшток, прогулочная зона и культурные пространства «Трибуна Холл». Динопарк и Дом российско-китайской дружбы отмечены отдельно. ↗": "The rebuilt city centre: a walk-through musical light fountain (around 3,000 m², summer), a 75-metre flagpole, promenade and Tribuna Hall cultural spaces. The dinosaur park and friendship house are marked separately. ↗",
+  "Метка ориентировочная: вход в холм «Трибуна Холл», уточняйте по адресу.": "Marker is approximate: entrance at Tribuna Hall hillside; confirm at the address.",
+  "Метка ориентировочная: вход в холм «Трибуна Холл», уточняйте по адресу. ↗": "Marker is approximate: entrance at Tribuna Hall hillside; confirm at the address. ↗",
+  "Амурский динопарк": "Amur Dinosaur Park",
+  "Амурский динопарк ↗": "Amur Dinosaur Park ↗",
+  "Двухэтажный интерактивный музей открылся 6 июня 2026 года на набережной у площади Ленина. Более 20 фигур древних животных, в том числе 10-метровый амурозавр, находки Приамурья, интерактивные экспонаты и цифровой гид.": "This two-floor interactive museum opened on 6 June 2026 near Lenin Square on the embankment. Over 20 prehistoric animal figures, including a ten-metre Amurosaurus, regional fossil finds, interactive exhibits and a digital guide.",
+  "Двухэтажный интерактивный музей открылся 6 июня 2026 года на набережной у площади Ленина. Более 20 фигур древних животных, в том числе 10-метровый амурозавр, находки Приамурья, интерактивные экспонаты и цифровой гид. ↗": "This two-floor interactive museum opened on 6 June 2026 near Lenin Square on the embankment. Over 20 prehistoric animal figures, including a ten-metre Amurosaurus, regional fossil finds, interactive exhibits and a digital guide. ↗",
+  "Площадь Ленина, 14, корп. 27": "Lenin Square 14, building 27",
+  "Площадь Ленина, 14, корп. 27 ↗": "Lenin Square 14, building 27 ↗",
+  "ИИ-иллюстрация: экспозиция динозавров в интерактивном музее, не фотография Амурского динопарка": "AI illustration of a dinosaur museum exhibit, not a photograph of Amur Dinosaur Park",
+  "ИИ-иллюстрация: экспозиция динозавров в интерактивном музее, не фотография Амурского динопарка ↗": "AI illustration of a dinosaur museum exhibit, not a photograph of Amur Dinosaur Park ↗",
+  "Билеты и фотографии": "Tickets and photos",
+  "Билеты и фотографии ↗": "Tickets and photos ↗",
+  "ИИ-иллюстрация · реальные фото открытия: Порт Амур": "AI illustration · real opening photos: Port Amur",
+  "ИИ-иллюстрация · реальные фото открытия: Порт Амур ↗": "AI illustration · real opening photos: Port Amur ↗",
+  "Интерактивная экспозиция древних животных и находок Приамурья у площади Ленина.": "Interactive prehistoric animals and regional fossil exhibits near Lenin Square.",
+  "Интерактивная экспозиция древних животных и находок Приамурья у площади Ленина. ↗": "Interactive prehistoric animals and regional fossil exhibits near Lenin Square. ↗",
+  "Дом российско-китайской дружбы": "Russia–China Friendship House",
+  "Дом российско-китайской дружбы ↗": "Russia–China Friendship House ↗",
+  "Интерактивный выставочный центр на «Золотой миле», открытый в октябре 2025 года: восемь залов о культуре и традициях России и Китая, мультимедийные выставки и проекционное шоу.": "Opened in October 2025 on the Golden Mile: eight interactive galleries on Russian and Chinese cultures and traditions, multimedia exhibits and a projection show.",
+  "Интерактивный выставочный центр на «Золотой миле», открытый в октябре 2025 года: восемь залов о культуре и традициях России и Китая, мультимедийные выставки и проекционное шоу. ↗": "Opened in October 2025 on the Golden Mile: eight interactive galleries on Russian and Chinese cultures and traditions, multimedia exhibits and a projection show. ↗",
+  "Набережная, «Золотая миля», площадь Ленина": "Golden Mile embankment, Lenin Square",
+  "Набережная, «Золотая миля», площадь Ленина ↗": "Golden Mile embankment, Lenin Square ↗",
+  "Дом российско-китайской дружбы, Благовещенск, январь 2026 года": "Russia–China Friendship House, Blagoveshchensk, January 2026",
+  "Дом российско-китайской дружбы, Благовещенск, январь 2026 года ↗": "Russia–China Friendship House, Blagoveshchensk, January 2026 ↗",
+  "Официальный сайт и посещение": "Official website and visits",
+  "Официальный сайт и посещение ↗": "Official website and visits ↗",
+  "Фото: SmallSonMarex, Wikimedia Commons (CC0)": "Photo: SmallSonMarex, Wikimedia Commons (CC0)",
+  "Фото: SmallSonMarex, Wikimedia Commons (CC0) ↗": "Photo: SmallSonMarex, Wikimedia Commons (CC0) ↗",
+  "Восемь залов о культурах и традициях России и Китая.": "Eight galleries on Russian and Chinese cultures and traditions.",
+  "Восемь залов о культурах и традициях России и Китая. ↗": "Eight galleries on Russian and Chinese cultures and traditions. ↗"
 });
 
 Object.assign(window.EN, {
