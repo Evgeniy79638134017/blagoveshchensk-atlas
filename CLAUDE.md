@@ -286,3 +286,8 @@ CARTO закрыл доступ к своим базовым картам без
 ## GitHub workflow (20.12.2026)
 
 Use the existing signed-in session in the ChatGPT in-app browser for the repository https://github.com/Evgeniy79638134017/blagoveshchensk-atlas. The owner has authorized ongoing site updates; do not ask again while this session is active. Do not collect or store passwords, access tokens or browser session cookies. Use a branch and pull request, verify consistency checks and the published site; if authorization expires, use the normal GitHub sign-in flow.
+
+
+## Language navigation (20.12.2026)
+
+All three homepage URLs (/, /en/, /cn/) must be linked directly in the top navigation using visible RU, EN, 中文 labels. Never revert to a cycling RU/EN button. The URL determines the language, not localStorage; the current language has aria-current="page". Preserve this in build/build-lang.js and run node build/check-consistency.js before deployment.

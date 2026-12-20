@@ -1036,7 +1036,6 @@ window.SITE_CONFIG = {
 <script>
 /* тема до первой отрисовки, чтобы не мигало белым */
 (function(){try{var t=localStorage.getItem('atlas-theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();
-(function(){if(window.ATLAS_STATIC)return;try{var l=localStorage.getItem('atlas-lang');document.documentElement.setAttribute('lang', l==='en'?'en':'ru');}catch(e){}})();
 </script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -1122,9 +1121,8 @@ img{max-width:100%;display:block}
 .nav-links{display:flex;align-items:center;gap:24px}
 .nav-link{font-size:14px;font-weight:500;color:var(--ink-2);transition:color .2s;white-space:nowrap}
 
-.lang-btn{font-family:var(--disp);font-size:13px;font-weight:700;letter-spacing:.5px;height:38px;padding:0 13px;border-radius:99px;border:1px solid var(--line-2);background:var(--surf);color:var(--ink-2);cursor:pointer;transition:border-color .2s,color .2s,transform .2s;flex-shrink:0}
-
-.lang-btn b{color:var(--teal-deep)}
+.language-switch{display:inline-flex;align-items:center;gap:2px;padding:2px;border:1px solid var(--line-2);border-radius:99px;background:var(--surf);white-space:nowrap;flex-shrink:0;font-family:var(--sans);font-size:13px;font-weight:600;height:38px}.language-switch a{display:inline-flex;align-items:center;justify-content:center;min-width:31px;padding:0 7px;height:32px;border-radius:99px;color:var(--ink-2);text-decoration:none;transition:background .2s,color .2s}.language-switch a[aria-current="page"]{background:var(--teal-deep);color:var(--surf);font-weight:700}.language-switch a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+@media(max-width:600px){.nav{padding:10px 12px;gap:8px}.nav .brand{font-size:14px}.nav-links{gap:8px}.nav .nav-cta{display:none}.language-switch a{min-width:29px;padding:0 5px}.nav .theme-btn{width:34px;height:34px}}
 .theme-btn{width:38px;height:38px;border-radius:50%;border:1px solid var(--line-2);background:var(--surf);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:border-color .2s,transform .2s;flex-shrink:0}
 
 .theme-btn svg{width:18px;height:18px;stroke:var(--ink-2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -1750,7 +1748,7 @@ html[data-theme="dark"] .field select{background-image:url("data:image/svg+xml,%
 @media (hover:hover) and (pointer:fine){
 .brand:hover{opacity:.72}
 .nav-link:hover{color:var(--teal)}
-.lang-btn:hover{border-color:var(--teal);color:var(--teal-deep);transform:translateY(-1px)}
+.language-switch a:not([aria-current="page"]):hover{background:var(--surf-2);color:var(--teal-deep)}
 .theme-btn:hover{border-color:var(--teal);transform:translateY(-1px)}
 .nav-cta:hover{transform:translateY(-1px);box-shadow:var(--sh)}
 .btn-primary:hover{transform:translateY(-2px);box-shadow:var(--sh-lg)}
@@ -1838,7 +1836,7 @@ html[data-theme="dark"] .field select{background-image:url("data:image/svg+xml,%
     <a class="nav-link" href="#history">История</a>
     <a class="nav-link" href="#facts">Любопытное</a>
     <a class="nav-link ru-only" href="#reading">Статьи</a>
-    <button class="lang-btn" id="lang-btn" aria-label="Switch language / Сменить язык"><b>RU</b> · EN</button>
+    <div class="language-switch" role="group" aria-label="Выбор языка"><a href="/" lang="ru" hreflang="ru" title="Русский" aria-current="page">RU</a><a href="/en/" lang="en" hreflang="en" title="English">EN</a><a href="/cn/" lang="zh-Hans" hreflang="zh-Hans" title="简体中文">中文</a></div>
     <button class="theme-btn" id="theme-btn" aria-label="Переключить светлую и тёмную тему"><svg id="theme-ico" viewBox="0 0 24 24"><path d="M20 12.5A8 8 0 1111.5 4a6.5 6.5 0 008.5 8.5z"/></svg></button>
     <button class="nav-cta" onclick="document.getElementById('planner').scrollIntoView()">Собрать маршрут</button>
   </div>
@@ -4185,13 +4183,7 @@ const I18N_SEL=['.nav-link','.nav-cta','.brand','.hero .eyebrow','.hero-h','.her
   '.field label','.coop-contact-name','.foot-privacy',
   '.foot-lead','.foot-h','.foot-sub','.foot-cta .btn','.foot-init','.foot-upd','.foot-meta','#loader .lw','#map-fit-all','.map-cluster-note','.medical-note','.medical-actions a','.medical-caption','.map-new-card h4','.map-new-card p','.map-new-card a'];
 const i18nNorm=s=>s.replace(/\s+/g,' ').trim();
-let LANG=(function(){
-  /* на статических /en/ и /cn/ язык задан самой страницей: отметка в localStorage
-     не должна перебивать язык URL, иначе гость с сохранённым EN получит на /cn/
-     английский поверх китайского. */
-  if(window.ATLAS_STATIC)return window.ATLAS_STATIC;
-  try{return localStorage.getItem('atlas-lang')==='en'?'en':'ru';}catch(e){return 'ru';}
-})();
+let LANG=window.ATLAS_STATIC||'ru';
 const ruTitle=document.title, ruDesc=(document.querySelector('meta[name="description"]')||{}).content||'';
 function applyLang(lang){
   LANG=lang;
@@ -4205,30 +4197,15 @@ function applyLang(lang){
   });
   document.querySelectorAll('img[data-i18n-alt]').forEach(el=>{const ru=el.getAttribute('data-i18n-alt');el.alt=(dict&&dict[i18nNorm(ru)])||ru;});
   document.querySelectorAll('[data-i18n-aria]').forEach(el=>{const ru=el.getAttribute('data-i18n-aria');el.setAttribute('aria-label',(dict&&dict[i18nNorm(ru)])||ru);});
-  const lb=document.getElementById('lang-btn');
-  if(lb)lb.innerHTML=lang==='en'?'RU · <b>EN</b>':'<b>RU</b> · EN';
   const d=document.querySelector('meta[name="description"]');
   if(d)d.content=(dict&&dict['@desc'])?dict['@desc']:ruDesc;
   document.title=(dict&&dict['@title'])?dict['@title']:ruTitle;
   if(window.renderDynamicI18n)try{window.renderDynamicI18n(lang);}catch(e){}
 }
 function initLang(){
-  const btn=document.getElementById('lang-btn');
-  if(window.ATLAS_STATIC){
-    /* статическая языковая версия: кнопка ведёт на другой URL */
-    const NEXT={ru:'/en/',en:'/cn/',zh:'/'};
-    const MARK={ru:'<b>RU</b> · EN · 中文',en:'RU · <b>EN</b> · 中文',zh:'RU · EN · <b>中文</b>'};
-    if(btn)btn.addEventListener('click',()=>{location.href=NEXT[window.ATLAS_STATIC]||'/';});
-    if(btn)btn.innerHTML=MARK[window.ATLAS_STATIC]||MARK.ru;
-    /* __lang выставляется ДО перерисовки: T() читает именно его, и если
-       язык ещё не задан, вся динамика (попапы карты, афиша, месяцы, план)
-       отрисуется по-русски поверх переведённой страницы. */
-    window.__lang=LANG;
-    if(window.renderDynamicI18n)try{window.renderDynamicI18n(LANG);}catch(e){}
-    return;
-  }
-  if(btn)btn.addEventListener('click',()=>{const nx=LANG==='en'?'ru':'en';try{localStorage.setItem('atlas-lang',nx);}catch(e){}applyLang(nx);});
-  applyLang(LANG);
+  // Static page URL is the language source of truth; links work without scripts.
+  window.__lang=LANG;
+  if(window.renderDynamicI18n)try{window.renderDynamicI18n(LANG);}catch(e){}
 }
 try{ initLang(); }catch(e){console.warn('initLang',e);}
 

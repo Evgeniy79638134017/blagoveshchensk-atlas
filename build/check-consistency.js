@@ -8,6 +8,14 @@ const expectedVisaYear='2028', fares={bus:5250,svp:6300,svpBus:6405,busSvp:5145}
 const pages=['index.html','en/index.html','cn/index.html'];
 for(const page of pages){
  const html=read(page),blocks=[];
+ const languageNav=html.match(/<div class="language-switch"[^>]*>([\s\S]*?)<\/div>/)?.[1];
+ assert(languageNav, page+': visible language navigation');
+ const languageLinks=[...languageNav.matchAll(/<a href="([^"]+)" lang="([^"]+)" hreflang="([^"]+)"[^>]*>([^<]+)<\/a>/g)];
+ assert.deepEqual(languageLinks.map(m=>[m[1],m[2],m[3],m[4]]),[['/','ru','ru','RU'],['/en/','en','en','EN'],['/cn/','zh-Hans','zh-Hans','中文']],page+': all three direct links');
+ const own=page==='index.html'?'/':page==='en/index.html'?'/en/':'/cn/';
+ assert.equal(languageLinks.filter(m=>m[0].includes('aria-current="page"')).length,1,page+': exactly one current language');
+ assert(languageLinks.find(m=>m[1]===own)[0].includes('aria-current="page"'),page+': correct current locale');
+ assert(!html.includes('id="lang-btn"')&&!html.includes("localStorage.getItem('atlas-lang')"),page+': no two-language toggle or saved-language override');
  assert(!/<form\b[^>]*coop|coop-form|formEndpoint|ilab-form\.79638134017z\.workers\.dev|Заявка идёт через сервисы за пределами России|俄罗斯境外的服务|services outside Russia/i.test(html),page+': contact-only feedback');
  assert(/<a class="btn btn-primary coop-contact-link" href="https:\/\/t\.me\/evgen_isch"/.test(html),page+': personal Telegram link');
  assert(html.includes("form-action 'none'"),page+': no form submission');
