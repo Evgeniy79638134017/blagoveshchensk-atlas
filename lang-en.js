@@ -731,3 +731,37 @@ Object.assign(window.EN, {
 Object.assign(window.EN, {"от 7 750 ₽*":"from 7,750 ₽*","Точки рядом":"Nearby places"});
 
 Object.assign(window.EN,{"по расписанию":"scheduled"});
+
+// Visual release 2026-12-20: localized alt and captions.
+Object.assign(window.EN,{
+  "Уха из амурского сазана с картофелем, морковью и укропом": "Amur carp soup with potatoes, carrots and dill",
+  "ИИ-иллюстрация блюда": "AI illustration of the dish",
+  "Стейки осетровой рыбы на гриле с чёрной икрой, пример подачи продукции аквакультуры": "Grilled sturgeon steaks and black caviar, an illustration of aquaculture cuisine",
+  "Классическое го-бао-жоу: золотистые ломтики свинины в кисло-сладкой глазури": "Classic guo bao rou: golden pork slices in a sweet-and-sour glaze",
+  "Папоротник-орляк по-корейски, с морковью, чесноком и кунжутом": "Korean-style cooked bracken shoots with carrots, garlic and sesame",
+  "Тофу, соевые бобы и соевое молоко": "Tofu, soybeans and soy milk",
+  "Таёжный мёд в банке и медовые соты": "Taiga honey in a jar and honeycomb",
+  "Морс, брусника и ягоды лимонника": "Berry mors drink, lingonberries and schisandra berries",
+  "Закрытый рыбный пирог с начинкой": "Traditional closed fish pie with filling",
+  "Железнодорожный вокзал в Благовещенске — архивный снимок": "Railway station in Blagoveshchensk — archival photograph",
+  "Железнодорожный вокзал в Благовещенске, фотография 2024 года": "Railway station in Blagoveshchensk, photographed in 2024",
+  "Сравнение: Железнодорожный вокзал, архив и 2024": "Compare Railway station, archive and 2024",
+  "Железнодорожный вокзал": "Railway station",
+  "Ул. Станционная, 70 · здание 1915 года. Центральный шатёр и арочные окна узнаются и на архивном снимке.": "70 Stantsionnaya St · built in 1915. The central roof and arched windows are recognisable on both photographs.",
+  "Архив": "Archive",
+  "Архив: Амурский областной краеведческий музей. Съёмка 2024: Амур.инфо. <a href=\"/stati/starinnye-zdaniya-blagoveshchenska/\">Источник и история зданий →</a>": "Archive: Amur Regional Museum of Local Lore. 2024 photo: Amur.info. <a href=\"/stati/starinnye-zdaniya-blagoveshchenska/\">Source and building history (Russian) →</a>",
+  "Торговые ряды «Мавритания» в Благовещенске — архивный снимок": "Mauritania trading rows in Blagoveshchensk — archival photograph",
+  "Торговые ряды «Мавритания» в Благовещенске, фотография 2024 года": "Mauritania trading rows in Blagoveshchensk, photographed in 2024",
+  "Сравнение: Торговые ряды «Мавритания», архив и 2024": "Compare Mauritania trading rows, archive and 2024",
+  "Торговые ряды «Мавритания»": "Mauritania trading rows",
+  "Ул. Богдана Хмельницкого, 2 · построены в 1907 году. Готические щипцы сохранились. Сейчас здесь научное учреждение ДВО РАН.": "2 Bohdana Khmelnytskoho St · built in 1907. The Gothic gables survive; the building now houses a research institution.",
+  "Бывший окружной суд в Благовещенске — архивный снимок": "Former district court in Blagoveshchensk — archival photograph",
+  "Бывший окружной суд в Благовещенске, фотография 2024 года": "Former district court in Blagoveshchensk, photographed in 2024",
+  "Сравнение: Бывший окружной суд, архив и 2024": "Compare Former district court, archive and 2024",
+  "Бывший окружной суд": "Former district court",
+  "Ул. Зейская, 239 · конец XIX — начало XX века. С 1909 года здесь находился окружной суд.": "239 Zeyskaya St · late 19th to early 20th century. From 1909 the building housed the district court.",
+  "Ещё три здания: архив и 2024 год": "Three more buildings: archive and 2024",
+  "Перемещайте линию на каждой паре. Слева архивный снимок, справа — тот же объект в 2024 году. Ракурсы близкие, не всегда идентичные.": "Drag each slider. An archival view on the left, the same building in 2024 on the right. Viewpoints are close, not always identical.",
+  "Китайский стоматолог с моделью зубов в современном кабинете": "Chinese dentist holding a dental model in a modern dental office",
+  "ИИ-иллюстрация, не фотография конкретного врача или клиники.": "AI-generated illustration; not a photograph of a specific dentist or clinic."
+});

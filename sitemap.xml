@@ -23,6 +23,66 @@
         <image:loc>https://visitblg.ru/assets/ropeway.jpg</image:loc>
         <image:title>Канатная дорога Благовещенск — Хэйхэ, проектная визуализация терминала</image:title>
       </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/medical-heihe-illustration.jpg</image:loc>
+        <image:title>Китайский стоматолог с моделью зубов в современном кабинете</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-vokzal-now.jpg</image:loc>
+        <image:title>Железнодорожный вокзал в Благовещенске, фотография 2024 года</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-vokzal-old.jpg</image:loc>
+        <image:title>Железнодорожный вокзал в Благовещенске — архивный снимок</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-mavritaniya-now.jpg</image:loc>
+        <image:title>Торговые ряды «Мавритания» в Благовещенске, фотография 2024 года</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-mavritaniya-old.jpg</image:loc>
+        <image:title>Торговые ряды «Мавритания» в Благовещенске — архивный снимок</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-sud-now.jpg</image:loc>
+        <image:title>Бывший окружной суд в Благовещенске, фотография 2024 года</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-sud-old.jpg</image:loc>
+        <image:title>Бывший окружной суд в Благовещенске — архивный снимок</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-amur-carp-soup.jpg</image:loc>
+        <image:title>Уха из амурского сазана с картофелем, морковью и укропом</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-kaluga-sturgeon.jpg</image:loc>
+        <image:title>Стейки осетровой рыбы на гриле с чёрной икрой, пример подачи продукции аквакультуры</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-guobaorou.jpg</image:loc>
+        <image:title>Классическое го-бао-жоу: золотистые ломтики свинины в кисло-сладкой глазури</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-bracken.jpg</image:loc>
+        <image:title>Папоротник-орляк по-корейски, с морковью, чесноком и кунжутом</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-soy-tofu.jpg</image:loc>
+        <image:title>Тофу, соевые бобы и соевое молоко</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-taiga-honey.jpg</image:loc>
+        <image:title>Таёжный мёд в банке и медовые соты</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-wild-berries.jpg</image:loc>
+        <image:title>Морс, брусника и ягоды лимонника</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-fish-pie.jpg</image:loc>
+        <image:title>Закрытый рыбный пирог с начинкой</image:title>
+      </image:image>
     </url>
     <url>
       <loc>https://visitblg.ru/en/</loc>
@@ -33,6 +93,78 @@
       <xhtml:link rel="alternate" hreflang="en" href="https://visitblg.ru/en/"/>
       <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://visitblg.ru/cn/"/>
       <xhtml:link rel="alternate" hreflang="x-default" href="https://visitblg.ru/"/>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/og-preview.jpg</image:loc>
+        <image:title>Благовещенск — город на Амуре, лицом к Китаю</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/hero.jpg</image:loc>
+        <image:title>Триумфальная арка на набережной Амура, за рекой — китайский Хэйхэ</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/ropeway.jpg</image:loc>
+        <image:title>Канатная дорога Благовещенск — Хэйхэ, проектная визуализация терминала</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/medical-heihe-illustration.jpg</image:loc>
+        <image:title>Китайский стоматолог с моделью зубов в современном кабинете</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-vokzal-now.jpg</image:loc>
+        <image:title>Железнодорожный вокзал в Благовещенске, фотография 2024 года</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-vokzal-old.jpg</image:loc>
+        <image:title>Железнодорожный вокзал в Благовещенске — архивный снимок</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-mavritaniya-now.jpg</image:loc>
+        <image:title>Торговые ряды «Мавритания» в Благовещенске, фотография 2024 года</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-mavritaniya-old.jpg</image:loc>
+        <image:title>Торговые ряды «Мавритания» в Благовещенске — архивный снимок</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-sud-now.jpg</image:loc>
+        <image:title>Бывший окружной суд в Благовещенске, фотография 2024 года</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-sud-old.jpg</image:loc>
+        <image:title>Бывший окружной суд в Благовещенске — архивный снимок</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-amur-carp-soup.jpg</image:loc>
+        <image:title>Уха из амурского сазана с картофелем, морковью и укропом</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-kaluga-sturgeon.jpg</image:loc>
+        <image:title>Стейки осетровой рыбы на гриле с чёрной икрой, пример подачи продукции аквакультуры</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-guobaorou.jpg</image:loc>
+        <image:title>Классическое го-бао-жоу: золотистые ломтики свинины в кисло-сладкой глазури</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-bracken.jpg</image:loc>
+        <image:title>Папоротник-орляк по-корейски, с морковью, чесноком и кунжутом</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-soy-tofu.jpg</image:loc>
+        <image:title>Тофу, соевые бобы и соевое молоко</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-taiga-honey.jpg</image:loc>
+        <image:title>Таёжный мёд в банке и медовые соты</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-wild-berries.jpg</image:loc>
+        <image:title>Морс, брусника и ягоды лимонника</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-fish-pie.jpg</image:loc>
+        <image:title>Закрытый рыбный пирог с начинкой</image:title>
+      </image:image>
     </url>
     <url>
       <loc>https://visitblg.ru/cn/</loc>
@@ -43,10 +175,82 @@
       <xhtml:link rel="alternate" hreflang="en" href="https://visitblg.ru/en/"/>
       <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://visitblg.ru/cn/"/>
       <xhtml:link rel="alternate" hreflang="x-default" href="https://visitblg.ru/"/>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/og-preview.jpg</image:loc>
+        <image:title>Благовещенск — город на Амуре, лицом к Китаю</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/hero.jpg</image:loc>
+        <image:title>Триумфальная арка на набережной Амура, за рекой — китайский Хэйхэ</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/ropeway.jpg</image:loc>
+        <image:title>Канатная дорога Благовещенск — Хэйхэ, проектная визуализация терминала</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/medical-heihe-illustration.jpg</image:loc>
+        <image:title>Китайский стоматолог с моделью зубов в современном кабинете</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-vokzal-now.jpg</image:loc>
+        <image:title>Железнодорожный вокзал в Благовещенске, фотография 2024 года</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-vokzal-old.jpg</image:loc>
+        <image:title>Железнодорожный вокзал в Благовещенске — архивный снимок</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-mavritaniya-now.jpg</image:loc>
+        <image:title>Торговые ряды «Мавритания» в Благовещенске, фотография 2024 года</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-mavritaniya-old.jpg</image:loc>
+        <image:title>Торговые ряды «Мавритания» в Благовещенске — архивный снимок</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-sud-now.jpg</image:loc>
+        <image:title>Бывший окружной суд в Благовещенске, фотография 2024 года</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/bldg-sud-old.jpg</image:loc>
+        <image:title>Бывший окружной суд в Благовещенске — архивный снимок</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-amur-carp-soup.jpg</image:loc>
+        <image:title>Уха из амурского сазана с картофелем, морковью и укропом</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-kaluga-sturgeon.jpg</image:loc>
+        <image:title>Стейки осетровой рыбы на гриле с чёрной икрой, пример подачи продукции аквакультуры</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-guobaorou.jpg</image:loc>
+        <image:title>Классическое го-бао-жоу: золотистые ломтики свинины в кисло-сладкой глазури</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-bracken.jpg</image:loc>
+        <image:title>Папоротник-орляк по-корейски, с морковью, чесноком и кунжутом</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-soy-tofu.jpg</image:loc>
+        <image:title>Тофу, соевые бобы и соевое молоко</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-taiga-honey.jpg</image:loc>
+        <image:title>Таёжный мёд в банке и медовые соты</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-wild-berries.jpg</image:loc>
+        <image:title>Морс, брусника и ягоды лимонника</image:title>
+      </image:image>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/dish-fish-pie.jpg</image:loc>
+        <image:title>Закрытый рыбный пирог с начинкой</image:title>
+      </image:image>
     </url>
     <url>
       <loc>https://visitblg.ru/stati/</loc>
-      <lastmod>2026-12-19</lastmod>
+      <lastmod>2026-12-20</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.7</priority>
     </url>
@@ -120,9 +324,54 @@
         <image:title>Торговый дом «И. Я. Чурин и Ко» в Благовещенске летом: жёлто-белый фасад с куполом и скульптурами на кровле</image:title>
       </image:image>
     </url>
-    <url><loc>https://visitblg.ru/stati/medical-tourism-heihe.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://visitblg.ru/stati/medicinskiy-turizm-v-heihe.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://visitblg.ru/stati/stomatologiya-v-heihe.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://visitblg.ru/stati/skolko-stoit-lechenie-zubov-v-heihe.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-    <url><loc>https://visitblg.ru/stati/checklist-lechenie-zubov-v-heihe.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url>
+      <loc>https://visitblg.ru/stati/medical-tourism-heihe.html</loc>
+      <lastmod>2026-12-20</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/medical-heihe-illustration.jpg</image:loc>
+        <image:title>Китайский стоматолог с моделью зубов в современном кабинете</image:title>
+      </image:image>
+    </url>
+    <url>
+      <loc>https://visitblg.ru/stati/medicinskiy-turizm-v-heihe.html</loc>
+      <lastmod>2026-12-20</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/medical-heihe-reception.jpg</image:loc>
+        <image:title>Посетительница на стойке регистрации китайской клиники зимой</image:title>
+      </image:image>
+    </url>
+    <url>
+      <loc>https://visitblg.ru/stati/stomatologiya-v-heihe.html</loc>
+      <lastmod>2026-12-20</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/medical-heihe-dental-consult.jpg</image:loc>
+        <image:title>Китайский стоматолог консультирует пациента в стоматологическом кресле</image:title>
+      </image:image>
+    </url>
+    <url>
+      <loc>https://visitblg.ru/stati/skolko-stoit-lechenie-zubov-v-heihe.html</loc>
+      <lastmod>2026-12-20</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/medical-heihe-price-plan.jpg</image:loc>
+        <image:title>Врач и туристка обсуждают план и смету стоматологического лечения</image:title>
+      </image:image>
+    </url>
+    <url>
+      <loc>https://visitblg.ru/stati/checklist-lechenie-zubov-v-heihe.html</loc>
+      <lastmod>2026-12-20</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/medical-heihe-checklist.jpg</image:loc>
+        <image:title>Лист чек-листа, ручка, папка и учебная стоматологическая модель</image:title>
+      </image:image>
+    </url>
 </urlset>
