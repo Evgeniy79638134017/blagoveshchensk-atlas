@@ -161,6 +161,15 @@ function build(lang) {
   const html = root.querySelector('html');
   html.setAttribute('lang', lang.htmlLang);
 
+  // The three language destinations are real links; highlight the generated locale.
+  const languageSwitch = root.querySelector('.language-switch');
+  if (!languageSwitch) throw new Error('Language navigation missing');
+  languageSwitch.setAttribute('aria-label', lang.code === 'zh' ? '选择语言' : 'Choose language');
+  for (const link of languageSwitch.querySelectorAll('a[hreflang]')) {
+    link.removeAttribute('aria-current');
+    if (link.getAttribute('hreflang') === lang.htmlLang) link.setAttribute('aria-current', 'page');
+  }
+
   const setMeta = (attr, name, content) => {
     const el = root.querySelector(`meta[${attr}="${name}"]`);
     if (el) el.setAttribute('content', content);
