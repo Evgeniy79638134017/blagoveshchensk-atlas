@@ -389,6 +389,10 @@ ${TOPBAR}
   </div>
 
   <div class="list">
+    <a class="lead-card" href="/stati/medical-tourism-heihe.html">
+      <img src="/assets/photo/medical-heihe-illustration.jpg" alt="Китайский стоматолог с моделью зубов — ИИ-иллюстрация" width="1080" height="810" loading="lazy" decoding="async">
+      <div class="b"><div class="tag">Медицинский туризм</div><div class="t">Медицинский туризм в Хэйхэ</div><div class="d">Статистика Китая, стоматология: проверка условий и полной стоимости, три статьи и чек-лист.</div><div class="card-d">Открыть независимый гид →</div></div>
+    </a>
     <a class="lead-card" href="/stati/${first.slug}/">
       <img src="/assets/photo/${first.cover}.jpg" alt="${esc(first.coverAlt)}" width="${f.w}" height="${f.h}" loading="eager" decoding="async">
       <div class="b">

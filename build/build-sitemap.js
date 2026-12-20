@@ -26,6 +26,44 @@ const HOME_IMAGES = [
   [SITE + '/assets/ropeway.jpg', 'Канатная дорога Благовещенск — Хэйхэ, проектная визуализация терминала']
 ];
 
+
+/* Keep dedicated medical HTML pages and visible static image covers in sitemap. */
+const MEDICAL_PAGES = [
+  {
+    "file": "medical-tourism-heihe.html",
+    "img": "medical-heihe-illustration",
+    "title": "Китайский стоматолог с моделью зубов в современном кабинете"
+  },
+  {
+    "file": "medicinskiy-turizm-v-heihe.html",
+    "img": "medical-heihe-reception",
+    "title": "Посетительница на стойке регистрации китайской клиники зимой"
+  },
+  {
+    "file": "stomatologiya-v-heihe.html",
+    "img": "medical-heihe-dental-consult",
+    "title": "Китайский стоматолог консультирует пациента в стоматологическом кресле"
+  },
+  {
+    "file": "skolko-stoit-lechenie-zubov-v-heihe.html",
+    "img": "medical-heihe-price-plan",
+    "title": "Врач и туристка обсуждают план и смету стоматологического лечения"
+  },
+  {
+    "file": "checklist-lechenie-zubov-v-heihe.html",
+    "img": "medical-heihe-checklist",
+    "title": "Лист чек-листа, ручка, папка и учебная стоматологическая модель"
+  }
+];
+function homeImages() {
+  const html=fs.readFileSync(path.join(ROOT,'index.html'),'utf8');
+  const items=[...HOME_IMAGES];
+  for(const m of html.matchAll(/<img\b[^>]*src="(\/assets\/photo\/(?:dish-|medical-heihe-|bldg-)[^"]+\.jpg)"[^>]*alt="([^"]+)"/g)){
+    if(!items.some(([u])=>u===SITE+m[1]))items.push([SITE+m[1],m[2].replace(/&amp;/g,'&').replace(/&quot;/g,'"')]);
+  }
+  return items;
+}
+
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 function imgBlock(list) {
@@ -53,7 +91,7 @@ function buildSitemap(lastmod) {
 
   const nodes = pages.map((p, i) => urlNode({
     loc: p.loc, lastmod, changefreq: 'weekly', priority: i === 0 ? '1.0' : '0.8',
-    alt, images: i === 0 ? HOME_IMAGES : []
+    alt, images: homeImages()
   }));
 
   /* 2. статьи. Языковых версий у них нет — alternate не ставим:
@@ -72,6 +110,12 @@ function buildSitemap(lastmod) {
         images: [[`${SITE}/assets/photo/${a.cover}.jpg`, a.coverAlt]]
       }));
     }
+  }
+
+  for(const item of MEDICAL_PAGES){
+    const html=fs.readFileSync(path.join(ROOT,'stati',item.file),'utf8');
+    const date=html.match(/"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})"/)?.[1] || '2026-12-20';
+    nodes.push(urlNode({loc:SITE+'/stati/'+item.file,lastmod:date,changefreq:'monthly',priority:'0.7',images:[[SITE+'/assets/photo/'+item.img+'.jpg',item.title]]}));
   }
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n` +
