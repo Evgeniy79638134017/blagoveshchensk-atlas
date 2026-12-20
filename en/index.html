@@ -9,7 +9,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://yastatic.net https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://mc.yandex.ru; connect-src 'self' https://api.open-meteo.com https://mc.yandex.ru https://yastatic.net wss://mc.yandex.ru; frame-src https://mc.yandex.ru; object-src 'none'; base-uri 'self'; form-action 'none'">
 
 <title>Blagoveshchensk: what to see, trips and a visit to Heihe — Amur Atlas guide</title>
-<meta name="description" content="A local's guide to Blagoveshchensk: 23 map points, a trip planner with a budget, how to cross into China's Heihe visa-free, the cable car, seasons and prices. Verified facts, July 2026.">
+<meta name="description" content="A local's guide to Blagoveshchensk: 24 map points, a trip planner with a budget, how to cross into China's Heihe visa-free, the cable car, seasons and prices. Verified facts, December 2026.">
 <meta name="author" content="ИИщенко LAB">
 <meta name="yandex-verification" content="5cf74663590b90da" >
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -38,7 +38,7 @@
 <meta property="og:locale:alternate" content="ru_RU">
 <meta property="og:url" content="https://visitblg.ru/en/">
 <meta property="og:title" content="Blagoveshchensk: what to see, trips and a visit to Heihe — Amur Atlas guide">
-<meta property="og:description" content="A local's guide to Blagoveshchensk: 23 map points, a trip planner with a budget, how to cross into China's Heihe visa-free, the cable car, seasons and prices. Verified facts, July 2026.">
+<meta property="og:description" content="A local's guide to Blagoveshchensk: 24 map points, a trip planner with a budget, how to cross into China's Heihe visa-free, the cable car, seasons and prices. Verified facts, December 2026.">
 <meta property="og:image" content="https://visitblg.ru/assets/og-preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -46,7 +46,7 @@
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Blagoveshchensk: what to see, trips and a visit to Heihe — Amur Atlas guide">
-<meta name="twitter:description" content="A local's guide to Blagoveshchensk: 23 map points, a trip planner with a budget, how to cross into China's Heihe visa-free, the cable car, seasons and prices. Verified facts, July 2026.">
+<meta name="twitter:description" content="A local's guide to Blagoveshchensk: 24 map points, a trip planner with a budget, how to cross into China's Heihe visa-free, the cable car, seasons and prices. Verified facts, December 2026.">
 <meta name="twitter:image" content="https://visitblg.ru/assets/og-preview.jpg">
 
 <script type="application/ld+json">
@@ -333,16 +333,33 @@
         },
         {
           "@type": "TouristAttraction",
-          "name": "Музей палеонтологии АмурНЦ ДВО РАН",
-          "description": "Диорамы и подлинные кости динозавров и мамонтов Приамурья.",
+          "name": "Amur Dinosaur Park",
+          "description": "This two-floor interactive museum opened on 6 June 2026 near Lenin Square on the embankment. Over 20 prehistoric animal figures, including a ten-metre Amurosaurus, regional fossil finds, interactive exhibits and a digital guide.",
           "geo": {
             "@type": "GeoCoordinates",
-            "latitude": 50.26068,
-            "longitude": 127.51782
+            "latitude": 50.25524339,
+            "longitude": 127.53162824
           },
+          "address": "Lenin Square 14, building 27",
           "additionalType": "Городское",
-          "isAccessibleForFree": true,
-          "url": "https://visitblg.ru/#map-s"
+          "isAccessibleForFree": false,
+          "url": "https://www.afisha.ru/blagoveshensk/other/amurskiy-dinopark-401268/",
+          "image": "https://visitblg.ru/assets/photo/pt-amur-dinopark.jpg"
+        },
+        {
+          "@type": "TouristAttraction",
+          "name": "Russia–China Friendship House",
+          "description": "Opened in October 2025 on the Golden Mile: eight interactive galleries on Russian and Chinese cultures and traditions, multimedia exhibits and a projection show.",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 50.2552,
+            "longitude": 127.53524
+          },
+          "address": "Golden Mile embankment, Lenin Square",
+          "additionalType": "Городское",
+          "isAccessibleForFree": false,
+          "url": "https://domrkd.ru/",
+          "image": "https://visitblg.ru/assets/photo/pt-dom-rossiysko-kitayskoy-druzhby.jpg"
         },
         {
           "@type": "TouristAttraction",
@@ -1565,6 +1582,22 @@ body.lb-open{overflow:hidden}
 .factc-h{font-family:var(--disp);font-size:16px;font-weight:600;color:#fff;margin-bottom:8px;line-height:1.25}
 .factc-d{font-size:13px;color:rgba(255,255,255,0.75);line-height:1.6}
 .factc-d b{color:#8fe6dd;font-weight:600}
+/* Compact factual card imagery: photo height matches the existing 42px icon. */
+.factc-media{display:flex;align-items:center;gap:10px;margin-bottom:13px;min-width:0;}
+.factc-media>.factc-ico{flex:0 0 42px;margin-bottom:0;}
+.factc-photo-wrap{display:block;position:relative;flex:1 1 0;width:0;min-width:0;height:42px;max-height:42px;overflow:hidden;border-radius:8px;}
+.factc-photo{display:block;width:100%;height:42px;max-height:42px;object-fit:cover;}
+.factc-photo-wrap[data-photo-kind]::after{position:absolute;right:3px;bottom:3px;padding:1px 4px;max-width:calc(100% - 6px);box-sizing:border-box;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-radius:3px;background:rgba(3,11,16,.82);color:white;font-size:9px;line-height:1.15;letter-spacing:0;font-weight:600;content:"";}
+.factc-photo-wrap[data-photo-kind=ai]::after{content:"ИИ-иллюстрация";}
+.factc-photo-wrap[data-photo-kind=project]::after{content:"Визуализация";}
+.factc-photo-wrap[data-photo-kind=archive]::after{content:"Архив, 1904";}
+html[lang^=en] .factc-photo-wrap[data-photo-kind=ai]::after{content:"AI illustration";}
+html[lang^=en] .factc-photo-wrap[data-photo-kind=project]::after{content:"Design rendering";}
+html[lang^=en] .factc-photo-wrap[data-photo-kind=archive]::after{content:"Archive, 1904";}
+html[lang^=zh] .factc-photo-wrap[data-photo-kind=ai]::after{content:"AI示意图";}
+html[lang^=zh] .factc-photo-wrap[data-photo-kind=project]::after{content:"效果图";}
+html[lang^=zh] .factc-photo-wrap[data-photo-kind=archive]::after{content:"档案，1904";}
+
 
 /* FOOTER */
 /* Подвал — финальный экран. Визуальный фильтр (пункт 7.5) требует от него
@@ -1772,7 +1805,10 @@ html[data-theme="dark"] .field select{background-image:url("data:image/svg+xml,%
 
 .atlas-cluster{background:var(--teal);border:2px solid #fff;border-radius:50%;box-shadow:0 2px 6px #0004;color:white;font-weight:700;display:grid;place-items:center;font-size:14px}.cluster-list .pin-pop+.pin-pop{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}.map-host{min-width:0}.map-extra{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}.map-cluster-note{color:var(--muted);font-size:12px;flex:1;min-width:170px}.medical-actions{display:flex;gap:8px;flex-wrap:wrap}
 
-.dish{padding:0 0 18px;overflow:hidden}.dish-photo{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}.dish-photo-label{font-size:10px;color:var(--muted);margin:10px 16px 0}.dish-h,.dish-d{margin-left:16px;margin-right:16px}.dish-h{margin-top:6px}.dish-d{line-height:1.6}.history-more{margin-top:3rem}.history-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.ba-card{min-width:0;padding:18px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--surf);display:flex;flex-direction:column}.ba-card .ba-h{font-size:20px}.ba-card .ba-sub{flex:1}.ba-landscape{aspect-ratio:3/2}.ba-landscape>img,.ba-landscape .ba-top img{object-position:center 45%}.ba-card .ba-cred a{text-decoration:underline;color:inherit}.ba-card .ba-knob{width:40px;height:40px}@media(max-width:1000px){.history-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:650px){.history-grid{grid-template-columns:1fr}.ba-card{padding:14px}}
+.dish{padding:0 0 18px;overflow:hidden}.dish-photo{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}.dish-photo-label{font-size:10px;color:var(--muted);margin:10px 16px 0}.dish-h,.dish-d{margin-left:16px;margin-right:16px}.dish-h{margin-top:6px}.dish-d{line-height:1.6}/* history comparisons v2 */
+.history-more{margin-top:3rem;max-width:920px}.history-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.history-grid .ba-card{min-width:0;padding:0;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--surf);overflow:hidden}.history-summary{display:flex;align-items:center;justify-content:space-between;gap:14px;list-style:none;padding:17px 20px;cursor:pointer;min-height:58px}.history-summary::marker{content:""}.history-summary::-webkit-details-marker{display:none}.history-summary .ba-h{font-size:18px;line-height:1.35;margin:0}.history-summary:hover{background:var(--surf-2)}.history-summary:focus-visible{outline:3px solid var(--teal);outline-offset:-3px;border-radius:var(--r-lg)}.history-toggle{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);font-size:24px;line-height:1;font-weight:500;color:var(--ink)}.history-toggle::before{content:"+"}.ba-card[open] .history-toggle::before{content:"−"}.ba-card[open]>.history-summary{border-bottom:1px solid var(--line)}.history-panel{max-width:900px;padding:16px 20px 20px}.history-panel .ba-sub{margin:0 0 14px}.history-panel .ba-landscape{aspect-ratio:3/2}.history-panel .ba-landscape>img,.history-panel .ba-landscape .ba-top img{object-position:center 45%}.history-panel #ba-churin{aspect-ratio:2/1}.history-panel .ba-cred a{text-decoration:underline;color:inherit}.history-panel .ba-knob{width:40px;height:40px}.history-panel .ba-top{clip-path:inset(0 50% 0 0)}@media(max-width:650px){.history-summary{padding:13px 14px}.history-summary .ba-h{font-size:16px}.history-panel{padding:12px 14px 16px}.history-panel #ba-churin{aspect-ratio:3/2}.history-panel .ba-lab{font-size:10px;padding:5px 8px;letter-spacing:0;top:8px}.history-panel .ba-lab.l{left:8px}.history-panel .ba-lab.r{right:8px}}
+/* end history comparisons v2 */
+.map-new-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}.map-new-card{display:flex;gap:16px;padding:14px;border:1px solid var(--line);border-radius:15px;background:var(--surf);align-items:flex-start}.map-new-card>img{width:36%;max-width:180px;aspect-ratio:4/3;object-fit:cover;border-radius:9px}.map-new-card h4{margin:0 0 5px;font-size:17px}.map-new-card p{margin:0 0 8px;font-size:13px;line-height:1.5}.map-new-card .map-new-address,.map-new-card small{color:var(--muted);font-size:11px}.map-new-card small{display:block;margin-top:6px}.map-new-card a,.pin-pop a{color:var(--teal);text-decoration:underline}.pin-pop .pin-address{font-size:11px;opacity:.82}.pin-pop small{font-size:10px;display:block;margin-top:3px}@media(max-width:720px){.map-new-grid{grid-template-columns:1fr}}@media(max-width:360px){.map-new-card{flex-direction:column}.map-new-card>img{width:100%;max-width:none}}
 </style>
 <script src="/lang-en.js"></script>
 
@@ -1817,7 +1853,7 @@ html[data-theme="dark"] .field select{background-image:url("data:image/svg+xml,%
         <button class="btn btn-ghost" onclick="document.getElementById('map-s').scrollIntoView()">Open the map</button>
       </div>
       <div class="hero-pills">
-        <span class="hero-pill"><b>23</b> points on the map</span>
+        <span class="hero-pill"><b>24</b> points on the map</span>
         <span class="hero-pill"><b>4</b> eras of history</span>
         <span class="hero-pill"><b>2</b> countries on a plate</span>
       </div>
@@ -1868,7 +1904,7 @@ html[data-theme="dark"] .field select{background-image:url("data:image/svg+xml,%
       <p class="section-lead" style="margin:0">Click markers for descriptions and photos. The city centre is shown at a closer zoom; filter by category or show all places.</p>
     </div>
     <div class="filters" id="filters">
-      <button class="chip on" data-cat="all">All 23</button>
+      <button class="chip on" data-cat="all">All 24</button>
       <button class="chip" data-cat="nat"><span class="dot" style="background:var(--c-nat)"></span>Nature</button>
       <button class="chip" data-cat="sea"><span class="dot" style="background:var(--c-sea)"></span>River</button>
       <button class="chip" data-cat="his"><span class="dot" style="background:var(--c-his)"></span>History</button>
@@ -1885,13 +1921,14 @@ html[data-theme="dark"] .field select{background-image:url("data:image/svg+xml,%
       <div class="rb-note" id="rb-note"></div>
     </div>
     <div class="map-grid">
-      <div class="map-host"><div id="map" class=""></div><div class="map-extra"><button id="map-fit-all" type="button" class="chip">Show all 23 places</button><small class="map-cluster-note">Grouped markers: the number shows how many places are nearby. Zoom in to expand them.</small></div></div>
+      <div class="map-host"><div id="map" class=""></div><div class="map-extra"><button id="map-fit-all" type="button" class="chip">Show all 24 places</button><small class="map-cluster-note">Grouped markers: the number shows how many places are nearby. Zoom in to expand them.</small></div></div>
       <aside class="map-side">
         <h4>Points by category</h4>
-        <div class="sub">What the 23 spots break down into</div>
+        <div class="sub">What the 24 spots break down into</div>
         <div id="catbars"></div>
       </aside>
     </div>
+    <div class="map-new-grid"><article class="map-new-card"><img src="/assets/photo/pt-amur-dinopark.jpg" alt="AI illustration of a dinosaur museum exhibit, not a photograph of Amur Dinosaur Park" data-i18n-alt="ИИ-иллюстрация: экспозиция динозавров в интерактивном музее, не фотография Амурского динопарка" loading="lazy"><div><h4>Amur Dinosaur Park</h4><p class="map-new-address">Lenin Square 14, building 27</p><p>This two-floor interactive museum opened on 6 June 2026 near Lenin Square on the embankment. Over 20 prehistoric animal figures, including a ten-metre Amurosaurus, regional fossil finds, interactive exhibits and a digital guide.</p><a href="https://www.afisha.ru/blagoveshensk/other/amurskiy-dinopark-401268/" target="_blank" rel="noopener noreferrer">Tickets and photos ↗</a><small><a href="https://portamur.ru/news/detail/pervyiy-v-strane-interaktivnyiy-dinopark-otkryili-v-blagoveschenske/" target="_blank" rel="noopener noreferrer">AI illustration · real opening photos: Port Amur</a></small></div></article><article class="map-new-card"><img src="/assets/photo/pt-dom-rossiysko-kitayskoy-druzhby.jpg" alt="Russia–China Friendship House, Blagoveshchensk, January 2026" data-i18n-alt="Дом российско-китайской дружбы, Благовещенск, январь 2026 года" loading="lazy"><div><h4>Russia–China Friendship House</h4><p class="map-new-address">Golden Mile embankment, Lenin Square</p><p>Opened in October 2025 on the Golden Mile: eight interactive galleries on Russian and Chinese cultures and traditions, multimedia exhibits and a projection show.</p><a href="https://domrkd.ru/" target="_blank" rel="noopener noreferrer">Official website and visits ↗</a><small><a href="https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE-%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%B4%D1%80%D1%83%D0%B6%D0%B1%D1%8B%2C_%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D1%81%D0%BA_03.01.2026.jpg" target="_blank" rel="noopener noreferrer">Photo: SmallSonMarex, Wikimedia Commons (CC0)</a></small></div></article></div>
   </div>
 </section>
 
@@ -2202,9 +2239,138 @@ html[data-theme="dark"] .field select{background-image:url("data:image/svg+xml,%
       </div>
       <div class="ba-cred">Left: a 1904 photo from Elim Demidov's book, public domain. Right: a 2013 photo, Sharon Hahn Darlin, CC BY 2.0 — both from Wikimedia Commons. The present arch was recreated in 2005 from photographs of the original.</div>
     </div>
-<div class="history-more"><h3 class="ba-h">Three more buildings: archive and 2024</h3><p class="ba-sub">Drag each slider. An archival view on the left, the same building in 2024 on the right. Viewpoints are close, not always identical.</p><div class="history-grid"><article class="ba-card"><h4 class="ba-h">Railway station</h4><p class="ba-sub">70 Stantsionnaya St · built in 1915. The central roof and arched windows are recognisable on both photographs.</p><div class="ba ba-landscape" id="ba-vokzal"><img src="/assets/photo/bldg-vokzal-now.jpg" alt="Railway station in Blagoveshchensk, photographed in 2024" data-i18n-alt="Железнодорожный вокзал в Благовещенске, фотография 2024 года" loading="lazy" width="900" height="600"><div class="ba-top"><img src="/assets/photo/bldg-vokzal-old.jpg" alt="Railway station in Blagoveshchensk — archival photograph" data-i18n-alt="Железнодорожный вокзал в Благовещенске — архивный снимок" loading="lazy" width="900" height="600"></div><div class="ba-line"></div><div class="ba-knob"><svg viewBox="0 0 24 24"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg></div><span class="ba-lab l">Archive</span><span class="ba-lab r">2024</span><input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare Railway station, archive and 2024" data-i18n-aria="Сравнение: Железнодорожный вокзал, архив и 2024"></div><p class="ba-cred">Archive: Amur Regional Museum of Local Lore. 2024 photo: Amur.info. <a href="/stati/starinnye-zdaniya-blagoveshchenska/">Source and building history (Russian) →</a></p></article>
-<article class="ba-card"><h4 class="ba-h">Mauritania trading rows</h4><p class="ba-sub">2 Bohdana Khmelnytskoho St · built in 1907. The Gothic gables survive; the building now houses a research institution.</p><div class="ba ba-landscape" id="ba-mavritaniya"><img src="/assets/photo/bldg-mavritaniya-now.jpg" alt="Mauritania trading rows in Blagoveshchensk, photographed in 2024" data-i18n-alt="Торговые ряды «Мавритания» в Благовещенске, фотография 2024 года" loading="lazy" width="900" height="600"><div class="ba-top"><img src="/assets/photo/bldg-mavritaniya-old.jpg" alt="Mauritania trading rows in Blagoveshchensk — archival photograph" data-i18n-alt="Торговые ряды «Мавритания» в Благовещенске — архивный снимок" loading="lazy" width="900" height="600"></div><div class="ba-line"></div><div class="ba-knob"><svg viewBox="0 0 24 24"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg></div><span class="ba-lab l">Archive</span><span class="ba-lab r">2024</span><input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare Mauritania trading rows, archive and 2024" data-i18n-aria="Сравнение: Торговые ряды «Мавритания», архив и 2024"></div><p class="ba-cred">Archive: Amur Regional Museum of Local Lore. 2024 photo: Amur.info. <a href="/stati/starinnye-zdaniya-blagoveshchenska/">Source and building history (Russian) →</a></p></article>
-<article class="ba-card"><h4 class="ba-h">Former district court</h4><p class="ba-sub">239 Zeyskaya St · late 19th to early 20th century. From 1909 the building housed the district court.</p><div class="ba ba-landscape" id="ba-sud"><img src="/assets/photo/bldg-sud-now.jpg" alt="Former district court in Blagoveshchensk, photographed in 2024" data-i18n-alt="Бывший окружной суд в Благовещенске, фотография 2024 года" loading="lazy" width="900" height="600"><div class="ba-top"><img src="/assets/photo/bldg-sud-old.jpg" alt="Former district court in Blagoveshchensk — archival photograph" data-i18n-alt="Бывший окружной суд в Благовещенске — архивный снимок" loading="lazy" width="900" height="600"></div><div class="ba-line"></div><div class="ba-knob"><svg viewBox="0 0 24 24"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg></div><span class="ba-lab l">Archive</span><span class="ba-lab r">2024</span><input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare Former district court, archive and 2024" data-i18n-aria="Сравнение: Бывший окружной суд, архив и 2024"></div><p class="ba-cred">Archive: Amur Regional Museum of Local Lore. 2024 photo: Amur.info. <a href="/stati/starinnye-zdaniya-blagoveshchenska/">Source and building history (Russian) →</a></p></article></div></div>
+<div class="history-more" data-history-version="2">
+  <h3 class="ba-h">Nine more historical buildings</h3>
+  <p class="ba-sub">Guide updated in 2026. Select a building or the plus sign to open its comparison. Drag the divider: archival view on the left, modern view on the right. Camera angles are close but not always identical.</p>
+  <div class="history-grid">
+    <details class="ba-card">
+      <summary class="history-summary"><span class="ba-h">Railway station</span><span class="history-toggle" aria-hidden="true"></span></summary>
+      <div class="history-panel">
+        <p class="ba-sub">70 Stantsionnaya St · the building dates to 1915. Its central roof and arched windows are recognisable in the archival photograph.</p>
+        <div class="ba ba-landscape" id="ba-vokzal">
+          <img src="/assets/photo/bldg-vokzal-now.jpg" alt="Railway station — modern photograph from the 2024 report" data-i18n-alt="Железнодорожный вокзал — современная фотография из репортажа 2024 года" loading="lazy" decoding="async" width="900" height="600">
+          <div class="ba-top"><img src="/assets/photo/bldg-vokzal-old.jpg" alt="Railway station — archival photograph" data-i18n-alt="Железнодорожный вокзал — архивная фотография" loading="lazy" decoding="async" width="720" height="443"></div>
+          <div class="ba-line"></div><div class="ba-knob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg></div>
+          <span class="ba-lab l">Archive</span><span class="ba-lab r">Modern view</span>
+          <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare Railway station, archive and modern view" data-i18n-aria="Сравнение: Железнодорожный вокзал, архив и современный вид">
+        </div>
+        <p class="ba-cred">Archive: Amur Regional Museum of Local Lore. Modern photograph: Amur.info, <a href="https://amur.info/2024/01/05/blagoveshhensk-togda-i-sejchas-fotoreportazh-s-istoricheskih-mest-goroda/" target="_blank" rel="noopener noreferrer">report published 5 January 2024</a>.</p>
+      </div>
+    </details>
+    <details class="ba-card">
+      <summary class="history-summary"><span class="ba-h">Mauritania market arcades</span><span class="history-toggle" aria-hidden="true"></span></summary>
+      <div class="history-panel">
+        <p class="ba-sub">2 Bogdana Khmelnitskogo St · built in 1907. The Gothic-style gables survive; the building houses a research institute of the Far Eastern Branch of the Russian Academy of Sciences.</p>
+        <div class="ba ba-landscape" id="ba-mavritaniya">
+          <img src="/assets/photo/bldg-mavritaniya-now.jpg" alt="Mauritania market arcades — modern photograph from the 2024 report" data-i18n-alt="Торговые ряды «Мавритания» — современная фотография из репортажа 2024 года" loading="lazy" decoding="async" width="900" height="600">
+          <div class="ba-top"><img src="/assets/photo/bldg-mavritaniya-old.jpg" alt="Mauritania market arcades — archival photograph" data-i18n-alt="Торговые ряды «Мавритания» — архивная фотография" loading="lazy" decoding="async" width="900" height="503"></div>
+          <div class="ba-line"></div><div class="ba-knob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg></div>
+          <span class="ba-lab l">Archive</span><span class="ba-lab r">Modern view</span>
+          <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare Mauritania market arcades, archive and modern view" data-i18n-aria="Сравнение: Торговые ряды «Мавритания», архив и современный вид">
+        </div>
+        <p class="ba-cred">Archive: Amur Regional Museum of Local Lore. Modern photograph: Amur.info, <a href="https://amur.info/2024/01/05/blagoveshhensk-togda-i-sejchas-fotoreportazh-s-istoricheskih-mest-goroda/" target="_blank" rel="noopener noreferrer">report published 5 January 2024</a>.</p>
+      </div>
+    </details>
+    <details class="ba-card">
+      <summary class="history-summary"><span class="ba-h">Former district court</span><span class="history-toggle" aria-hidden="true"></span></summary>
+      <div class="history-panel">
+        <p class="ba-sub">239 Zeyskaya St · late 19th to early 20th century. From 1909 the building housed the district court.</p>
+        <div class="ba ba-landscape" id="ba-sud">
+          <img src="/assets/photo/bldg-sud-now.jpg" alt="Former district court — modern photograph from the 2024 report" data-i18n-alt="Бывший окружной суд — современная фотография из репортажа 2024 года" loading="lazy" decoding="async" width="900" height="600">
+          <div class="ba-top"><img src="/assets/photo/bldg-sud-old.jpg" alt="Former district court — archival photograph" data-i18n-alt="Бывший окружной суд — архивная фотография" loading="lazy" decoding="async" width="900" height="586"></div>
+          <div class="ba-line"></div><div class="ba-knob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg></div>
+          <span class="ba-lab l">Archive</span><span class="ba-lab r">Modern view</span>
+          <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare Former district court, archive and modern view" data-i18n-aria="Сравнение: Бывший окружной суд, архив и современный вид">
+        </div>
+        <p class="ba-cred">Archive: Amur Regional Museum of Local Lore. Modern photograph: Amur.info, <a href="https://amur.info/2024/01/05/blagoveshhensk-togda-i-sejchas-fotoreportazh-s-istoricheskih-mest-goroda/" target="_blank" rel="noopener noreferrer">report published 5 January 2024</a>.</p>
+      </div>
+    </details>
+    <details class="ba-card">
+      <summary class="history-summary"><span class="ba-h">Churin trading house</span><span class="history-toggle" aria-hidden="true"></span></summary>
+      <div class="history-panel">
+        <p class="ba-sub">4 Svyatitelya Innokentiya St · former I. Ya. Churin &amp; Co. trading house. It now houses the V. V. Beloglazov children’s arts education centre; its domes remain recognisable.</p>
+        <div class="ba ba-landscape" id="ba-churin">
+          <img src="/assets/photo/bldg-churin-now.jpg" alt="Churin trading house — modern photograph from the 2024 report" data-i18n-alt="Торговый дом Чурина — современная фотография из репортажа 2024 года" loading="lazy" decoding="async" width="900" height="600">
+          <div class="ba-top"><img src="/assets/photo/bldg-churin-old.jpg" alt="Churin trading house — archival photograph" data-i18n-alt="Торговый дом Чурина — архивная фотография" loading="lazy" decoding="async" width="900" height="356"></div>
+          <div class="ba-line"></div><div class="ba-knob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg></div>
+          <span class="ba-lab l">Archive</span><span class="ba-lab r">Modern view</span>
+          <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare Churin trading house, archive and modern view" data-i18n-aria="Сравнение: Торговый дом Чурина, архив и современный вид">
+        </div>
+        <p class="ba-cred">Archive: Amur Regional Museum of Local Lore. Modern photograph: Amur.info, <a href="https://amur.info/2024/01/05/blagoveshhensk-togda-i-sejchas-fotoreportazh-s-istoricheskih-mest-goroda/" target="_blank" rel="noopener noreferrer">report published 5 January 2024</a>.</p>
+      </div>
+    </details>
+    <details class="ba-card">
+      <summary class="history-summary"><span class="ba-h">Former boys’ gymnasium</span><span class="history-toggle" aria-hidden="true"></span></summary>
+      <div class="history-panel">
+        <p class="ba-sub">104 Lenina St · construction of the masonry building began in 1909. A fourth floor was added after the fire of 1961–1962. It now houses the pedagogical university.</p>
+        <div class="ba ba-landscape" id="ba-gimnaziya-m">
+          <img src="/assets/photo/bldg-gimnaziya-m-now.jpg" alt="Former boys’ gymnasium — modern photograph from the 2024 report" data-i18n-alt="Мужская гимназия — современная фотография из репортажа 2024 года" loading="lazy" decoding="async" width="900" height="600">
+          <div class="ba-top"><img src="/assets/photo/bldg-gimnaziya-m-old.jpg" alt="Former boys’ gymnasium — archival photograph" data-i18n-alt="Мужская гимназия — архивная фотография" loading="lazy" decoding="async" width="445" height="288"></div>
+          <div class="ba-line"></div><div class="ba-knob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg></div>
+          <span class="ba-lab l">Archive</span><span class="ba-lab r">Modern view</span>
+          <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare Former boys’ gymnasium, archive and modern view" data-i18n-aria="Сравнение: Мужская гимназия, архив и современный вид">
+        </div>
+        <p class="ba-cred">Archive: Amur Regional Museum of Local Lore. Modern photograph: Amur.info, <a href="https://amur.info/2024/01/05/blagoveshhensk-togda-i-sejchas-fotoreportazh-s-istoricheskih-mest-goroda/" target="_blank" rel="noopener noreferrer">report published 5 January 2024</a>.</p>
+      </div>
+    </details>
+    <details class="ba-card">
+      <summary class="history-summary"><span class="ba-h">Merchant Larin’s house</span><span class="history-toggle" aria-hidden="true"></span></summary>
+      <div class="history-panel">
+        <p class="ba-sub">133 Lenina St · the house was built in the 1890s. A third floor and an extension were added later. It now houses the city administration.</p>
+        <div class="ba ba-landscape" id="ba-larin">
+          <img src="/assets/photo/bldg-larin-now.jpg" alt="Merchant Larin’s house — modern photograph from the 2024 report" data-i18n-alt="Дом купца Ларина — современная фотография из репортажа 2024 года" loading="lazy" decoding="async" width="900" height="600">
+          <div class="ba-top"><img src="/assets/photo/bldg-larin-old.jpg" alt="Merchant Larin’s house — archival photograph" data-i18n-alt="Дом купца Ларина — архивная фотография" loading="lazy" decoding="async" width="900" height="566"></div>
+          <div class="ba-line"></div><div class="ba-knob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg></div>
+          <span class="ba-lab l">Archive</span><span class="ba-lab r">Modern view</span>
+          <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare Merchant Larin’s house, archive and modern view" data-i18n-aria="Сравнение: Дом купца Ларина, архив и современный вид">
+        </div>
+        <p class="ba-cred">Archive: Amur Regional Museum of Local Lore. Modern photograph: Amur.info, <a href="https://amur.info/2024/01/05/blagoveshhensk-togda-i-sejchas-fotoreportazh-s-istoricheskih-mest-goroda/" target="_blank" rel="noopener noreferrer">report published 5 January 2024</a>.</p>
+      </div>
+    </details>
+    <details class="ba-card">
+      <summary class="history-summary"><span class="ba-h">Alexeyevskaya girls’ gymnasium</span><span class="history-toggle" aria-hidden="true"></span></summary>
+      <div class="history-panel">
+        <p class="ba-sub">153 Gorkogo St · built in 1910–1911. The Alexeyevskaya Gymnasium occupies the building today; its distinctive facade survives.</p>
+        <div class="ba ba-landscape" id="ba-gimnaziya">
+          <img src="/assets/photo/bldg-gimnaziya-now.jpg" alt="Alexeyevskaya girls’ gymnasium — modern photograph from the 2024 report" data-i18n-alt="Алексеевская женская гимназия — современная фотография из репортажа 2024 года" loading="lazy" decoding="async" width="900" height="600">
+          <div class="ba-top"><img src="/assets/photo/bldg-gimnaziya-old.jpg" alt="Alexeyevskaya girls’ gymnasium — archival photograph" data-i18n-alt="Алексеевская женская гимназия — архивная фотография" loading="lazy" decoding="async" width="790" height="600"></div>
+          <div class="ba-line"></div><div class="ba-knob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg></div>
+          <span class="ba-lab l">Archive</span><span class="ba-lab r">Modern view</span>
+          <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare Alexeyevskaya girls’ gymnasium, archive and modern view" data-i18n-aria="Сравнение: Алексеевская женская гимназия, архив и современный вид">
+        </div>
+        <p class="ba-cred">Archive: Amur Regional Museum of Local Lore. Modern photograph: Amur.info, <a href="https://amur.info/2024/01/05/blagoveshhensk-togda-i-sejchas-fotoreportazh-s-istoricheskih-mest-goroda/" target="_blank" rel="noopener noreferrer">report published 5 January 2024</a>.</p>
+      </div>
+    </details>
+    <details class="ba-card">
+      <summary class="history-summary"><span class="ba-h">School commemorating the War of 1812</span><span class="history-toggle" aria-hidden="true"></span></summary>
+      <div class="history-panel">
+        <p class="ba-sub">231 Gorkogo St · before the revolution this was a school commemorating the Patriotic War of 1812. The building later became a faculty of the pedagogical university.</p>
+        <div class="ba ba-landscape" id="ba-1812">
+          <img src="/assets/photo/bldg-1812-now.jpg" alt="School commemorating the War of 1812 — modern photograph from the 2024 report" data-i18n-alt="Училище памяти войны 1812 года — современная фотография из репортажа 2024 года" loading="lazy" decoding="async" width="900" height="600">
+          <div class="ba-top"><img src="/assets/photo/bldg-1812-old.jpg" alt="School commemorating the War of 1812 — archival photograph" data-i18n-alt="Училище памяти войны 1812 года — архивная фотография" loading="lazy" decoding="async" width="900" height="548"></div>
+          <div class="ba-line"></div><div class="ba-knob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg></div>
+          <span class="ba-lab l">Archive</span><span class="ba-lab r">Modern view</span>
+          <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare School commemorating the War of 1812, archive and modern view" data-i18n-aria="Сравнение: Училище памяти войны 1812 года, архив и современный вид">
+        </div>
+        <p class="ba-cred">Archive: Amur Regional Museum of Local Lore. Modern photograph: Amur.info, <a href="https://amur.info/2024/01/05/blagoveshhensk-togda-i-sejchas-fotoreportazh-s-istoricheskih-mest-goroda/" target="_blank" rel="noopener noreferrer">report published 5 January 2024</a>.</p>
+      </div>
+    </details>
+    <details class="ba-card">
+      <summary class="history-summary"><span class="ba-h">Former theological seminary</span><span class="history-toggle" aria-hidden="true"></span></summary>
+      <div class="history-panel">
+        <p class="ba-sub">86 Politekhnicheskaya St, building 2 · the seminary opened in 1885. It now houses the Far Eastern State Agrarian University.</p>
+        <div class="ba ba-landscape" id="ba-seminariya">
+          <img src="/assets/photo/bldg-seminariya-now.jpg" alt="Former theological seminary — modern photograph from the 2024 report" data-i18n-alt="Духовная семинария — современная фотография из репортажа 2024 года" loading="lazy" decoding="async" width="900" height="600">
+          <div class="ba-top"><img src="/assets/photo/bldg-seminariya-old.jpg" alt="Former theological seminary — archival photograph" data-i18n-alt="Духовная семинария — архивная фотография" loading="lazy" decoding="async" width="900" height="517"></div>
+          <div class="ba-line"></div><div class="ba-knob"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg></div>
+          <span class="ba-lab l">Archive</span><span class="ba-lab r">Modern view</span>
+          <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare Former theological seminary, archive and modern view" data-i18n-aria="Сравнение: Духовная семинария, архив и современный вид">
+        </div>
+        <p class="ba-cred">Archive: Amur Regional Museum of Local Lore. Modern photograph: Amur.info, <a href="https://amur.info/2024/01/05/blagoveshhensk-togda-i-sejchas-fotoreportazh-s-istoricheskih-mest-goroda/" target="_blank" rel="noopener noreferrer">report published 5 January 2024</a>.</p>
+      </div>
+    </details>
+  </div>
+</div>
   </div>
 </section>
 
@@ -2234,20 +2400,20 @@ html[data-theme="dark"] .field select{background-image:url("data:image/svg+xml,%
     <h2 class="section-h">The <em>Blagoveshchensk</em> you don't expect</h2>
     <p class="section-lead">Facts, oddities and city lore that turn a trip into a story — from those who've already been to this border between two worlds.</p>
     <div class="facts-grid">
-      <div class="factc"><span class="factc-ico" style="background:#6FB9E822;color:#6FB9E8"><svg viewBox="0 0 24 24"><path d="M3 20V9l4-2v13M17 20V7l4 2v11"></path><path d="M9.5 15c.8 0 .8.8 1.7.8s.9-.8 1.7-.8"></path><path d="M2 20h20"></path></svg></span><div class="factc-h">750 metres — and you're in another world</div><div class="factc-d">From the embankment you can watch Chinese Heihe go about its day. <b>The world's only pair of cities of two countries</b> standing this close: their own language, food, money and way of life — across a single river.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#F0BE5522;color:#F0BE55"><svg viewBox="0 0 24 24"><path d="M4 15l1.6-4.6A2 2 0 017.5 9h9a2 2 0 011.9 1.4L20 15M4 15v4h2.5M4 15h16v4h-2.5"></path><circle cx="7.5" cy="19" r="1.5"></circle><circle cx="16.5" cy="19" r="1.5"></circle></svg></span><div class="factc-h">Nearly every car is right-hand drive</div><div class="factc-d">About <b>90% of cars are right-hand drive</b>, and the taxi driver sits on the right. A Far Eastern habit that visitors get used to within a day.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#E0A1C822;color:#E0A1C8"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="12" rx="2"></rect><path d="M9 8V6a2 2 0 012-2h2a2 2 0 012 2v2M9 12h6"></path></svg></span><div class="factc-h">A monument to the shuttle trader</div><div class="factc-d">In the 1990s the "bricks" — human couriers — hauled <b>over 30 tonnes of goods a day</b> across the Amur. Shuttle trading kept the city afloat when the economy stalled. It got its own monument.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#5FD8CE22;color:#5FD8CE"><svg viewBox="0 0 24 24"><path d="M4 9a8 8 0 0114-2M20 15a8 8 0 01-14 2"></path><path d="M18 3v4h-4M6 21v-4h4"></path></svg></span><div class="factc-h">The yuan flipped everything</div><div class="factc-d">When the yuan cost 3–5 ₽, Russians went to Heihe for everything. Now the yuan is 12–13 ₽ — and <b>it's the Chinese who come to shop in Blagoveshchensk</b>.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#F0BE5522;color:#F0BE55"><svg viewBox="0 0 24 24"><circle cx="12" cy="15.5" r="3.2"></circle><circle cx="6.8" cy="11.5" r="1.5"></circle><circle cx="10.2" cy="8.8" r="1.5"></circle><circle cx="13.8" cy="8.8" r="1.5"></circle><circle cx="17.2" cy="11.5" r="1.5"></circle></svg></span><div class="factc-h">Druzhok, the embankment dog</div><div class="factc-d">In the 2013 flood the Amur rose to a record 822 cm (over 8 metres) and swamped 126 settlements in the region. A dog waited days for his owners on the porch of a flooded house — now <b>a bronze Druzhok "guards the whole city"</b>.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#E0A1C822;color:#E0A1C8"><svg viewBox="0 0 24 24"><path d="M5 20V9a7 7 0 0114 0v11"></path><path d="M9 20v-5a3 3 0 016 0v5M3 20h18"></path></svg></span><div class="factc-h">The arch went up in half a year</div><div class="factc-d">The Triumphal Arch was raised for the visit of Tsarevich Nicholas. Similar ones went up in Khabarovsk and Vladivostok, but <b>Blagoveshchensk's is the largest</b>.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#5FD8CE22;color:#5FD8CE"><svg viewBox="0 0 24 24"><path d="M2 6l20-3"></path><path d="M12 4.4V9"></path><rect x="8" y="9" width="8" height="7.5" rx="1.6"></rect><path d="M8 12.8h8"></path></svg></span><div class="factc-h">A cable car from country to country</div><div class="factc-d">The world's first cross-border cable car over the Amur. Cabins hold <b>up to 110 people each</b>, and it's just a few minutes over the river between two states.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#E0A1C822;color:#E0A1C8"><svg viewBox="0 0 24 24"><path d="M9 18V5l10-2v13"></path><circle cx="6.5" cy="18" r="2.5"></circle><circle cx="16.5" cy="16" r="2.5"></circle></svg></span><div class="factc-h">A balalaika meets a pipa</div><div class="factc-d">In Friendship Park, behind a Chinese pagoda stands a Soviet apartment block, and beside it — <b>a monument to the Russian balalaika and the Chinese pipa</b>. Peace, friendship, music.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#5FD8CE22;color:#5FD8CE"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 8.5v7M8.5 12h7"></path></svg></span><div class="factc-h">To China for your health</div><div class="factc-d">Heihe is developing services for Russian patients, including dentistry. Treatment outcomes and savings are not guaranteed. <a href="/stati/medical-tourism-heihe.html">Independent guide (Russian) →</a></div></div>
-      <div class="factc"><span class="factc-ico" style="background:#F0BE5522;color:#F0BE55"><svg viewBox="0 0 24 24"><path d="M4 12h16c0 3.4-2.4 6.3-5.8 7.3V21H9.8v-1.7C6.4 18.3 4 15.4 4 12z"></path><path d="M9.5 9c0-1.5 1-2 1-3.5M14 9c0-1.5 1-2 1-3.5"></path></svg></span><div class="factc-h">A portion is at least 400 grams</div><div class="factc-d">In Chinese cafés dishes are ordered <b>for everyone and placed in the middle of the table</b>. Nothing comes under 400 g — two people finishing three dishes is nearly impossible.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#6FB9E822;color:#6FB9E8"><svg viewBox="0 0 24 24"><path d="M6 20V10H4V6h3v2h3V6h4v2h3V6h3v4h-2v10"></path><path d="M3 20h18M10 20v-4h4v4"></path></svg></span><div class="factc-h">When cannon stood on the embankment</div><div class="factc-d">In 1900, during the Boxer Rebellion in China, the border by the city briefly became <b>a line of armed standoff</b> for a couple of months. Today that same bank has strolls and fountains.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#5FD8CE22;color:#5FD8CE"><svg viewBox="0 0 24 24"><path d="M12 20v-8M7 20v-5M17 20v-5M4.5 20v-3M19.5 20v-3"></path><path d="M12 12c0-2.5-1.5-4-1.5-6 0-1 .6-2 1.5-2.8.9.8 1.5 1.8 1.5 2.8 0 2-1.5 3.5-1.5 6z"></path><path d="M3 21h18"></path></svg></span><div class="factc-h">A fountain you walk through</div><div class="factc-d">On Lenin Square stands <b>Eurasia's largest walk-through light-and-music fountain</b>: nearly 3,000 m² of jets rise straight from the pavement. By day children dash through it; by night, a water-and-light show. The season opens on 1 May.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#F0BE5522;color:#F0BE55"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M19.4 4.6l-1.8 1.8M6.4 17.6l-1.8 1.8"></path></svg></span><div class="factc-h">Sunshine is the norm here</div><div class="factc-d">By climate references Blagoveshchensk has <b>about 186 sunny days a year</b> — more than half the calendar. July delivers up to 23 sunny days, and the frosty winter is almost always clear-skied.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#6FB9E822;color:#6FB9E8"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="10" rx="2.5"></rect><path d="M12 8V4M9 4h6"></path><circle cx="9.5" cy="13" r="1"></circle><circle cx="14.5" cy="13" r="1"></circle><path d="M9.5 15.8h5M5 12H3M21 12h-2"></path></svg></span><div class="factc-h">An AI censor in the museum</div><div class="factc-d">At the museum they asked China's DeepSeek about that conflict — it <b>politely declined to answer</b>. ChatGPT told all. One question, different countries, different answers.</div></div>
+      <div class="factc"><div class="factc-media"><span class="factc-ico" style="background:#6FB9E822;color:#6FB9E8"><svg viewBox="0 0 24 24"><path d="M3 20V9l4-2v13M17 20V7l4 2v11"></path><path d="M9.5 15c.8 0 .8.8 1.7.8s.9-.8 1.7-.8"></path><path d="M2 20h20"></path></svg></span><span class="factc-photo-wrap"><img class="factc-photo" src="/assets/photo/amur-heihe.jpg" alt="The Amur and Heihe seen from the Blagoveshchensk embankment" data-i18n-alt="Амур и Хэйхэ с набережной Благовещенска" loading="lazy" decoding="async" style="object-position:center 52%"></span></div><div class="factc-h">750 metres — and you're in another world</div><div class="factc-d">From the embankment you can watch Chinese Heihe go about its day. <b>The world's only pair of cities of two countries</b> standing this close: their own language, food, money and way of life — across a single river.</div></div>
+      <div class="factc"><div class="factc-media"><span class="factc-ico" style="background:#F0BE5522;color:#F0BE55"><svg viewBox="0 0 24 24"><path d="M4 15l1.6-4.6A2 2 0 017.5 9h9a2 2 0 011.9 1.4L20 15M4 15v4h2.5M4 15h16v4h-2.5"></path><circle cx="7.5" cy="19" r="1.5"></circle><circle cx="16.5" cy="19" r="1.5"></circle></svg></span><span class="factc-photo-wrap" data-photo-kind="ai"><img class="factc-photo" src="/assets/photo/fact-illustration-rhd.jpg" alt="AI illustration: right-hand-drive car" data-i18n-alt="ИИ-иллюстрация: автомобиль с правым рулём" loading="lazy" decoding="async" style="object-position:center 50%"></span></div><div class="factc-h">Nearly every car is right-hand drive</div><div class="factc-d">About <b>90% of cars are right-hand drive</b>, and the taxi driver sits on the right. A Far Eastern habit that visitors get used to within a day.</div></div>
+      <div class="factc"><div class="factc-media"><span class="factc-ico" style="background:#E0A1C822;color:#E0A1C8"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="12" rx="2"></rect><path d="M9 8V6a2 2 0 012-2h2a2 2 0 012 2v2M9 12h6"></path></svg></span><span class="factc-photo-wrap" data-photo-kind="ai"><img class="factc-photo" src="/assets/photo/fact-illustration-shuttle.jpg" alt="AI illustration of a shuttle trader, not a photograph of the monument" data-i18n-alt="ИИ-иллюстрация: образ челночного торговца, не фото памятника" loading="lazy" decoding="async" style="object-position:center 44%"></span></div><div class="factc-h">A monument to the shuttle trader</div><div class="factc-d">In the 1990s the "bricks" — human couriers — hauled <b>over 30 tonnes of goods a day</b> across the Amur. Shuttle trading kept the city afloat when the economy stalled. It got its own monument.</div></div>
+      <div class="factc"><div class="factc-media"><span class="factc-ico" style="background:#5FD8CE22;color:#5FD8CE"><svg viewBox="0 0 24 24"><path d="M4 9a8 8 0 0114-2M20 15a8 8 0 01-14 2"></path><path d="M18 3v4h-4M6 21v-4h4"></path></svg></span><span class="factc-photo-wrap"><img class="factc-photo" src="/assets/photo/hh-ulica-solnce.jpg" alt="Sunlit street in Heihe with a hotel" data-i18n-alt="Солнечная улица Хэйхэ с гостиницей" loading="lazy" decoding="async" style="object-position:center 50%"></span></div><div class="factc-h">The yuan flipped everything</div><div class="factc-d">When the yuan cost 3–5 ₽, Russians went to Heihe for everything. Now the yuan is 12–13 ₽ — and <b>it's the Chinese who come to shop in Blagoveshchensk</b>.</div></div>
+      <div class="factc"><div class="factc-media"><span class="factc-ico" style="background:#F0BE5522;color:#F0BE55"><svg viewBox="0 0 24 24"><circle cx="12" cy="15.5" r="3.2"></circle><circle cx="6.8" cy="11.5" r="1.5"></circle><circle cx="10.2" cy="8.8" r="1.5"></circle><circle cx="13.8" cy="8.8" r="1.5"></circle><circle cx="17.2" cy="11.5" r="1.5"></circle></svg></span><span class="factc-photo-wrap"><img class="factc-photo" src="/assets/photo/drujok.jpg" alt="Druzhok the dog sculpture on the Blagoveshchensk embankment" data-i18n-alt="Скульптура пса Дружка на набережной Благовещенска" loading="lazy" decoding="async" style="object-position:center 55%"></span></div><div class="factc-h">Druzhok, the embankment dog</div><div class="factc-d">In the 2013 flood the Amur rose to a record 822 cm (over 8 metres) and swamped 126 settlements in the region. A dog waited days for his owners on the porch of a flooded house — now <b>a bronze Druzhok "guards the whole city"</b>.</div></div>
+      <div class="factc"><div class="factc-media"><span class="factc-ico" style="background:#E0A1C822;color:#E0A1C8"><svg viewBox="0 0 24 24"><path d="M5 20V9a7 7 0 0114 0v11"></path><path d="M9 20v-5a3 3 0 016 0v5M3 20h18"></path></svg></span><span class="factc-photo-wrap"><img class="factc-photo" src="/assets/photo/arka.jpg" alt="Triumphal Arch of Blagoveshchensk" data-i18n-alt="Триумфальная арка Благовещенска" loading="lazy" decoding="async" style="object-position:center 48%"></span></div><div class="factc-h">The arch went up in half a year</div><div class="factc-d">The Triumphal Arch was raised for the visit of Tsarevich Nicholas. Similar ones went up in Khabarovsk and Vladivostok, but <b>Blagoveshchensk's is the largest</b>.</div></div>
+      <div class="factc"><div class="factc-media"><span class="factc-ico" style="background:#5FD8CE22;color:#5FD8CE"><svg viewBox="0 0 24 24"><path d="M2 6l20-3"></path><path d="M12 4.4V9"></path><rect x="8" y="9" width="8" height="7.5" rx="1.6"></rect><path d="M8 12.8h8"></path></svg></span><span class="factc-photo-wrap" data-photo-kind="project"><img class="factc-photo" src="/assets/ropeway.jpg" alt="Design rendering of the cross-Amur cable car" data-i18n-alt="Проектная визуализация канатной дороги через Амур" loading="lazy" decoding="async" style="object-position:center 40%"></span></div><div class="factc-h">A cable car from country to country</div><div class="factc-d">The world's first cross-border cable car over the Amur. Cabins hold <b>up to 110 people each</b>, and it's just a few minutes over the river between two states.</div></div>
+      <div class="factc"><div class="factc-media"><span class="factc-ico" style="background:#E0A1C822;color:#E0A1C8"><svg viewBox="0 0 24 24"><path d="M9 18V5l10-2v13"></path><circle cx="6.5" cy="18" r="2.5"></circle><circle cx="16.5" cy="16" r="2.5"></circle></svg></span><span class="factc-photo-wrap" data-photo-kind="ai"><img class="factc-photo" src="/assets/photo/fact-illustration-instruments.jpg" alt="AI illustration of a Russian balalaika and a Chinese pipa, not a monument photograph" data-i18n-alt="ИИ-иллюстрация: русская балалайка и китайская пипа, не фото памятника" loading="lazy" decoding="async" style="object-position:center 50%"></span></div><div class="factc-h">A balalaika meets a pipa</div><div class="factc-d">In Friendship Park, behind a Chinese pagoda stands a Soviet apartment block, and beside it — <b>a monument to the Russian balalaika and the Chinese pipa</b>. Peace, friendship, music.</div></div>
+      <div class="factc"><div class="factc-media"><span class="factc-ico" style="background:#5FD8CE22;color:#5FD8CE"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 8.5v7M8.5 12h7"></path></svg></span><span class="factc-photo-wrap" data-photo-kind="ai"><img class="factc-photo" src="/assets/photo/medical-heihe-illustration.jpg" alt="AI illustration: Chinese dentist in a modern dental office" data-i18n-alt="ИИ-иллюстрация: китайский стоматолог в современном кабинете" loading="lazy" decoding="async" style="object-position:center 42%"></span></div><div class="factc-h">To China for your health</div><div class="factc-d">Heihe is developing services for Russian patients, including dentistry. Treatment outcomes and savings are not guaranteed. <a href="/stati/medical-tourism-heihe.html">Independent guide (Russian) →</a></div></div>
+      <div class="factc"><div class="factc-media"><span class="factc-ico" style="background:#F0BE5522;color:#F0BE55"><svg viewBox="0 0 24 24"><path d="M4 12h16c0 3.4-2.4 6.3-5.8 7.3V21H9.8v-1.7C6.4 18.3 4 15.4 4 12z"></path><path d="M9.5 9c0-1.5 1-2 1-3.5M14 9c0-1.5 1-2 1-3.5"></path></svg></span><span class="factc-photo-wrap" data-photo-kind="ai"><img class="factc-photo" src="/assets/photo/dish-guobaorou.jpg" alt="AI illustration: Chinese guobaorou dish" data-i18n-alt="ИИ-иллюстрация: блюдо китайской кухни гобаожоу" loading="lazy" decoding="async" style="object-position:center 51%"></span></div><div class="factc-h">A portion is at least 400 grams</div><div class="factc-d">In Chinese cafés dishes are ordered <b>for everyone and placed in the middle of the table</b>. Nothing comes under 400 g — two people finishing three dishes is nearly impossible.</div></div>
+      <div class="factc"><div class="factc-media"><span class="factc-ico" style="background:#6FB9E822;color:#6FB9E8"><svg viewBox="0 0 24 24"><path d="M6 20V10H4V6h3v2h3V6h4v2h3V6h3v4h-2v10"></path><path d="M3 20h18M10 20v-4h4v4"></path></svg></span><span class="factc-photo-wrap" data-photo-kind="archive"><img class="factc-photo" src="/assets/arch-1904.jpg" alt="The Triumphal Arch in an archival 1904 photograph, historical context" data-i18n-alt="Триумфальная арка на архивной фотографии 1904 года, исторический контекст" loading="lazy" decoding="async" style="object-position:center 49%"></span></div><div class="factc-h">When cannon stood on the embankment</div><div class="factc-d">In 1900, during the Boxer Rebellion in China, the border by the city briefly became <b>a line of armed standoff</b> for a couple of months. Today that same bank has strolls and fountains.</div></div>
+      <div class="factc"><div class="factc-media"><span class="factc-ico" style="background:#5FD8CE22;color:#5FD8CE"><svg viewBox="0 0 24 24"><path d="M12 20v-8M7 20v-5M17 20v-5M4.5 20v-3M19.5 20v-3"></path><path d="M12 12c0-2.5-1.5-4-1.5-6 0-1 .6-2 1.5-2.8.9.8 1.5 1.8 1.5 2.8 0 2-1.5 3.5-1.5 6z"></path><path d="M3 21h18"></path></svg></span><span class="factc-photo-wrap"><img class="factc-photo" src="/assets/photo/gal-fontan.jpg" alt="Musical light fountain on Lenin Square" data-i18n-alt="Светомузыкальный фонтан на площади Ленина" loading="lazy" decoding="async" style="object-position:center 54%"></span></div><div class="factc-h">A fountain you walk through</div><div class="factc-d">On Lenin Square stands <b>Eurasia's largest walk-through light-and-music fountain</b>: nearly 3,000 m² of jets rise straight from the pavement. By day children dash through it; by night, a water-and-light show. The season opens on 1 May.</div></div>
+      <div class="factc"><div class="factc-media"><span class="factc-ico" style="background:#F0BE5522;color:#F0BE55"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M19.4 4.6l-1.8 1.8M6.4 17.6l-1.8 1.8"></path></svg></span><span class="factc-photo-wrap"><img class="factc-photo" src="/assets/season-leto.jpg" alt="Sunny summer day by the Triumphal Arch in Blagoveshchensk" data-i18n-alt="Солнечный летний день у Триумфальной арки Благовещенска" loading="lazy" decoding="async" style="object-position:center 42%"></span></div><div class="factc-h">Sunshine is the norm here</div><div class="factc-d">By climate references Blagoveshchensk has <b>about 186 sunny days a year</b> — more than half the calendar. July delivers up to 23 sunny days, and the frosty winter is almost always clear-skied.</div></div>
+      <div class="factc"><div class="factc-media"><span class="factc-ico" style="background:#6FB9E822;color:#6FB9E8"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="10" rx="2.5"></rect><path d="M12 8V4M9 4h6"></path><circle cx="9.5" cy="13" r="1"></circle><circle cx="14.5" cy="13" r="1"></circle><path d="M9.5 15.8h5M5 12H3M21 12h-2"></path></svg></span><span class="factc-photo-wrap" data-photo-kind="ai"><img class="factc-photo" src="/assets/photo/fact-illustration-ai-museum.jpg" alt="AI illustration: a smartphone with an assistant in a museum" data-i18n-alt="ИИ-иллюстрация: смартфон с помощником в музее" loading="lazy" decoding="async" style="object-position:center 50%"></span></div><div class="factc-h">An AI censor in the museum</div><div class="factc-d">At the museum they asked China's DeepSeek about that conflict — it <b>politely declined to answer</b>. ChatGPT told all. One question, different countries, different answers.</div></div>
     </div>
   </div>
 </section>
@@ -2486,7 +2652,7 @@ const POINTS = [
   {id:4,name:"Краеведческий музей им. Новикова-Даурского",lat:50.25913,lng:127.52467,cat:"city",desc:"Один из старейших на Дальнем Востоке (осн. 1891). ~166 тыс. единиц хранения: от палеонтологии Приамурья до казачества и приграничья."},
   {id:5,name:"Канатная дорога Благовещенск–Хэйхэ",lat:50.26,lng:127.525,cat:"city",desc:"Первая в мире трансграничная канатка через госграницу. Натяжка каната через Амур завершена в июле 2026, запуск намечен на конец года. 2 кабины по 110 чел., 6–8 минут в пути."},
   {id:6,name:"Трансграничный мост через Амур",lat:50.2011,lng:127.60046,cat:"his",desc:"Первый автомост Россия–Китай (Кани-Курган, ~13 км от центра), открыт для грузов в 2022 году. С 2026-го пущены пассажирские автобусы Благовещенск–Хэйхэ.",img:"/assets/photo/gal-most.jpg"},
-  {id:7,name:"Площадь Ленина и «Трибуна Холл»",lat:50.25732,lng:127.53458,cat:"city",desc:"Сердце города после реконструкции: крупнейший в Евразии пешеходный светомузыкальный фонтан (~3 000 м², сезон с 1 мая, вечером — водно-световое шоу), динопарк с 10-метровым амурозавром, интерактивный музей динозавров и космопарк «Амурский» с VR-полётами, 75-метровый флагшток.",img:"/assets/photo/pt-ploshchad.jpg"},
+  {id:7,name:"Площадь Ленина и «Трибуна Холл»",lat:50.25732,lng:127.53458,cat:"city",desc:"Сердце города после реконструкции: пешеходный светомузыкальный фонтан (~3 000 м², летний сезон), 75-метровый флагшток, прогулочная зона и культурные пространства «Трибуна Холл». Динопарк и Дом российско-китайской дружбы отмечены отдельно.",img:"/assets/photo/pt-ploshchad.jpg"},
   {id:8,name:"Общественно-культурный центр (ОКЦ)",lat:50.25558,lng:127.54495,cat:"city",desc:"Крупнейшая концертно-выставочная площадка города. «Дом» многих событий кинофестиваля «Амурская осень»."},
   {id:9,name:"Первомайский парк",lat:50.24766,lng:127.56965,cat:"city",desc:"Старейший парк города: тенистые аллеи, аттракционы, детские площадки. Приятно погулять."},
   {id:10,name:"Памятник Муравьёву-Амурскому",lat:50.25603,lng:127.52677,cat:"his",desc:"Бронзовая фигура основателя города и «собирателя» Приамурья на набережной. Смотрит на Амур и Китай.",img:"/assets/photo/gal-muravyov.jpg"},
@@ -2494,7 +2660,8 @@ const POINTS = [
   {id:12,name:"Пожарная каланча",lat:50.26089,lng:127.55525,cat:"his",desc:"Кирпичная башня 1909–1914 годов в духе замковой архитектуры. Доминанта исторической Амурской улицы, символ купеческого Благовещенска."},
   {id:13,name:"Парк Дружбы",lat:50.29438,lng:127.52753,cat:"city",desc:"Зелёная зона в китайском стиле с искусственным водопадом и скейт-парком — знак приграничного соседства."},
   {id:14,name:"Благовещенское «кладбище динозавров»",lat:50.28,lng:127.485,cat:"nat",desc:"Городское захоронение позднемеловых ящеров (амурозавры и другие гадрозавры) прямо в черте города, район ул. Нагорной. Одно из богатейших в России; раскопки ведёт Амурский научный центр."},
-  {id:15,name:"Музей палеонтологии АмурНЦ ДВО РАН",lat:50.26068,lng:127.51782,cat:"city",desc:"Диорамы и подлинные кости динозавров и мамонтов Приамурья. Научная база городского «кладбища динозавров»."},
+  {id:15,name:"Амурский динопарк",lat:50.25524339,lng:127.53162824,cat:"city",desc:"Двухэтажный интерактивный музей открылся 6 июня 2026 года на набережной у площади Ленина. Более 20 фигур древних животных, в том числе 10-метровый амурозавр, находки Приамурья, интерактивные экспонаты и цифровой гид.",address:"Площадь Ленина, 14, корп. 27",link:"https://www.afisha.ru/blagoveshensk/other/amurskiy-dinopark-401268/",linkLabel:"Билеты и фотографии",img:"/assets/photo/pt-amur-dinopark.jpg",alt:"ИИ-иллюстрация: экспозиция динозавров в интерактивном музее, не фотография Амурского динопарка",credit:"ИИ-иллюстрация · реальные фото открытия: Порт Амур",creditUrl:"https://portamur.ru/news/detail/pervyiy-v-strane-interaktivnyiy-dinopark-otkryili-v-blagoveschenske/"},
+  {id:24,name:"Дом российско-китайской дружбы",lat:50.2552,lng:127.53524,cat:"city",desc:"Интерактивный выставочный центр на «Золотой миле», открытый в октябре 2025 года: восемь залов о культуре и традициях России и Китая, мультимедийные выставки и проекционное шоу.",address:"Набережная, «Золотая миля», площадь Ленина",link:"https://domrkd.ru/",linkLabel:"Официальный сайт и посещение",img:"/assets/photo/pt-dom-rossiysko-kitayskoy-druzhby.jpg",alt:"Дом российско-китайской дружбы, Благовещенск, январь 2026 года",credit:"Фото: SmallSonMarex, Wikimedia Commons (CC0)",creditUrl:"https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE-%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%B4%D1%80%D1%83%D0%B6%D0%B1%D1%8B%2C_%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D1%81%D0%BA_03.01.2026.jpg"},
   {id:16,name:"Турбаза и санатории Мухинка",lat:50.54197,lng:127.6534,cat:"spa",desc:"Популярная зона отдыха на берегу Зеи, ~35 км севернее города. Сосновый бор, санатории, базы. Летний отдых горожан."},
   {id:17,name:"Космодром Восточный / Циолковский",lat:51.88455,lng:128.33478,cat:"city",desc:"Новая космическая эпоха Приамурья, ~180 км от Благовещенска (3–4 ч). Экскурсии по предварительной заявке, смотровые площадки при пусках."},
   {id:18,name:"Албазинский острог",lat:53.3804,lng:124.07863,cat:"his",desc:"Первое русское поселение на Амуре (1651) и место героической обороны 1685–1686 годов. Ныне музейно-культурный центр и реконструкция острога (Сковородинский р-н)."},
@@ -2512,7 +2679,8 @@ const ACT = [
   {id:"museum",name:"Краеведческий музей им. Новикова-Даурского",desc:"Один из старейших на Дальнем Востоке: палеонтология, казачество, приграничье.",cost:300,tags:["his","city"],int:["history","city","culture"],season:"all",level:"easy",first:1,kidsFriendly:1},
   {id:"kanatka",name:"Канатная дорога в Хэйхэ",desc:"Первая в мире трансграничная канатка через Амур в Китай (запуск конца 2026). Кабина — 6–8 минут над границей.",cost:1500,tags:["city","off"],int:["city","culture","off"],season:"all",level:"easy",first:1},
   {id:"heihe",name:"Поездка в китайский Хэйхэ",desc:"Сосед за рекой: рынки, кухня, массаж. Нужен загранпаспорт; автобус по мосту или паром.",cost:5000,tags:["off","gas","city"],int:["culture","gastro","city","off"],season:"all",level:"medium"},
-  {id:"paleo",name:"Музей палеонтологии + «кладбище динозавров»",desc:"Кости позднемеловых ящеров прямо из городского захоронения. Восторг для детей и взрослых.",cost:400,tags:["his","city"],int:["history","city","culture"],season:"all",level:"easy",first:1,kidsFriendly:1},
+  {id:"paleo",name:"Амурский динопарк",desc:"Интерактивная экспозиция древних животных и находок Приамурья у площади Ленина.",cost:800,tags:["city"],int:["history","city","culture"],season:"all",level:"easy",kidsFriendly:1},
+  {id:"friendship",name:"Дом российско-китайской дружбы",desc:"Восемь залов о культурах и традициях России и Китая.",cost:600,tags:["city"],int:["history","city","culture"],season:"all",level:"easy",kidsFriendly:1},
   {id:"kupech",name:"Купеческий центр пешком",desc:"Пожарная каланча, каменные особняки, Амурская улица — прогулка по «Амурскому Чикаго».",cost:0,tags:["his","city"],int:["history","city","culture"],season:"all",level:"easy"},
   {id:"muhinka",name:"Отдых на Зее (Мухинка)",desc:"Сосновый бор и берег Зеи в ~35 км: базы, санатории, купание летом.",cost:2000,tags:["spa","nat","fam"],int:["spa","nature","city"],season:"summer,autumn",level:"easy",kidsFriendly:1},
   {id:"lotos",name:"Озеро лотосов у Ивановки",desc:"Краснокнижный лотос Комарова, цветёт в июле–августе. ~40 км, лучшая летняя фотолокация.",cost:2500,tags:["nat","off"],int:["nature","off"],season:"summer",level:"medium"},
@@ -2535,7 +2703,7 @@ const ACT = [
    у них координат нет, на карте они не рисуются. */
 const ACT_POINTS = {
   naberezhnaya:[1,20], arch:[2,10], sobor:[3], museum:[4], kanatka:[5],
-  heihe:[6], paleo:[15,14], kupech:[12,7], muhinka:[16], lotos:[19],
+  heihe:[6], paleo:[15], friendship:[24], kupech:[12,7], muhinka:[16], lotos:[19],
   vostochny:[17], albazino:[18], bridge:[6], kazak:[21], park:[9],
   teatr:[11], amurosen:[8], ice:[1]
 };
@@ -3195,7 +3363,7 @@ function renderMapPoints(){
 }
 function pointPopupHtml(p){
   const c=CATC[p.cat];
-  return `<div class="pin-pop">${p.img?`<img src="${p.img}" alt="${p.name}" loading="lazy" onerror="this.style.display='none'">`:''}<span class="pc" style="background:${c}22;color:${c}">${T(CATL[p.cat])}</span><h5>${T(p.name)}</h5><p>${T(p.desc)}</p></div>`;
+  return `<div class="pin-pop">${p.img?`<img src="${p.img}" alt="${T(p.alt||p.name)}" loading="lazy" onerror="this.style.display='none'">`:''}<span class="pc" style="background:${c}22;color:${c}">${T(CATL[p.cat])}</span><h5>${T(p.name)}</h5><p>${T(p.desc)}</p>${p.address?`<p class="pin-address">${T(p.address)}</p>`:''}${p.note?`<small>${T(p.note)}</small>`:''}${p.link?`<p><a href="${p.link}" target="_blank" rel="noopener noreferrer">${T(p.linkLabel)} ↗</a></p>`:''}${p.credit?`<small><a href="${p.creditUrl}" target="_blank" rel="noopener noreferrer">${T(p.credit)}</a></small>`:''}</div>`;
 }
 function filterMap(cat){activeMapCat=cat;renderMapPoints();}
 
@@ -3912,7 +4080,7 @@ const I18N_SEL=['.nav-link','.nav-cta','.brand','.hero .eyebrow','.hero-h','.her
   '.story-num','.story-card h3','.story-card p','.story-tag','.story-hint',
   '.gal-cap','.gal-h','.now-t','#now-text',
   '.field label','.coop-contact-name','.foot-privacy',
-  '.foot-lead','.foot-h','.foot-sub','.foot-cta .btn','.foot-init','.foot-upd','.foot-meta','#loader .lw','#map-fit-all','.map-cluster-note','.medical-note','.medical-actions a','.medical-caption'];
+  '.foot-lead','.foot-h','.foot-sub','.foot-cta .btn','.foot-init','.foot-upd','.foot-meta','#loader .lw','#map-fit-all','.map-cluster-note','.medical-note','.medical-actions a','.medical-caption','.map-new-card h4','.map-new-card p','.map-new-card a'];
 const i18nNorm=s=>s.replace(/\s+/g,' ').trim();
 let LANG=(function(){
   /* на статических /en/ и /cn/ язык задан самой страницей: отметка в localStorage
