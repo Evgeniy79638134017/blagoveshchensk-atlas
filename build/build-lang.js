@@ -35,17 +35,16 @@ const LANGS = [
     dict: 'lang-en.js', dictVar: 'EN',
     ldName: 'Blagoveshchensk: what to see, routes, a trip to Heihe',
     supply: [
-      'A passport valid for at least six more months',
-      'Cash yuan — Russian cards do not work in China'
+      "Valid passport", "Payment method accepted in China"
     ],
     howto: {
       name: 'How to get from Blagoveshchensk to Heihe in China',
-      description: 'Heihe sits across the Amur, 750 metres from Blagoveshchensk. Russians have needed no visa since September 2025, and the trip fits into a single day. Steps and prices as of August 2026.',
+      description: "Heihe is across roughly 750 metres of water. Visa-free entry applies to Russian citizens travelling for eligible purposes, including tourism. Choose an operating crossing, and check both tickets and your budget in advance.",
       steps: [
-        ['Check your passport', 'No visa is required: the visa-free regime for Russian citizens has been in force since 15 September 2025 for stays of up to 30 days and is extended until 31 December 2027. Your passport must be valid for at least six more months.'],
-        ['Pick the crossing', 'The boat across the Amur runs from May to October, departures between 10:00 and 16:00, about 3,780 ₽ out and 2,520 ₽ back. The bus over the first Russia–China road bridge runs all year, first departure 07:30, about 2,650 ₽ one way, roughly 2 hours 20 minutes including the border. In winter there is also a pontoon crossing.'],
-        ['Change money in advance', 'It is easier to buy yuan at a bank in Blagoveshchensk. Visa and Mastercard do not work in China; tourist spots often take roubles but at a poor rate. Locals pay with Alipay and WeChat Pay.'],
-        ['Mind the time difference', 'Heihe runs on Beijing time — one hour behind Blagoveshchensk. Plan the return with a margin: both sides run border control.']
+        ["Check passport and entry conditions","Russian citizens with ordinary passports may enter China visa-free for up to 30 days for tourism, business, family or friend visits, exchanges and transit. The arrangement is extended through 31 December 2028 (Chinese Consulate General, 4 December 2026). For other purposes, including a trip specifically for planned medical treatment, ask the consulate about visa requirements in advance. Check passport validity and entry conditions."],
+        ["Pick an operating crossing","On 19 December, 2,625 ₽ one way; roughly 2 h 20 min including controls. The ticket office lists six departures in each direction, with different booking windows. Check the specific service and the time zone shown on the ticket. Fares observed on 19 December: 3,780 ₽ outbound and 2,520 ₽ return per passenger, before the online fee. Summer riverboats are a separate season and fare; check when navigation opens. The pontoon is being prepared for winter operation, expected in late December or early January after safety checks. A 15 December update described construction of the cable-car checkpoint; passenger opening and fares are not confirmed."],
+        ["Prepare payment","Confirm accepted payment methods before departure."],
+        ["Mind the time difference","Heihe uses Beijing time, one hour behind Blagoveshchensk. Check the time zone for each departure on your ticket; do not assume all times use the same zone."]
       ]
     }
   },
@@ -54,17 +53,16 @@ const LANGS = [
     dict: 'lang-zh.js', dictVar: 'ZH',
     ldName: '布拉戈维申斯克：看什么、怎么玩、如何去黑河',
     supply: [
-      '有效期还有6个月以上的护照',
-      '现金人民币——俄罗斯银行卡在中国用不了'
+      "有效护照", "在中国可使用的付款方式"
     ],
     howto: {
       name: '如何从布拉戈维申斯克前往中国黑河',
-      description: '黑河就在阿穆尔河对岸，距布拉戈维申斯克750米。自2025年9月起俄罗斯公民免签，一天之内就能往返。以下为2026年8月的流程与价格。',
+      description: "黑河就在约750米宽的江面彼岸。俄罗斯公民符合规定目的（包括旅游）可免签入境。请选择已运营的过境方式，提前确认往返车票和预算。",
       steps: [
-        ['查看护照', '不需要签证：自2025年9月15日起对俄罗斯公民实行免签，停留不超过30天，该安排已延长至2027年12月31日。护照有效期需还有6个月以上。'],
-        ['选择过江方式', '游船通航期为5月至10月，10:00至16:00发船，去程约3780卢布，回程约2520卢布。走首座中俄公路大桥的班车全年通行，首班07:30，单程约2650卢布，含过关约2小时20分。冬季还有浮桥通道。'],
-        ['提前换好钱', '在布拉戈维申斯克的银行换人民币更方便。Visa和万事达卡在中国用不了；旅游点常收卢布，但汇率较差。当地人主要用支付宝和微信支付。'],
-        ['注意时差', '黑河用北京时间，比布拉戈维申斯克晚一小时。回程时间要留余量：两边都要过关。']
+        ["确认护照及入境条件","持俄罗斯普通护照人员可因旅游、商务、探亲访友、交流和过境免签入境中国，停留不超过30天；政策延长至2028年12月31日（中国总领事馆2026年12月4日公告）。其他目的，包括专程计划性就医，请提前向领事部门确认签证要求及护照有效性、入境条件。"],
+        ["选择正在运营的过境方式","12月19日单程2625卢布，含边检预计约2小时20分。售票系统两方向各有六个班次，预售期限不同。请核实实际班次及车票时区。 12月19日票价页面显示：每人去程3780卢布、回程2520卢布，未含网络手续费。夏季游船为另一个运营季和票价，请在通航时确认。 浮桥正在为冬季运营做准备，预计通过安全检查后于12月底至1月初开通。12月15日索道消息涉及口岸建设，客运开通及票价均未确认。"],
+        ["提前准备付款","出发前确认可用的付款方式。"],
+        ["注意时差","黑河使用北京时间，比布拉戈维申斯克晚一小时。请确认车票上每一班次的时区，不要自行假定所有时刻均用同一时区。"]
       ]
     }
   }
