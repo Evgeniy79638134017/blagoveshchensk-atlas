@@ -2,6 +2,7 @@
    значение — английский. Движок i18n в index.html подменяет текст по совпадению ключа.
    Нет ключа — на сайте остаётся русский. Правьте свободно: сборки нет, файл статичный. */
 window.EN = {
+  "Афиша проверена 19.12.2026. Время — благовещенское. Расписание и билеты уточняйте у организаторов. Изображения — тематические ИИ-иллюстрации, не фотографии конкретных предстоящих событий.": "Listings checked 19 Dec 2026. Times are local. Check schedule and tickets with organisers. Images are themed AI illustrations, not photographs of the actual upcoming events.",
   '@title': `Blagoveshchensk: what to see, trips and a visit to Heihe — Amur Atlas guide`,
   '@desc': `A local's guide to Blagoveshchensk: 23 map points, a trip planner with a budget, how to cross into China's Heihe visa-free, the cable car, seasons and prices. Verified facts, July 2026.`,
 
