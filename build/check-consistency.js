@@ -1,6 +1,6 @@
 /* Offline prepublication cross-page checks. Run from any directory: node build/check-consistency.js */
 'use strict';
-const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
 const base=path.resolve(__dirname,'..'),read=f=>fs.readFileSync(path.join(base,f),'utf8');
 const plain=s=>s.replace(/<[^>]+>/g,'').replace(/&nbsp;|&#160;/g,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;|&apos;/g,"'").replace(/\s+/g,' ').trim();
 // Baseline verified 19–20 December 2026. Update only with source evidence.
@@ -27,9 +27,26 @@ for(const page of pages){
  assert(html.includes('>${i+1}</text>')&&!html.includes(">'+(i+1)+'</text>"),`${page}: story marker`);
  for(const link of ['/stati/medical-tourism-heihe.html','/stati/checklist-lechenie-zubov-v-heihe.html'])assert(html.includes(`href="${link}"`)&&fs.existsSync(path.join(base,link.slice(1))),`${page}: medical link ${link}`);
  assert.equal((html.match(/id="medical-tourism"/g)||[]).length,1,`${page}: medical section`);
+ const dishes=[...html.matchAll(/<img class="dish-photo" src="([^"]+)" alt="([^"]+)"/g)];
+ assert.equal(dishes.length,8,`${page}: eight static dish photos`);
+ const hashes=new Set();for(const m of dishes){assert(m[2].length>=(page.startsWith('cn/')?5:9),`${page}: descriptive food alt`);const file=path.join(base,m[1].slice(1));assert(fs.existsSync(file),`${page}: food photo ${m[1]}`);hashes.add(crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex'));}
+ assert.equal(hashes.size,8,`${page}: distinct dish photos`);
+ assert.equal((html.match(/class="ba(?: ba-landscape)?" id="ba(?:-[^"]+)?"/g)||[]).length,4,`${page}: four historical sliders`);
+ for(const b of ['vokzal','mavritaniya','sud'])for(const era of ['old','now'])assert(html.includes(`src="/assets/photo/bldg-${b}-${era}.jpg"`)&&fs.existsSync(path.join(base,`assets/photo/bldg-${b}-${era}.jpg`)),`${page}: historical ${b}-${era}`);
+ // Exercise the actual slider initializer with four independent DOM stubs.
+ const slider=html.match(/\/\* ---------- СЛАЙДЕР ДО\/ПОСЛЕ ---------- \*\/\s*([\s\S]*?)(?=\/\* ---------- LIGHTBOX)/)?.[1];assert(slider,`${page}: slider code`);
+ const mock=()=>{const data={'.ba-top':{style:{}},'.ba-line':{style:{}},'.ba-knob':{style:{}},'input[type=range]':{value:50,addEventListener(t,f){this.onInput=f;}}};return {data,querySelector:k=>data[k]};};
+ const sliders=Array.from({length:4},mock);vm.runInNewContext(slider,{document:{querySelectorAll:()=>sliders}});sliders[2].data['input[type=range]'].value=73;sliders[2].data['input[type=range]'].onInput();assert.equal(sliders[2].data['.ba-line'].style.left,'73%');assert.equal(sliders[0].data['.ba-line'].style.left,'50%');
+ assert(html.includes('medical-heihe-illustration.jpg'),`${page}: relevant medical picture`);
  console.log(`PASS ${page}: JS, schema, FAQ, visa, fares, map, medical links`);
 }
 for(const f of ['lang-en.js','lang-zh.js','build/build-lang.js'])new vm.Script(read(f),{filename:f});
 const sitemap=read('sitemap.xml');for(const suffix of ['','en/','cn/']) assert(sitemap.includes(`<loc>https://visitblg.ru/${suffix}</loc>`));
+for(const [slug,img] of [['medical-tourism-heihe','medical-heihe-illustration'],['medicinskiy-turizm-v-heihe','medical-heihe-reception'],['stomatologiya-v-heihe','medical-heihe-dental-consult'],['skolko-stoit-lechenie-zubov-v-heihe','medical-heihe-price-plan'],['checklist-lechenie-zubov-v-heihe','medical-heihe-checklist']]){
+ const file=`stati/${slug}.html`,imgUrl=`https://visitblg.ru/assets/photo/${img}.jpg`,html=read(file);
+ assert(sitemap.includes(`<loc>https://visitblg.ru/${file}</loc>`),`${file}: sitemap entry`);
+ assert(html.includes(`content="${imgUrl}"`)&&html.includes(`src="/assets/photo/${img}.jpg"`)&&sitemap.includes(`<image:loc>${imgUrl}</image:loc>`),`${file}: cover, OG and sitemap`);
+ assert(fs.existsSync(path.join(base,'assets/photo',img+'.jpg')),`${file}: image file`);
+}
 assert(read('llms.txt').includes(`31.12.${expectedVisaYear}`));
 console.log('PASS dictionaries, language builder, sitemap, llms.txt');

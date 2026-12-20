@@ -136,6 +136,11 @@ function build(lang) {
     if (val !== undefined) { img.setAttribute('alt', val); altHit++; }
   }
 
+  for (const el of root.querySelectorAll('[data-i18n-aria]')) {
+    const val = dict[norm(el.getAttribute('data-i18n-aria'))];
+    if (val !== undefined) el.setAttribute('aria-label', val);
+  }
+
   /* 1в. калькулятор поездки в Хэйхэ снимается с языковых версий.
      Он считает, во что обойдётся русскому съездить в Китай: переправа,
      ночёвка в Хэйхэ, траты в юанях. Гостю из самого Хэйхэ считать нечего,
