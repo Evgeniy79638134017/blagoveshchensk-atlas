@@ -1,0 +1,40 @@
+name: Site consistency
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      notify_indexnow:
+        description: Submit changed public URLs to IndexNow after deployment
+        type: boolean
+        default: false
+      urls:
+        description: Space-separated changed visitblg.ru URLs
+        type: string
+        default: 'https://visitblg.ru/ https://visitblg.ru/en/ https://visitblg.ru/cn/ https://visitblg.ru/stati/bilety-blagoveshchensk-heihe/ https://visitblg.ru/stati/medical-tourism-heihe.html https://visitblg.ru/stati/checklist-lechenie-zubov-v-heihe.html'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate published languages and structured data
+        run: node build/check-consistency.js
+      - name: Notify IndexNow (requested manual run only)
+        if: github.event_name == 'workflow_dispatch' && inputs.notify_indexnow && github.ref == 'refs/heads/main'
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          read -r -a urls <<< "$URLS"
+          if [ "${#urls[@]}" -eq 0 ]; then echo 'No changed URLs supplied'; exit 1; fi
+          for url in "${urls[@]}"; do
+            case "$url" in https://visitblg.ru/*) ;; *) echo 'Only visitblg.ru URLs accepted'; exit 1 ;; esac
+          done
+          node build/indexnow.js "${urls[@]}"
