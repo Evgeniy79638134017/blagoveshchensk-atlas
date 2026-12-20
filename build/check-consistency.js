@@ -8,6 +8,9 @@ const expectedVisaYear='2028', fares={bus:5250,svp:6300,svpBus:6405,busSvp:5145}
 const pages=['index.html','en/index.html','cn/index.html'];
 for(const page of pages){
  const html=read(page),blocks=[];
+ assert(!/<form\b[^>]*coop|coop-form|formEndpoint|ilab-form\.79638134017z\.workers\.dev|Заявка идёт через сервисы за пределами России|俄罗斯境外的服务|services outside Russia/i.test(html),page+': contact-only feedback');
+ assert(/<a class="btn btn-primary coop-contact-link" href="https:\/\/t\.me\/evgen_isch"/.test(html),page+': personal Telegram link');
+ assert(html.includes("form-action 'none'"),page+': no form submission');
  for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)){
   if(m[1].includes('application/ld+json'))blocks.push(JSON.parse(m[2]));else if(!m[1].includes('src='))new vm.Script(m[2],{filename:page});
  }
@@ -35,12 +38,17 @@ for(const page of pages){
  assert.equal(dishes.length,8,`${page}: eight static dish photos`);
  const hashes=new Set();for(const m of dishes){assert(m[2].length>=(page.startsWith('cn/')?5:9),`${page}: descriptive food alt`);const file=path.join(base,m[1].slice(1));assert(fs.existsSync(file),`${page}: food photo ${m[1]}`);hashes.add(crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex'));}
  assert.equal(hashes.size,8,`${page}: distinct dish photos`);
- assert.equal((html.match(/class="ba(?: ba-landscape)?" id="ba(?:-[^"]+)?"/g)||[]).length,4,`${page}: four historical sliders`);
- for(const b of ['vokzal','mavritaniya','sud'])for(const era of ['old','now'])assert(html.includes(`src="/assets/photo/bldg-${b}-${era}.jpg"`)&&fs.existsSync(path.join(base,`assets/photo/bldg-${b}-${era}.jpg`)),`${page}: historical ${b}-${era}`);
- // Exercise the actual slider initializer with four independent DOM stubs.
+ assert.equal((html.match(/class="ba(?: ba-landscape)?" id="ba(?:-[^"]+)?"/g)||[]).length,10,`${page}: ten historical sliders`);
+ for(const b of ['vokzal','mavritaniya','sud','churin','gimnaziya-m','larin','gimnaziya','1812','seminariya'])for(const era of ['old','now'])assert(html.includes(`src="/assets/photo/bldg-${b}-${era}.jpg"`)&&fs.existsSync(path.join(base,`assets/photo/bldg-${b}-${era}.jpg`)),`${page}: historical ${b}-${era}`);
+ assert.equal((html.match(/<details class="ba-card">/g)||[]).length,9,`${page}: nine collapsed comparisons`);
+ const pointSource=html.match(/const POINTS = \[([\s\S]*?)\];/);assert(pointSource,`${page}: map points`);
+ const points=vm.runInNewContext('['+pointSource[1]+']');assert.equal(points.length,24);assert(points.some(p=>p.id===15&&p.name==='Амурский динопарк'));assert(points.some(p=>p.id===24&&p.name==='Дом российско-китайской дружбы'));
+ assert.equal(new Set(points.map(p=>p.id)).size,24,`${page}: unique map IDs`);
+ assert.equal((html.match(/class="factc-photo"/g)||[]).length,14,`${page}: 14 facts photos`);
+ // Exercise ten independent sliders.
  const slider=html.match(/\/\* ---------- СЛАЙДЕР ДО\/ПОСЛЕ ---------- \*\/\s*([\s\S]*?)(?=\/\* ---------- LIGHTBOX)/)?.[1];assert(slider,`${page}: slider code`);
  const mock=()=>{const data={'.ba-top':{style:{}},'.ba-line':{style:{}},'.ba-knob':{style:{}},'input[type=range]':{value:50,addEventListener(t,f){this.onInput=f;}}};return {data,querySelector:k=>data[k]};};
- const sliders=Array.from({length:4},mock);vm.runInNewContext(slider,{document:{querySelectorAll:()=>sliders}});sliders[2].data['input[type=range]'].value=73;sliders[2].data['input[type=range]'].onInput();assert.equal(sliders[2].data['.ba-line'].style.left,'73%');assert.equal(sliders[0].data['.ba-line'].style.left,'50%');
+ const sliders=Array.from({length:10},mock);vm.runInNewContext(slider,{document:{querySelectorAll:()=>sliders}});sliders[2].data['input[type=range]'].value=73;sliders[2].data['input[type=range]'].onInput();assert.equal(sliders[2].data['.ba-line'].style.left,'73%');assert.equal(sliders[0].data['.ba-line'].style.left,'50%');
  assert(html.includes('medical-heihe-illustration.jpg'),`${page}: relevant medical picture`);
  console.log(`PASS ${page}: JS, schema, FAQ, visa, fares, map, medical links`);
 }
@@ -53,4 +61,5 @@ for(const [slug,img] of [['medical-tourism-heihe','medical-heihe-illustration'],
  assert(fs.existsSync(path.join(base,'assets/photo',img+'.jpg')),`${file}: image file`);
 }
 assert(read('llms.txt').includes(`31.12.${expectedVisaYear}`));
-console.log('PASS dictionaries, language builder, sitemap, llms.txt');
+assert(!/за пределами России|Cloudflare Workers|Форма отправляет заявку/.test(read('privacy.html')));assert(read('privacy.html').includes('https://t.me/evgen_isch'));assert(!/На странице есть форма «Сотрудничество»/.test(read('llms.txt')));
+console.log('PASS dictionaries, language builder, sitemap, llms.txt, contact-only feedback');

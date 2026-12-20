@@ -30,7 +30,7 @@
 - Палитра категорий карты — набор **Okabe-Ito (colorblind-safe)**: `--c-nat #009E73`, `--c-sea #2E9AD1`, `--c-his #C56AA0`, `--c-gas #E69F00`, `--c-spa #D55E00`, `--c-city #0072B2`. Менять — только сохраняя контраст.
 
 ## Структура данных (в `<script>` внизу)
-- `POINTS[]` — 23 точки карты: `{id,name,lat,lng,cat,desc,img?}`. Категории: nat/sea/his/gas/spa/city.
+- `POINTS[]` — 24 точки карты: `{id,name,lat,lng,cat,desc,img?}`. Категории: nat/sea/his/gas/spa/city.
 - `ACT[]` — активности для конструктора маршрута (теги, интересы, сезон, стоимость).
 - `FALLBACK_EVENTS[]` — встроенная афиша; Google Sheets подключается через `SHEET_CSV_URL` (публикация листа в CSV), парсер `parseCsv` в JS.
 - `ERAS[]`, `DISHES[]` — история и кухня. Факты «Любопытного» — статичный HTML в секции `#facts`.
@@ -277,3 +277,12 @@ CARTO закрыл доступ к своим базовым картам без
 - Сначала искать собственный/разрешённый материал или свободно лицензированный источник; проверять подпись, автора, разрешение и фактический объект. Если подходящего фото нет — создавать реалистичную тематическую ИИ-иллюстрацию, не выдавая её за репортаж, реального человека, конкретную клинику, ресторан или площадку. Явно указывать происхождение изображения.
 - SEO/GEO: осмысленное имя JPG/WebP, конкретный alt на языке каждой версии, видимая подпись, размеры и lazy-loading, локальный URL. В статье также актуализировать og:image и JSON-LD, карту сайта. Не подменять фото исторических зданий сгенерированными изображениями.
 - Сопоставления исторических фото — один и тот же объект, точные даты только при подтверждении. Использовать имеющиеся исходники и сохранять атрибуцию. Не выдавать снимок из 2024 года за снимок 2026-го.
+
+
+## Связь с автором — только личный Telegram (20.12.2026)
+
+По прямому поручению Евгения убрать форму обратной связи на visitblg.ru во всех языковых версиях. Контакт: https://t.me/evgen_isch (@evgen_isch); не путать с каналом @Evgen_wormhole. Не восстанавливать поля, согласие, обработчик POST, formEndpoint и CSP-доступ к прежнему Worker без отдельного поручения. Политика обработки данных описывает фактическое состояние сайта, включая статистику; прежняя интеграция не используется на этом сайте.
+
+## GitHub workflow (20.12.2026)
+
+Use the existing signed-in session in the ChatGPT in-app browser for the repository https://github.com/Evgeniy79638134017/blagoveshchensk-atlas. The owner has authorized ongoing site updates; do not ask again while this session is active. Do not collect or store passwords, access tokens or browser session cookies. Use a branch and pull request, verify consistency checks and the published site; if authorization expires, use the normal GitHub sign-in flow.

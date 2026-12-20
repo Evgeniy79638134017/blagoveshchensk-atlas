@@ -58,7 +58,7 @@ const MEDICAL_PAGES = [
 function homeImages() {
   const html=fs.readFileSync(path.join(ROOT,'index.html'),'utf8');
   const items=[...HOME_IMAGES];
-  for(const m of html.matchAll(/<img\b[^>]*src="(\/assets\/photo\/(?:dish-|medical-heihe-|bldg-)[^"]+\.jpg)"[^>]*alt="([^"]+)"/g)){
+  for(const m of html.matchAll(/<img\b[^>]*src="(\/assets\/photo\/(?:dish-|medical-heihe-|bldg-|pt-|fact-)[^"]+\.jpg)"[^>]*alt="([^"]+)"/g)){
     if(!items.some(([u])=>u===SITE+m[1]))items.push([SITE+m[1],m[2].replace(/&amp;/g,'&').replace(/&quot;/g,'"')]);
   }
   const events=JSON.parse(html.match(/const FALLBACK_EVENTS = (\[[\s\S]*?\n\s*\]);/)[1]);
