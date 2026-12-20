@@ -1,59 +1,52 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="zh-Hans">
 <head>
+<script>window.ATLAS_STATIC="zh";</script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- Список источников, которым браузеру разрешено доверять. Всё остальное
-     он блокирует: подсунуть на страницу скрипт с чужого домена нельзя,
-     даже если получится вмешаться в разметку.
-     Адреса собраны замером реальных обращений страницы, не наугад.
-     ⚠️ Добавляешь новый внешний сервис — впиши его сюда, иначе он молча
-     перестанет работать. Вебвизор Метрики ходит по websocket, поэтому
-     в connect-src есть wss://mc.yandex.ru — не удалять.
-     frame-ancestors через <meta> не действует: на GitHub Pages своих
-     заголовков не поставить, значит защиты от встраивания в чужой iframe
-     у сайта нет. -->
+
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://yastatic.net https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://mc.yandex.ru; connect-src 'self' https://api.open-meteo.com https://ilab-form.79638134017z.workers.dev https://mc.yandex.ru https://yastatic.net wss://mc.yandex.ru; frame-src https://mc.yandex.ru; object-src 'none'; base-uri 'self'; form-action 'self'">
 
-<title>Благовещенск: что посмотреть, маршруты, поездка в Хэйхэ — гид «Амур Атлас»</title>
-<meta name="description" content="Гид по Благовещенску от местного жителя: 23 точки на карте, конструктор маршрута с бюджетом, как съездить в китайский Хэйхэ без визы, канатная дорога, сезоны и цены. Проверенные факты, июль 2026.">
+<title>布拉戈维申斯克：看什么、怎么玩、如何去黑河 —— 阿穆尔地图指南</title>
+<meta name="description" content="本地人写的布拉戈维申斯克指南：地图上23个地点、可算预算的行程规划器、如何免签前往中国黑河、跨江索道、季节与价格。事实均经核对，2026年7月。">
 <meta name="author" content="ИИщенко LAB">
-<meta name="yandex-verification" content="5cf74663590b90da" />
+<meta name="yandex-verification" content="5cf74663590b90da" >
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0E9A93">
-<link rel="canonical" href="https://visitblg.ru/">
-<link rel="alternate" hreflang="ru" href="https://visitblg.ru/">
-<link rel="alternate" hreflang="en" href="https://visitblg.ru/en/">
-<link rel="alternate" hreflang="zh-Hans" href="https://visitblg.ru/cn/">
-<link rel="alternate" hreflang="x-default" href="https://visitblg.ru/">
+<link rel="canonical" href="https://visitblg.ru/cn/">
 
-<!-- гео (локальный поиск / карты) -->
+
+
+
+
+
 <meta name="geo.region" content="RU-AMU">
 <meta name="geo.placename" content="Благовещенск, Амурская область">
 <meta name="geo.position" content="50.2905;127.5272">
 <meta name="ICBM" content="50.2905, 127.5272">
 
-<link rel="icon" type="image/png" sizes="120x120" href="assets/favicon-120.png">
-<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
-<link rel="icon" type="image/x-icon" href="assets/favicon.ico">
-<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+<link rel="icon" type="image/png" sizes="120x120" href="/assets/favicon-120.png">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png">
+<link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon-180.png">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Амур Атлас">
-<meta property="og:locale" content="ru_RU">
-<meta property="og:locale:alternate" content="en_US">
-<meta property="og:url" content="https://visitblg.ru/">
-<meta property="og:title" content="Благовещенск · Город на Амуре, лицом к Китаю">
-<meta property="og:description" content="750 метров воды до китайского Хэйхэ. Карта на 23 точки, конструктор маршрута с расчётом бюджета, сезоны и события Приамурья.">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:url" content="https://visitblg.ru/cn/">
+<meta property="og:title" content="布拉戈维申斯克：看什么、怎么玩、如何去黑河 —— 阿穆尔地图指南">
+<meta property="og:description" content="本地人写的布拉戈维申斯克指南：地图上23个地点、可算预算的行程规划器、如何免签前往中国黑河、跨江索道、季节与价格。事实均经核对，2026年7月。">
 <meta property="og:image" content="https://visitblg.ru/assets/og-preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Теплоход у набережной Амура в Благовещенске летом">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Благовещенск · Город на Амуре, лицом к Китаю">
-<meta name="twitter:description" content="750 метров воды до китайского Хэйхэ. Карта на 23 точки, конструктор маршрута с расчётом бюджета, сезоны и события Приамурья.">
+<meta name="twitter:title" content="布拉戈维申斯克：看什么、怎么玩、如何去黑河 —— 阿穆尔地图指南">
+<meta name="twitter:description" content="本地人写的布拉戈维申斯克指南：地图上23个地点、可算预算的行程规划器、如何免签前往中国黑河、跨江索道、季节与价格。事实均经核对，2026年7月。">
 <meta name="twitter:image" content="https://visitblg.ru/assets/og-preview.jpg">
 
 <script type="application/ld+json">
@@ -93,7 +86,7 @@
     },
     {
       "@type": "WebPage",
-      "@id": "https://visitblg.ru/#webpage",
+      "@id": "https://visitblg.ru/cn/#webpage",
       "url": "https://visitblg.ru/",
       "name": "Благовещенск: что посмотреть, маршруты, поездка в Хэйхэ",
       "isPartOf": {
@@ -102,7 +95,7 @@
       "about": {
         "@id": "https://visitblg.ru/#destination"
       },
-      "inLanguage": "ru",
+      "inLanguage": "zh-Hans",
       "datePublished": "2026-07-20",
       "dateModified": "2026-12-20",
       "primaryImageOfPage": {
@@ -465,69 +458,70 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "zh-Hans",
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Нужна ли виза, чтобы съездить в Хэйхэ?",
+      "name": "去黑河需要签证吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "До 31 декабря 2028 года граждане России с обычными загранпаспортами могут въезжать без визы на срок до 30 дней для установленных целей. Для других целей требуется заранее уточнить визовый порядок. Проверьте действительность паспорта. По тарифам 19 декабря: автобус 5 250 ₽, СВП 6 300 ₽ туда-обратно на человека до возможных сборов."
+        "text": "截至2028年12月31日，持俄罗斯普通护照人员可因规定目的免签入境，停留不超过30天。其他目的须提前确认签证要求，并核实护照有效性。12月19日票价：每人班车往返5250卢布，气垫船往返6300卢布，未含可能的额外收费。"
       }
     },
     {
       "@type": "Question",
-      "name": "Как добраться до Благовещенска из Москвы?",
+      "name": "从莫斯科怎么到布拉戈维申斯克？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Прямым рейсом — 5 595 км, от 7 ч 25 мин. Билеты от ~10 000 ₽ в одну сторону при ранней покупке; для молодёжи, пенсионеров, многодетных и жителей Дальнего Востока есть субсидированный тариф 9 700 ₽. Поездом — до Белогорска на Транссибе (~110 км), дальше автобус или пригородный, 2–2,5 часа. Разница с Москвой +6 часов."
+        "text": "坐直飞航班，航程5595公里，最短7小时25分。提前订票单程约1万卢布起；青年、退休人员、多子女家庭和远东居民可享9700卢布的补贴票价。坐火车则走西伯利亚大铁路到别洛戈尔斯克（约110公里），再换班车或市郊列车，2至2.5小时。莫斯科比这里晚6小时。"
       }
     },
     {
       "@type": "Question",
-      "name": "Когда лучше ехать в Благовещенск?",
+      "name": "什么时候来布拉戈维申斯克最好？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Универсальный ответ — лето: набережная, теплоходы, лотосы, +22…+28 °C. Но у каждого сезона свой козырь: в конце апреля — ледоход на Амуре, в сентябре — кинофестиваль «Амурская осень» и бархатное тепло, зимой — замёрзшая река, каток и огни Хэйхэ через лёд при −15…−27 °C."
+        "text": "保险的答案是夏天：江畔步道、游船、荷花，气温+22至+28°C。但每个季节都有自己的看头：4月下旬有阿穆尔河开江流冰，9月有“阿穆尔之秋”电影节和宜人的暖意，冬天则是封冻的江面、露天冰场，以及-15至-27°C里越过冰面看到的黑河灯火。"
       }
     },
     {
       "@type": "Question",
-      "name": "Когда цветут лотосы и где их смотреть?",
+      "name": "荷花什么时候开，去哪儿看？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "С середины июля до середины августа, пик — начало августа. Ближайшее к городу место — озеро у села Ивановка, около часа на машине. Лотос Комарова — краснокнижный: рвать нельзя, фотографировать — сколько угодно."
+        "text": "从7月中旬到8月中旬，8月初最盛。离城最近的地点是伊万诺夫卡村附近的湖，开车约一小时。科马罗夫莲受保护：不可采摘，但拍照随意。"
       }
     },
     {
       "@type": "Question",
-      "name": "Правда, что почти все машины — праворульные?",
+      "name": "听说这里的车几乎都是右舵，真的吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Правда: около 90% автомобилей в городе с правым рулём, японский автопром — дальневосточная классика. Таксист будет сидеть справа. Приезжие привыкают за день, а для местных это просто норма."
+        "text": "真的：城里约90%的车是右舵车，日系车是远东的主流。出租车司机坐在右边。外地人一天就习惯，本地人觉得这本来就正常。"
       }
     },
     {
       "@type": "Question",
-      "name": "Сколько стоит день в Хэйхэ?",
+      "name": "在黑河待一天要花多少钱？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "По тарифам 19 декабря 2026 года переправа на одного: автобус 5 250 ₽ туда-обратно, СВП 6 300 ₽. Если выделить условные 2 500 ₽ на еду и покупки, получится 7 750 ₽ или 8 800 ₽ соответственно. Без дополнительных сборов, страховки, ночёвки и резерва."
+        "text": "按2026年12月19日的票价，每人班车往返5250卢布，气垫船6300卢布。若示例预算中餐饮购物为2500卢布，则合计7750或8800卢布，不含手续费、保险、住宿及备用金。"
       }
     },
     {
       "@type": "Question",
-      "name": "Когда откроется канатная дорога в Китай?",
+      "name": "通往中国的索道什么时候通行？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "На 20 декабря 2026 года открытие для пассажиров не подтверждено. Росгранстрой 15 декабря сообщил о строительстве пункта пропуска, а не о начале перевозок. Проверяйте официальное объявление о запуске."
+        "text": "截至2026年12月20日，尚未确认客运开通。俄罗斯边境设施建设部门12月15日公布的是口岸建设消息，并非开始运营。请关注正式开通公告。"
       }
     },
     {
       "@type": "Question",
-      "name": "Чем платить в Хэйхэ?",
+      "name": "在黑河怎么付钱？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Российские карты Visa и Mastercard в Китае не работают. Берите наличные юани — обменять можно в банках Благовещенска. В туристических местах Хэйхэ, ориентированных на россиян, часто принимают и рубли, но курс там хуже. Основной способ оплаты у самих китайцев — Alipay и WeChat Pay."
+        "text": "俄罗斯的Visa和万事达卡在中国用不了。请带现金人民币，可以在布拉戈维申斯克的银行兑换。黑河面向俄罗斯客人的旅游点往往也收卢布，但汇率较差。中国人自己主要用支付宝和微信支付。"
       }
     }
   ]
@@ -540,15 +534,15 @@
   "@graph": [
     {
       "@type": "Event",
-      "name": "Мюзикл «Сон принцессы» (6+)",
+      "name": "音乐剧《公主的梦》（6+）",
       "startDate": "2026-12-19",
       "endDate": "2027-01-07",
-      "description": "Новинка театра по сказкам Андерсена. Семейные показы с 19 по 29 декабря в отдельные дни и с 3 по 7 января; конкретные сеансы — в афише театра.",
+      "description": "改编自安徒生童话的家庭音乐剧。12月19日至29日部分日期及1月3日至7日演出，具体场次请查剧院节目单。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "Театр драмы · ул. Ленина, 146",
+        "name": "阿穆尔州话剧院 · 列宁街146号",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -560,15 +554,15 @@
     },
     {
       "@type": "Event",
-      "name": "Приёмная Деда Мороза",
+      "name": "冰雪老人接待处",
       "startDate": "2026-12-19",
       "endDate": "2027-01-10",
-      "description": "Встреча с главным зимним волшебником и праздничные мастер-классы. Приём в ТИЦ по субботам, а также 27 и 31 декабря, 3, 4, 6, 7 и 10 января.",
+      "description": "与冰雪老人见面并参加节日手工活动。游客信息中心周六开放，另有12月27日、31日及1月3、4、6、7、10日。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "Павильон ТИЦ · площадь Ленина",
+        "name": "游客信息亭 · 列宁广场",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -579,14 +573,14 @@
     },
     {
       "@type": "Event",
-      "name": "Цирковое шоу «Ну Новый год! Ну погоди!»",
+      "name": "新年马戏表演",
       "startDate": "2026-12-20",
-      "description": "15:00. Акробаты, воздушная гимнастика, жонглёры и интерактив со зрителями. Билет 800 ₽ по афише ОКЦ.",
+      "description": "15:00。杂技、空中表演、杂耍与观众互动。官方票价800卢布。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "ОКЦ · ул. Ленина, 100",
+        "name": "社会文化中心 · 列宁街100号",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -598,15 +592,15 @@
     },
     {
       "@type": "Event",
-      "name": "Роспись ёлочной игрушки (8+)",
+      "name": "圣诞树挂饰彩绘（8+）",
       "startDate": "2026-12-20",
       "endDate": "2026-12-27",
-      "description": "20 декабря в 17:00, 23 декабря в 12:00, 27 декабря в 16:30. Сделайте украшение своими руками. Билет 600 ₽; нужна запись.",
+      "description": "12月20日17:00、23日12:00、27日16:30。亲手制作节日挂饰，600卢布，需预约。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "Выставочный зал краеведческого музея",
+        "name": "地方志博物馆展览厅",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -618,15 +612,15 @@
     },
     {
       "@type": "Event",
-      "name": "Спектакль-концерт «Полёт в Новый год» (16+)",
+      "name": "戏剧音乐会《飞向新年》（16+）",
       "startDate": "2026-12-25",
       "endDate": "2027-01-05",
-      "description": "Праздничная постановка для взрослых: 25–29 декабря и 3–5 января, в 18:00. Проверяйте наличие билетов и изменения расписания.",
+      "description": "成人节日戏剧音乐会，12月25日至29日及1月3日至5日18:00。请查询余票及时间变动。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "Театр драмы · ул. Ленина, 146",
+        "name": "阿穆尔州话剧院 · 列宁街146号",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -638,14 +632,14 @@
     },
     {
       "@type": "Event",
-      "name": "Городской праздник в парке Дружбы",
+      "name": "友谊公园城市庆典",
       "startDate": "2026-12-26",
-      "description": "Открытая городская площадка для предновогоднего праздника. Время и подробную программу мэрия пока не опубликовала.",
+      "description": "户外迎新年庆典，市政府尚未公布具体时间和详细节目。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "Парк Дружбы",
+        "name": "友谊公园",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -656,15 +650,15 @@
     },
     {
       "@type": "Event",
-      "name": "Музыкальная сказка «Зимолесье» (0+)",
+      "name": "音乐童话《冬日森林》（0+）",
       "startDate": "2026-12-26",
       "endDate": "2026-12-29",
-      "description": "26–29 декабря, сеансы в 11:00 и 14:00. После музыкальной сказки — интерактивная встреча с новогодними персонажами.",
+      "description": "12月26日至29日11:00、14:00。音乐童话之后还有节日互动。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "Амурская областная филармония · ул. Пионерская, 1",
+        "name": "阿穆尔州爱乐乐团 · 先锋街1号",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -676,15 +670,15 @@
     },
     {
       "@type": "Event",
-      "name": "«Изумрудный город» (6+)",
+      "name": "《翡翠城》（6+）",
       "startDate": "2026-12-26",
       "endDate": "2026-12-27",
-      "description": "26 и 27 декабря, 15:00. Новогоднее приключение Элли и её друзей от театра-студии «Дебют». Стоимость 800 ₽ по афише ОКЦ.",
+      "description": "12月26、27日15:00。由“首演”戏剧工作室带来的新年冒险。官方票价800卢布。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "ОКЦ · ул. Ленина, 100",
+        "name": "社会文化中心 · 列宁街100号",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -696,14 +690,14 @@
     },
     {
       "@type": "Event",
-      "name": "Кино-квиз «Снег. Камера. Мотор!» (12+)",
+      "name": "新年电影知识竞赛（12+）",
       "startDate": "2026-12-27",
-      "description": "17:00. Проверьте, насколько хорошо вы помните праздничные фильмы и сказки. Нужна предварительная запись в музее.",
+      "description": "17:00。考验你对节日电影和童话的了解，需提前向博物馆预约。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "Амурский краеведческий музей",
+        "name": "阿穆尔州地方志博物馆",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -715,14 +709,14 @@
     },
     {
       "@type": "Event",
-      "name": "Новогодний концерт коллективов ОКЦ",
+      "name": "文化中心新年音乐会",
       "startDate": "2026-12-29",
-      "description": "18:30. Творческие коллективы города представят музыкальные и танцевальные номера. Билет 700 ₽.",
+      "description": "18:30。本地艺术团体带来音乐和舞蹈节目，票价700卢布。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "ОКЦ · ул. Ленина, 100",
+        "name": "社会文化中心 · 列宁街100号",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -734,15 +728,15 @@
     },
     {
       "@type": "Event",
-      "name": "Новогодние гуляния на набережной",
+      "name": "河滨新年庆典",
       "startDate": "2026-12-31",
       "endDate": "2027-01-06",
-      "description": "31 декабря, 3 и 6 января — массовые мероприятия на двух площадках. Точное время и распределение программы по площадкам ожидаются.",
+      "description": "12月31日、1月3日和6日，两处场地举行大众庆典，具体时间和节目尚待公布。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "«Трибуна Холл» и «Амурские сезоны»",
+        "name": "Tribuna Hall及阿穆尔四季",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -753,15 +747,15 @@
     },
     {
       "@type": "Event",
-      "name": "«Осколки сердца Снежной королевы» (6+)",
+      "name": "《冰雪女王之心的碎片》（6+）",
       "startDate": "2027-01-03",
       "endDate": "2027-01-04",
-      "description": "3 и 4 января в 15:00. Семейный новогодний спектакль театра-студии «Дебют».",
+      "description": "1月3、4日15:00， “首演”戏剧工作室的家庭节日演出。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "ОКЦ · ул. Ленина, 100",
+        "name": "社会文化中心 · 列宁街100号",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -773,14 +767,14 @@
     },
     {
       "@type": "Event",
-      "name": "«Рождество при свечах»",
+      "name": "烛光圣诞音乐会",
       "startDate": "2027-01-06",
-      "description": "18:00. Концерт с музыкой из кинофильмов в зале со свечами. Билеты от 1 500 ₽ по афише ОКЦ.",
+      "description": "18:00。烛光下的电影配乐音乐会，官方票价1500卢布起。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "ОКЦ · ул. Ленина, 100",
+        "name": "社会文化中心 · 列宁街100号",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -792,15 +786,15 @@
     },
     {
       "@type": "Event",
-      "name": "«Ночь перед Рождеством» (12+)",
+      "name": "《圣诞前夜》（12+）",
       "startDate": "2027-01-06",
       "endDate": "2027-01-07",
-      "description": "6 и 7 января в 18:00. Мистический дивертисмент Амурского театра драмы.",
+      "description": "1月6、7日18:00，阿穆尔州话剧院的神秘节日演出。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "Театр драмы · ул. Ленина, 146",
+        "name": "阿穆尔州话剧院 · 列宁街146号",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -812,14 +806,14 @@
     },
     {
       "@type": "Event",
-      "name": "«Музей Рождественских чудес» (0+)",
+      "name": "《圣诞奇迹博物馆》（0+）",
       "startDate": "2027-01-07",
-      "description": "15:00. Рождественский концерт шоу-балета «Александрия». Билет 800 ₽.",
+      "description": "15:00，“亚历山德里亚”舞蹈团圣诞音乐会，票价800卢布。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "ОКЦ · ул. Ленина, 100",
+        "name": "社会文化中心 · 列宁街100号",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -831,15 +825,15 @@
     },
     {
       "@type": "Event",
-      "name": "Новогоднее кино в музее (6+)",
+      "name": "博物馆节日电影（6+）",
       "startDate": "2027-01-07",
       "endDate": "2027-01-10",
-      "description": "7, 8, 9 и 10 января, 17:00. Кино на большом экране в музейных залах. Вход по билету в музей.",
+      "description": "1月7、8、9、10日17:00在博物馆大屏观影，凭博物馆门票入场。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "Амурский краеведческий музей",
+        "name": "阿穆尔州地方志博物馆",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -851,14 +845,14 @@
     },
     {
       "@type": "Event",
-      "name": "«Серебряное копытце» (6+)",
+      "name": "《银蹄》（6+）",
       "startDate": "2027-01-10",
-      "description": "14:00. Кукольная постановка по сказу Павла Бажова.",
+      "description": "14:00。改编自巴若夫童话的木偶剧。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "Амурский театр кукол · ул. Шевченко, 60/4",
+        "name": "阿穆尔州木偶剧院 · 舍甫琴科街60/4号",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -870,14 +864,14 @@
     },
     {
       "@type": "Event",
-      "name": "Рождественский концерт хора «Возрождение» (6+)",
+      "name": "“复兴”合唱团圣诞音乐会（6+）",
       "startDate": "2027-01-15",
-      "description": "19:00. В святочный вечер — рождественские песни, гимны и колядки Амурского камерного хора.",
+      "description": "19:00，阿穆尔室内合唱团演唱圣诞歌曲、赞美诗及颂歌。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "Амурская областная филармония · ул. Пионерская, 1",
+        "name": "阿穆尔州爱乐乐团 · 先锋街1号",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -889,14 +883,14 @@
     },
     {
       "@type": "Event",
-      "name": "Встреча с Еленой Беляевой (6+)",
+      "name": "与叶莲娜·别利亚耶娃相约（6+）",
       "startDate": "2027-01-17",
-      "description": "17:00. Концерт к тридцатилетию творческой деятельности певицы: романсы, истории и живое общение.",
+      "description": "17:00，纪念歌手艺术生涯30周年：浪漫歌曲、故事及交流。",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
         "@type": "Place",
-        "name": "Амурская областная филармония · ул. Пионерская, 1",
+        "name": "阿穆尔州爱乐乐团 · 先锋街1号",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Blagoveshchensk",
@@ -914,49 +908,49 @@
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "Как съездить из Благовещенска в китайский Хэйхэ",
-  "description": "Хэйхэ виден с набережной — около 750 метров воды. Для туристической поездки граждан России действует безвизовый режим. Выбирайте действующую переправу, заранее проверяйте оба билета и бюджет.",
-  "inLanguage": "ru",
+  "name": "如何从布拉戈维申斯克前往中国黑河",
+  "description": "黑河就在约750米宽的江面彼岸。俄罗斯公民符合规定目的（包括旅游）可免签入境。请选择已运营的过境方式，提前确认往返车票和预算。",
+  "inLanguage": "zh-Hans",
   "supply": [
     {
       "@type": "HowToSupply",
-      "name": "Действующий загранпаспорт"
+      "name": "有效护照"
     },
     {
       "@type": "HowToSupply",
-      "name": "Наличные юани — российские карты в Китае не работают"
+      "name": "现金人民币——俄罗斯银行卡在中国用不了"
     }
   ],
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Проверить загранпаспорт",
-      "text": "Граждане России с обычными загранпаспортами могут въезжать в КНР без визы до 30 дней для туризма, бизнеса, визитов к близким, обменов и транзита; режим продлён до 31 декабря 2028 года (Генконсульство КНР, 04.12.2026). Для иных целей, включая плановое лечение как самостоятельную цель, заранее уточните визовый порядок у консульства. Проверьте действительность паспорта и условия въезда.",
-      "url": "https://visitblg.ru/#heihe"
+      "name": "查看护照",
+      "text": "持俄罗斯普通护照人员可因旅游、商务、探亲访友、交流和过境免签入境中国，停留不超过30天；政策延长至2028年12月31日（中国总领事馆2026年12月4日公告）。其他目的，包括专程计划性就医，请提前向领事部门确认签证要求及护照有效性、入境条件。",
+      "url": "https://visitblg.ru/cn/#heihe"
     },
     {
       "@type": "HowToStep",
-      "name": "Выбрать переправу",
-      "text": "На 19 декабря 2 625 ₽ в одну сторону; время в пути ориентировочно 2 ч 20 мин с контролем. В кассе по шесть вариантов отправления в каждую сторону, глубина продаж разная. Уточняйте конкретный рейс и часовой пояс билета. По карточкам 19 декабря: 3 780 ₽ туда и 2 520 ₽ обратно на пассажира, до интернет-сбора. Летний теплоход — отдельный сезон и тариф; проверьте его при открытии навигации. Понтон готовят к зимней эксплуатации, запуск ожидают в конце декабря — начале января после проверок. По канатной дороге 15 декабря сообщалось о строительстве пункта пропуска; пассажирский запуск и тарифы не подтверждены.",
-      "url": "https://visitblg.ru/#heihe"
+      "name": "选择过江方式",
+      "text": "12月19日单程2625卢布，含边检预计约2小时20分。售票系统两方向各有六个班次，预售期限不同。请核实实际班次及车票时区。 12月19日票价页面显示：每人去程3780卢布、回程2520卢布，未含网络手续费。夏季游船为另一个运营季和票价，请在通航时确认。 浮桥正在为冬季运营做准备，预计通过安全检查后于12月底至1月初开通。12月15日索道消息涉及口岸建设，客运开通及票价均未确认。",
+      "url": "https://visitblg.ru/cn/#heihe"
     },
     {
       "@type": "HowToStep",
-      "name": "Поменять деньги заранее",
-      "text": "Обменять рубли на юани удобнее в банках Благовещенска. Visa и Mastercard в Китае не принимают; в туристических местах берут рубли, но по невыгодному курсу. У местных основной способ оплаты — Alipay и WeChat Pay.",
-      "url": "https://visitblg.ru/#heihe"
+      "name": "提前换好钱",
+      "text": "在布拉戈维申斯克的银行换人民币更方便。Visa和万事达卡在中国用不了；旅游点常收卢布，但汇率较差。当地人主要用支付宝和微信支付。",
+      "url": "https://visitblg.ru/cn/#heihe"
     },
     {
       "@type": "HowToStep",
-      "name": "Учесть разницу во времени",
-      "text": "Хэйхэ живёт по пекинскому времени, на час позади Благовещенска. Уточните часовой пояс каждого отправления в билете; не переводите время автоматически.",
-      "url": "https://visitblg.ru/#heihe"
+      "name": "注意时差",
+      "text": "黑河使用北京时间，比布拉戈维申斯克晚一小时。请确认车票上每一班次的时区，不要自行假定所有时刻均用同一时区。",
+      "url": "https://visitblg.ru/cn/#heihe"
     }
   ]
 }
 </script>
 
-<!-- конфигурация сайта: приём заявок и счётчик статистики -->
+
 <script>
 window.SITE_CONFIG = {
   /* Cloudflare Worker: принимает заявку и кладёт её в Telegram.
@@ -968,7 +962,7 @@ window.SITE_CONFIG = {
 };
 </script>
 
-<!-- Яндекс.Метрика: подключается только когда номер счётчика задан -->
+
 <script>
 (function(){
   var id = window.SITE_CONFIG && window.SITE_CONFIG.metrikaId;
@@ -1009,16 +1003,14 @@ window.SITE_CONFIG = {
 })();
 </script>
 
-<link rel="preload" as="image" href="assets/hero.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/hero.jpg" fetchpriority="high">
 <link rel="dns-prefetch" href="https://unpkg.com">
 <link rel="dns-prefetch" href="https://commons.wikimedia.org">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600;700&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
-<!-- Leaflet с проверкой целостности: если файл на CDN подменят, браузер его
-     не применит. Хеши посчитаны с самих файлов 20.08.2026, не взяты из
-     памяти. При смене версии Leaflet пересчитать, иначе карта не загрузится. -->
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous" referrerpolicy="no-referrer" >
 <script>
 /* тема до первой отрисовки, чтобы не мигало белым */
 (function(){try{var t=localStorage.getItem('atlas-theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();
@@ -1587,7 +1579,7 @@ footer{position:relative;overflow:hidden;background:var(--foot-bg);color:#fff;pa
 /* Затемнение лежит в том же background, а не в ::after поверх слоя с opacity:
    opacity гасит и псевдоэлемент тоже, и подложка работала бы вполовину силы.
    Книзу почти непрозрачно — там мелкая строка выходных данных. */
-.foot-scene{position:absolute;inset:0;background-image:linear-gradient(180deg,rgba(13,15,19,0.84) 0%,rgba(13,15,19,0.89) 55%,rgba(13,15,19,0.97) 100%),url('assets/photo/blg-s-kitayskogo.jpg');background-size:cover,cover;background-position:center,center 28%}
+.foot-scene{position:absolute;inset:0;background-image:linear-gradient(180deg,rgba(13,15,19,0.84) 0%,rgba(13,15,19,0.89) 55%,rgba(13,15,19,0.97) 100%),url('/assets/photo/blg-s-kitayskogo.jpg');background-size:cover,cover;background-position:center,center 28%}
 footer > .wrap{position:relative;z-index:2}
 .foot-lead{text-align:center;font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#3FC1B9;margin-bottom:1.1rem}
 .foot-sub{text-align:center;font-size:17px;line-height:1.6;color:rgba(255,255,255,0.72);max-width:560px;margin:1.4rem auto 0}
@@ -1804,610 +1796,560 @@ html[data-theme="dark"] .coop-status.err{color:#F09A6B}
 
 .atlas-cluster{background:var(--teal);border:2px solid #fff;border-radius:50%;box-shadow:0 2px 6px #0004;color:white;font-weight:700;display:grid;place-items:center;font-size:14px}.cluster-list .pin-pop+.pin-pop{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}.map-host{min-width:0}.map-extra{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}.map-cluster-note{color:var(--muted);font-size:12px;flex:1;min-width:170px}.medical-actions{display:flex;gap:8px;flex-wrap:wrap}
 </style>
-<script src="lang-en.js"></script>
+<script src="/lang-zh.js"></script>
+
+<link rel="alternate" hreflang="ru" href="https://visitblg.ru/">
+<link rel="alternate" hreflang="en" href="https://visitblg.ru/en/">
+<link rel="alternate" hreflang="zh-Hans" href="https://visitblg.ru/cn/">
+<link rel="alternate" hreflang="x-default" href="https://visitblg.ru/">
 </head>
 <body data-palette="#009E73,#2E9AD1,#C56AA0,#E69F00,#D55E00,#0072B2">
 
-<div class="loader" id="loader"><div class="spinner"></div><div class="lw">Благовещенск</div></div>
+<div class="loader" id="loader"><div class="spinner"></div><div class="lw">布拉戈维申斯克</div></div>
 <div class="prog" id="prog"></div>
 
 <nav class="nav" id="nav">
-  <a href="#" class="brand">Амур Атлас</a>
+  <a href="#" class="brand">阿穆尔地图</a>
   <div class="nav-links">
-    <a class="nav-link" href="#why">Зачем ехать</a>
-    <a class="nav-link" href="#map-s">Карта</a>
-    <a class="nav-link" href="#now">События</a>
-    <a class="nav-link" href="#go">Как доехать</a>
-    <a class="nav-link" href="#heihe">Хэйхэ</a>
-    <a class="nav-link" href="#ropeway">Канатка</a>
-    <a class="nav-link" href="#planner">Маршрут</a>
-    <a class="nav-link" href="#history">История</a>
-    <a class="nav-link" href="#facts">Любопытное</a>
-    <a class="nav-link ru-only" href="#reading">Статьи</a>
+    <a class="nav-link" href="#why">为什么来</a>
+    <a class="nav-link" href="#map-s">地图</a>
+    <a class="nav-link" href="#now">活动</a>
+    <a class="nav-link" href="#go">怎么来</a>
+    <a class="nav-link" href="#heihe">黑河</a>
+    <a class="nav-link" href="#ropeway">跨境索道</a>
+    <a class="nav-link" href="#planner">行程规划</a>
+    <a class="nav-link" href="#history">历史</a>
+    <a class="nav-link" href="#facts">冷知识</a>
+    
     <button class="lang-btn" id="lang-btn" aria-label="Switch language / Сменить язык"><b>RU</b> · EN</button>
-    <button class="theme-btn" id="theme-btn" aria-label="Переключить светлую и тёмную тему"><svg id="theme-ico" viewBox="0 0 24 24"><path d="M20 12.5A8 8 0 1111.5 4a6.5 6.5 0 008.5 8.5z"/></svg></button>
-    <button class="nav-cta" onclick="document.getElementById('planner').scrollIntoView()">Собрать маршрут</button>
+    <button class="theme-btn" id="theme-btn" aria-label="Переключить светлую и тёмную тему"><svg id="theme-ico" viewBox="0 0 24 24"><path d="M20 12.5A8 8 0 1111.5 4a6.5 6.5 0 008.5 8.5z"></path></svg></button>
+    <button class="nav-cta" onclick="document.getElementById('planner').scrollIntoView()">规划行程</button>
   </div>
 </nav>
 
-<!-- HERO -->
+
 <header class="hero">
   <div class="wrap hero-inner">
     <div>
-      <span class="eyebrow">Авторский гид · ИИщенко LAB</span>
-      <h1 class="hero-h">Благовещенск:<br>город на Амуре,<br>лицом к <span class="g">Китаю</span></h1>
-      <p class="hero-sub">Благовещенск — 750 метров воды до китайского Хэйхэ, купеческий «Амурский Чикаго», кухня двух стран, космодром Восточный и городское кладбище динозавров. Соберём маршрут под ваши интересы, сезон и бюджет.</p>
+      <span class="eyebrow">独立指南 · Iishchenko LAB</span>
+      <h1 class="hero-h">布拉戈维申斯克：<br>阿穆尔河上的城市，<br>与<span class="g">中国</span>相望</h1>
+      <p class="hero-sub">布拉戈维申斯克与中国黑河只隔750米江面：这里有商埠时代的“阿穆尔芝加哥”、两国的饮食、东方航天发射场，还有市区里的恐龙墓地。按你的兴趣、季节和预算，一起把行程排出来。</p>
       <div class="hero-cta">
-        <button class="btn btn-primary" onclick="document.getElementById('planner').scrollIntoView()">Собрать маршрут <span>→</span></button>
-        <button class="btn btn-ghost" onclick="document.getElementById('map-s').scrollIntoView()">Открыть карту</button>
+        <button class="btn btn-primary" onclick="document.getElementById('planner').scrollIntoView()">规划行程 <span>→</span></button>
+        <button class="btn btn-ghost" onclick="document.getElementById('map-s').scrollIntoView()">打开地图</button>
       </div>
       <div class="hero-pills">
-        <span class="hero-pill"><b>23</b> точки на карте</span>
-        <span class="hero-pill"><b>4</b> эпохи истории</span>
-        <span class="hero-pill"><b>2</b> страны на тарелке</span>
+        <span class="hero-pill">地图上<b>23</b>处地点</span>
+        <span class="hero-pill"><b>4</b>个历史时期</span>
+        <span class="hero-pill">一桌<b>2</b>国风味</span>
       </div>
     </div>
     <div class="hero-visual fade">
-      <img src="assets/hero.jpg" alt="Триумфальная арка, Амур и высотки китайского Хэйхэ за рекой" loading="eager" width="614" height="768">
-      <div class="flag">RU ↔ CN<span>Амур · граница</span></div>
-      <div class="badge"><span class="dot"></span>Арка, Амур — и Хэйхэ за рекой</div>
+      <img src="/assets/hero.jpg" alt="凯旋门、阿穆尔河，以及对岸中国黑河的高楼" loading="eager" width="614" height="768">
+      <div class="flag">俄 ↔ 中<span>阿穆尔河 · 国界</span></div>
+      <div class="badge"><span class="dot"></span>凯旋门、阿穆尔河，以及对岸的黑河</div>
     </div>
   </div>
   <div class="wrap">
     <div class="stats" id="stats">
-      <div class="stat fade"><svg class="stat-ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="var(--surf-2)" stroke-width="3"/><circle class="ring-p" cx="18" cy="18" r="15" fill="none" stroke="var(--c-sea)" stroke-width="3" stroke-linecap="round" stroke-dasharray="94" stroke-dashoffset="28" transform="rotate(-90 18 18)"/></svg><div class="stat-num" data-to="750"><span class="v">0</span><span class="u">м</span></div><div class="stat-cap">воды до китайского Хэйхэ</div></div>
-      <div class="stat fade"><svg class="stat-ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="var(--surf-2)" stroke-width="3"/><circle class="ring-p" cx="18" cy="18" r="15" fill="none" stroke="var(--c-his)" stroke-width="3" stroke-linecap="round" stroke-dasharray="94" stroke-dashoffset="10" transform="rotate(-90 18 18)"/></svg><div class="stat-num" data-to="1856"><span class="v">0</span></div><div class="stat-cap">год основания города</div></div>
-      <div class="stat fade"><svg class="stat-ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="var(--surf-2)" stroke-width="3"/><circle class="ring-p" cx="18" cy="18" r="15" fill="none" stroke="var(--teal)" stroke-width="3" stroke-linecap="round" stroke-dasharray="94" stroke-dashoffset="40" transform="rotate(-90 18 18)"/></svg><div class="stat-num" data-to="180"><span class="v">0</span><span class="u">км</span></div><div class="stat-cap">до космодрома Восточный</div></div>
-      <div class="stat fade"><svg class="stat-ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="var(--surf-2)" stroke-width="3"/><circle class="ring-p" cx="18" cy="18" r="15" fill="none" stroke="var(--c-nat)" stroke-width="3" stroke-linecap="round" stroke-dasharray="94" stroke-dashoffset="6" transform="rotate(-90 18 18)"/></svg><div class="stat-num" data-to="66"><span class="v">0</span><span class="u">млн</span></div><div class="stat-cap">лет динозаврам под городом</div></div>
+      <div class="stat fade"><svg class="stat-ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="var(--surf-2)" stroke-width="3"></circle><circle class="ring-p" cx="18" cy="18" r="15" fill="none" stroke="var(--c-sea)" stroke-width="3" stroke-linecap="round" stroke-dasharray="94" stroke-dashoffset="28" transform="rotate(-90 18 18)"></circle></svg><div class="stat-num" data-to="750"><span class="v">0</span><span class="u">m</span></div><div class="stat-cap">江面之隔，对岸是中国黑河</div></div>
+      <div class="stat fade"><svg class="stat-ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="var(--surf-2)" stroke-width="3"></circle><circle class="ring-p" cx="18" cy="18" r="15" fill="none" stroke="var(--c-his)" stroke-width="3" stroke-linecap="round" stroke-dasharray="94" stroke-dashoffset="10" transform="rotate(-90 18 18)"></circle></svg><div class="stat-num" data-to="1856"><span class="v">0</span></div><div class="stat-cap">建城年份</div></div>
+      <div class="stat fade"><svg class="stat-ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="var(--surf-2)" stroke-width="3"></circle><circle class="ring-p" cx="18" cy="18" r="15" fill="none" stroke="var(--teal)" stroke-width="3" stroke-linecap="round" stroke-dasharray="94" stroke-dashoffset="40" transform="rotate(-90 18 18)"></circle></svg><div class="stat-num" data-to="180"><span class="v">0</span><span class="u">公里</span></div><div class="stat-cap">到东方航天发射场</div></div>
+      <div class="stat fade"><svg class="stat-ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="var(--surf-2)" stroke-width="3"></circle><circle class="ring-p" cx="18" cy="18" r="15" fill="none" stroke="var(--c-nat)" stroke-width="3" stroke-linecap="round" stroke-dasharray="94" stroke-dashoffset="6" transform="rotate(-90 18 18)"></circle></svg><div class="stat-num" data-to="66"><span class="v">0</span><span class="u">M</span></div><div class="stat-cap">年前的恐龙，就埋在城市之下</div></div>
     </div>
   </div>
 </header>
 
-<!-- WHY -->
+
 <section class="section" id="why">
   <div class="wrap">
-    <span class="eyebrow">01 — зачем ехать</span>
-    <h2 class="section-h">Четыре разных Благовещенска<br>в одной <em>поездке</em></h2>
-    <p class="section-lead">За несколько дней — пройти по набережной лицом к китайскому мегаполису, застать купеческий «Амурский Чикаго», потрогать кости динозавров и увидеть, откуда стартуют ракеты.</p>
+    <span class="eyebrow">01 — 为什么来</span>
+    <h2 class="section-h">一趟<em>行程</em>里，<br>四个不同的布拉戈维申斯克</h2>
+    <p class="section-lead">几天时间就够了：在正对中国大城市的江畔走一走，看看商埠时代的“阿穆尔芝加哥”，摸一摸恐龙骨头，再去看火箭从哪里升空。</p>
     <div class="bento">
-      <div class="cell big photo fade" style="background-image:url('assets/photo/blg-heihe-noch.jpg')" role="img" aria-label="Благовещенск и китайский Хэйхэ ночью, между ними Амур">
-        <div class="in"><h3>Амур и граница</h3><p>Набережная, Триумфальная арка, памятник Муравьёву-Амурскому, первый автомост Россия–Китай и первая в мире трансграничная канатка в Хэйхэ.</p></div>
+      <div class="cell big photo fade" style="background-image:url('/assets/photo/blg-heihe-noch.jpg')" role="img" aria-label="Благовещенск и китайский Хэйхэ ночью, между ними Амур">
+        <div class="in"><h3>阿穆尔河与国界</h3><p>江畔步道、凯旋门、穆拉维约夫-阿穆尔斯基雕像、首座中俄公路大桥，以及世界第一条通往黑河的跨境索道。</p></div>
       </div>
-      <div class="cell accent"><div class="kpi">750<small> м</small></div><div class="lbl">воды до Китая — города стоят «глаза в глаза»</div></div>
-      <div class="cell"><div class="ico" style="background:var(--c-his-soft,rgba(197,106,160,0.14))"><svg viewBox="0 0 24 24" fill="none" stroke="var(--c-his)" stroke-width="1.8"><path d="M4 21V7a8 8 0 0116 0v14M9 21v-6a3 3 0 016 0v6"/></svg></div><h3>Купеческий след</h3><p>«Амурский Чикаго»: золотая лихорадка, каменные особняки, пожарная каланча и три века казачества.</p></div>
-      <div class="cell amber"><div class="kpi">180<small> км</small></div><div class="lbl">до космодрома Восточный</div></div>
-      <div class="cell c-span2"><div class="ico" style="background:var(--amber-soft)"><svg viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.8"><path d="M3 11h18M6 11c0-4 2-6 6-6s6 2 6 6M7 11v6a3 3 0 003 3h4a3 3 0 003-3v-6"/></svg></div><h3>Кухня двух стран</h3><p>Дунбэйская кухня Хэйхэ, амурская речная рыба и уха, соя и тофу «соевой столицы», таёжные дикоросы и мёд, папоротник по-корейски.</p></div>
-      <div class="cell"><div class="ico" style="background:var(--c-nat-soft,rgba(0,158,115,0.14))"><svg viewBox="0 0 24 24" fill="none" stroke="var(--c-nat)" stroke-width="1.8"><path d="M4 14c0-3 3-5 6-5 2-4 8-4 9 0 2 0 3 2 3 4s-2 3-4 3H7c-2 0-3-1-3-2z"/></svg></div><h3>Космос и динозавры</h3><p>Городское «кладбище динозавров» и старты ракет в 180 км — прошлое и будущее Приамурья рядом.</p></div>
+      <div class="cell accent"><div class="kpi">750<small> м</small></div><div class="lbl">江面之隔就是中国——两座城市面对面</div></div>
+      <div class="cell"><div class="ico" style="background:var(--c-his-soft,rgba(197,106,160,0.14))"><svg viewBox="0 0 24 24" fill="none" stroke="var(--c-his)" stroke-width="1.8"><path d="M4 21V7a8 8 0 0116 0v14M9 21v-6a3 3 0 016 0v6"></path></svg></div><h3>商埠往昔</h3><p>“阿穆尔的芝加哥”：淘金热、石砌宅邸、消防瞭望塔，以及三个世纪的哥萨克历史。</p></div>
+      <div class="cell amber"><div class="kpi">180<small> км</small></div><div class="lbl">到东方航天发射场</div></div>
+      <div class="cell c-span2"><div class="ico" style="background:var(--amber-soft)"><svg viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.8"><path d="M3 11h18M6 11c0-4 2-6 6-6s6 2 6 6M7 11v6a3 3 0 003 3h4a3 3 0 003-3v-6"></path></svg></div><h3>两国风味</h3><p>黑河的东北菜、阿穆尔河鱼和鱼汤、“大豆之都”的豆制品与豆腐、针叶林山货与蜂蜜、朝鲜族风味蕨菜。</p></div>
+      <div class="cell"><div class="ico" style="background:var(--c-nat-soft,rgba(0,158,115,0.14))"><svg viewBox="0 0 24 24" fill="none" stroke="var(--c-nat)" stroke-width="1.8"><path d="M4 14c0-3 3-5 6-5 2-4 8-4 9 0 2 0 3 2 3 4s-2 3-4 3H7c-2 0-3-1-3-2z"></path></svg></div><h3>航天与恐龙</h3><p>市区里的恐龙墓地，180公里外的火箭发射——阿穆尔州的过去与未来并肩而立。</p></div>
     </div>
   </div>
 </section>
 
-<!-- MAP -->
+
 <section class="section" id="map-s" style="padding-top:2rem">
   <div class="wrap">
     <div class="map-top">
       <div>
-        <span class="eyebrow">02 — интерактивная карта</span>
-        <h2 class="section-h">Двадцать три <em>точки силы</em></h2>
+        <span class="eyebrow">02 — 交互地图</span>
+        <h2 class="section-h">二十三个<em>值得一去的地方</em></h2>
       </div>
-      <p class="section-lead" style="margin:0">Кликайте на маркеры — описание и фото. В центре крупный масштаб; фильтруйте категории или покажите все точки города.</p>
+      <p class="section-lead" style="margin:0">点击标记查看介绍和照片。初始放大市中心，可按类别筛选或显示全部地点。</p>
     </div>
     <div class="filters" id="filters">
-      <button class="chip on" data-cat="all">Все 23</button>
-      <button class="chip" data-cat="nat"><span class="dot" style="background:var(--c-nat)"></span>Природа</button>
-      <button class="chip" data-cat="sea"><span class="dot" style="background:var(--c-sea)"></span>Река</button>
-      <button class="chip" data-cat="his"><span class="dot" style="background:var(--c-his)"></span>История</button>
-      <button class="chip" data-cat="gas"><span class="dot" style="background:var(--c-gas)"></span>Гастро</button>
-      <button class="chip" data-cat="spa"><span class="dot" style="background:var(--c-spa)"></span>Отдых</button>
-      <button class="chip" data-cat="city"><span class="dot" style="background:var(--c-city)"></span>Город</button>
+      <button class="chip on" data-cat="all">全部23处</button>
+      <button class="chip" data-cat="nat"><span class="dot" style="background:var(--c-nat)"></span>自然</button>
+      <button class="chip" data-cat="sea"><span class="dot" style="background:var(--c-sea)"></span>江河</button>
+      <button class="chip" data-cat="his"><span class="dot" style="background:var(--c-his)"></span>历史</button>
+      <button class="chip" data-cat="gas"><span class="dot" style="background:var(--c-gas)"></span>美食</button>
+      <button class="chip" data-cat="spa"><span class="dot" style="background:var(--c-spa)"></span>休闲</button>
+      <button class="chip" data-cat="city"><span class="dot" style="background:var(--c-city)"></span>城市</button>
     </div>
     <div class="route-bar" id="route-bar" hidden>
       <div class="rb-head">
-        <span class="rb-t">Ваш маршрут на карте</span>
-        <button class="rb-clear" id="rb-clear">Убрать с карты ✕</button>
+        <span class="rb-t">地图上的你的路线</span>
+        <button class="rb-clear" id="rb-clear">从地图上清除 ✕</button>
       </div>
       <div class="rb-days" id="rb-days"></div>
       <div class="rb-note" id="rb-note"></div>
     </div>
     <div class="map-grid">
-      <div class="map-host"><div id="map" class=""></div><div class="map-extra"><button id="map-fit-all" type="button" class="chip">Показать все 23 точки</button><small class="map-cluster-note">Объединённые метки: число показывает количество мест. При увеличении они раскрываются.</small></div></div>
+      <div class="map-host"><div id="map" class=""></div><div class="map-extra"><button id="map-fit-all" type="button" class="chip">显示全部23个地点</button><small class="map-cluster-note">合并标记中的数字表示附近地点数量，放大地图可展开。</small></div></div>
       <aside class="map-side">
-        <h4>Точки по категориям</h4>
-        <div class="sub">Из чего складываются 23 места</div>
+        <h4>按类别分布</h4>
+        <div class="sub">23处地点如何分类</div>
         <div id="catbars"></div>
       </aside>
     </div>
   </div>
 </section>
 
-<!-- EVENTS -->
+
 <section class="section s-tight" id="now" style="background:var(--surf);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
   <div class="wrap">
     <div class="ev-top">
       <div>
-        <span class="eyebrow">03 — что сейчас</span>
-        <h2 class="section-h">События <em>прямо сейчас</em></h2>
+        <span class="eyebrow">03 — 近期活动</span>
+        <h2 class="section-h"><em>正在进行</em>的活动</h2>
       </div>
-      <span class="live">19 декабря — 19 января</span>
+      <span class="live">12月19日—1月19日</span>
     </div>
-    <p class="section-lead" style="margin-top:12px;max-width:900px;font-size:13px">Афиша проверена 19.12.2026. Время — благовещенское. Расписание и билеты уточняйте у организаторов. Фото — архивные виды города и площадок, не репортажи с предстоящих событий.</p>
+    <p class="section-lead" style="margin-top:12px;max-width:900px;font-size:13px">活动信息核实于2026年12月19日（当地时间）。具体时间和票务请向主办方查询。照片为城市或场馆资料照片，并非未来活动实拍。</p>
     <div class="filters" id="ev-tabs">
-      <button class="chip on" data-ev="all">Все</button>
-      <button class="chip" data-ev="fest">Фестивали</button>
-      <button class="chip" data-ev="exhib">Выставки</button>
-      <button class="chip" data-ev="gastro">Гастро</button>
-      <button class="chip" data-ev="nature">Зимний отдых</button>
-      <button class="chip" data-ev="show">Концерты и спектакли</button>
-      <button class="chip" data-ev="market">Ярмарки</button>
+      <button class="chip on" data-ev="all">全部</button>
+      <button class="chip" data-ev="fest">节庆</button>
+      <button class="chip" data-ev="exhib">展览</button>
+      <button class="chip" data-ev="gastro">美食</button>
+      <button class="chip" data-ev="nature">冬季活动</button>
+      <button class="chip" data-ev="show">演出与音乐会</button>
+      <button class="chip" data-ev="market">集市</button>
     </div>
     <div class="ev-grid" id="ev-list"></div>
   </div>
 </section>
 
-<!-- GO -->
+
 <section class="section" id="go">
   <div class="wrap">
-    <span class="eyebrow">04 — практика поездки</span>
-    <h2 class="section-h">Как добраться, когда ехать<br>и <em>сколько это стоит</em></h2>
-    <p class="section-lead">Благовещенск — 5 595 км от Москвы и шесть часовых поясов на восток. Разбираемся, чем сюда добираются, какой сезон под какие впечатления и на какие суммы ориентироваться.</p>
+    <span class="eyebrow">04 — 出行实务</span>
+    <h2 class="section-h">怎么来、什么时候来，<br>以及<em>要花多少钱</em></h2>
+    <p class="section-lead">布拉戈维申斯克在莫斯科以东5595公里，时差六小时。下面讲清楚怎么来、哪个季节适合哪种玩法，以及大致要准备多少钱。</p>
 
     <div class="go-grid">
       <div class="go-card">
-        <h3>Как добраться</h3>
-        <div class="go-sub">Три дороги в город на Амуре</div>
+        <h3>怎么来</h3>
+        <div class="go-sub">通往这座阿穆尔河畔城市的三条路</div>
 
         <div class="route">
-          <div class="route-ico"><svg viewBox="0 0 24 24"><path d="M2 13l9-2 5-8 2 1-3 8 6-1v3l-6 1 1 8-2 1-3-7-9 2z"/></svg></div>
+          <div class="route-ico"><svg viewBox="0 0 24 24"><path d="M2 13l9-2 5-8 2 1-3 8 6-1v3l-6 1 1 8-2 1-3-7-9 2z"></path></svg></div>
           <div class="route-b">
-            <div class="route-t"><span>Самолётом</span><em>7,5–8 ч</em></div>
-            <div class="route-d">Прямые рейсы из Москвы — 5 595 км, от 7 ч 25 мин. Аэропорт Игнатьево (BQS) в 15 км от центра: городской автобус №8, пригородные 503 и 510 до автовокзала, такси — 20–30 минут. Разница с Москвой +6 часов, к перелёту добавьте день на акклиматизацию.</div>
+            <div class="route-t"><span>坐飞机</span><em>7.5–8 h</em></div>
+            <div class="route-d">从莫斯科有直飞航班，航程5595公里，最短7小时25分。伊格纳季耶沃机场（BQS）距市中心15公里：可乘8路市内公交，503和510路郊线车到长途汽车站，打车20至30分钟。莫斯科比这里晚6小时，落地后建议留一天倒时差。</div>
           </div>
         </div>
 
         <div class="route">
-          <div class="route-ico"><svg viewBox="0 0 24 24"><path d="M5 3h14v13a3 3 0 01-3 3H8a3 3 0 01-3-3zM5 9h14M8 19l-2 2M16 19l2 2M9 14h.01M15 14h.01"/></svg></div>
+          <div class="route-ico"><svg viewBox="0 0 24 24"><path d="M5 3h14v13a3 3 0 01-3 3H8a3 3 0 01-3-3zM5 9h14M8 19l-2 2M16 19l2 2M9 14h.01M15 14h.01"></path></svg></div>
           <div class="route-b">
-            <div class="route-t"><span>Поездом</span><em>~6 суток</em></div>
-            <div class="route-d">Транссиб проходит мимо города: ближайший узел — Белогорск, около 110 км. Оттуда до Благовещенска автобус или пригородный поезд, 2–2,5 часа. Вариант для тех, кто едет за дорогой, а не за скоростью.</div>
+            <div class="route-t"><span>坐火车</span><em>约6天</em></div>
+            <div class="route-d">西伯利亚大铁路不经过本市，最近的枢纽是别洛戈尔斯克，约110公里。从那里换乘班车或市郊列车到布拉戈维申斯克，需2至2.5小时。适合看重路上风景、不赶时间的人。</div>
           </div>
         </div>
 
         <div class="route">
-          <div class="route-ico"><svg viewBox="0 0 24 24"><path d="M2 16h20M4 16v-4M20 16v-4M8 16c0-3.5 8-3.5 8 0M12 3v6M9 6h6"/></svg></div>
+          <div class="route-ico"><svg viewBox="0 0 24 24"><path d="M2 16h20M4 16v-4M20 16v-4M8 16c0-3.5 8-3.5 8 0M12 3v6M9 6h6"></path></svg></div>
           <div class="route-b">
-            <div class="route-t"><span>Из Китая, через Амур</span><em>по расписанию</em></div>
-            <div class="route-d">Автобусы через постоянный мост Кани-Курган — Хэйхэ ходят круглый год. Зимой речное сообщение обеспечивают СВП при наличии рейсов; понтон и канатная дорога пока не подтверждены к запуску.</div>
+            <div class="route-t"><span>从中国过江</span><em>按班次</em></div>
+            <div class="route-d">卡尼库尔干—黑河公路大桥的班车全年运营。冬季气垫船视班次情况运行；浮桥和跨境索道尚未确认开通。</div>
           </div>
         </div>
       </div>
 
       <div class="go-card">
-        <h3>Сколько стоит</h3>
-        <div class="go-sub">Ориентиры на одного человека</div>
-        <div class="cost-row"><span class="cost-n">Перелёт Москва ⇄ Благовещенск</span><span class="cost-v">от 21 000 ₽</span></div>
-        <div class="cost-row"><span class="cost-n">Субсидированный тариф, в одну сторону</span><span class="cost-v">9 700 ₽</span></div>
-        <div class="cost-row"><span class="cost-n">Обед в китайском кафе</span><span class="cost-v">400–800 ₽</span></div>
-        <div class="cost-row"><span class="cost-n">Ужин с амурской рыбой</span><span class="cost-v">500–900 ₽</span></div>
-        <div class="cost-row"><span class="cost-n">Музей, вход</span><span class="cost-v">300–400 ₽</span></div>
-        <div class="cost-row"><span class="cost-n">День в Хэйхэ (нужен загран)</span><span class="cost-v">от 7 750 ₽*</span></div>
-        <div class="cost-row"><span class="cost-n">Экскурсия на космодром Восточный</span><span class="cost-v">~6 000 ₽</span></div>
-        <div class="cost-note">* Условный однодневный бюджет: автобус туда-обратно 5 250 ₽ и 2 500 ₽ на еду и покупки; без дополнительных сборов и резерва. </div><div class="cost-note">Субсидированный тариф — для молодёжи, пенсионеров, многодетных семей и жителей Дальнего Востока; продажа на год открывается в декабре и билеты быстро разбирают. Цена перелёта сильно зависит от даты и глубины покупки. Проживание и суточные посчитает конструктор маршрута ниже — под ваш бюджет, сезон и число ночей.</div>
+        <h3>花费大概多少</h3>
+        <div class="go-sub">以下为每人的大致数额</div>
+        <div class="cost-row"><span class="cost-n">莫斯科 ⇄ 布拉戈维申斯克机票</span><span class="cost-v">от 21 000 ₽</span></div>
+        <div class="cost-row"><span class="cost-n">补贴票价，单程</span><span class="cost-v">9 700 ₽</span></div>
+        <div class="cost-row"><span class="cost-n">在中餐小馆吃一顿午饭</span><span class="cost-v">400–800 ₽</span></div>
+        <div class="cost-row"><span class="cost-n">一顿阿穆尔河鱼晚餐</span><span class="cost-v">500–900 ₽</span></div>
+        <div class="cost-row"><span class="cost-n">博物馆门票</span><span class="cost-v">300–400 ₽</span></div>
+        <div class="cost-row"><span class="cost-n">在黑河待一天（需带护照）</span><span class="cost-v">7,750 ₽ 起*</span></div>
+        <div class="cost-row"><span class="cost-n">东方航天发射场参观</span><span class="cost-v">~6 000 ₽</span></div>
+        <div class="cost-note">* 一日示例预算：班车往返5250卢布，餐饮购物2500卢布；不含额外收费和备用金。 </div><div class="cost-note">补贴票价面向青年、退休人员、多子女家庭和远东居民；全年票额从12月起开售，很快售罄。机票价格与日期和提前多久订票关系很大。住宿和日常开销由下面的行程规划器计算，按你的预算、季节和住宿夜数来算。</div>
       </div>
     </div>
 
     <div class="now-bar" id="now-bar" hidden>
-      <div class="now-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+      <div class="now-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.5 2"></path></svg></div>
       <div class="now-t" id="now-text"></div>
     </div>
 
     <div class="seasons">
       <div class="sea-c w">
-        <div class="sea-photo"><img src="assets/season-zima.jpg" alt="Триумфальная арка зимой, в снегу" loading="lazy" width="760" height="567"></div>
-        <div class="sea-m">Декабрь — февраль</div>
-        <h3 class="sea-h">Зима</h3>
+        <div class="sea-photo"><img src="/assets/season-zima.jpg" alt="雪中的凯旋门" loading="lazy" width="760" height="567"></div>
+        <div class="sea-m">12月 — 2月</div>
+        <h3 class="sea-h">冬季</h3>
         <div class="sea-t">−15 … −27 °C</div>
-        <div class="sea-d">Амур замерзает. Каток на набережной, огни Хэйхэ напротив, музеи и зимние прогулки. Понтонная переправа сезонная: проверяйте официальное открытие. Морозы серьёзные — нужна тёплая экипировка.</div>
-        <span class="sea-tag">для смелых</span>
+        <div class="sea-d">阿穆尔河结冰，江畔冰场、对岸黑河灯火、博物馆和冬日散步值得体验。浮桥为季节性通道，请确认正式开通情况。天气严寒，需备足保暖衣物。</div>
+        <span class="sea-tag">适合不怕冷的人</span>
       </div>
       <div class="sea-c sp">
-        <div class="sea-photo"><img src="assets/season-vesna.jpg" alt="Триумфальная арка весной, цветущие деревья" loading="lazy" width="760" height="567"></div>
-        <div class="sea-m">Март — май</div>
-        <h3 class="sea-h">Весна</h3>
-        <div class="sea-t">Ледоход на Амуре</div>
-        <div class="sea-d">Главное зрелище сезона — ледоход, обычно в конце апреля (в 2026-м лёд между Благовещенском и Хэйхэ тронулся 19 апреля, раньше срока). Город оживает, туристов ещё мало, цены спокойные.</div>
-        <span class="sea-tag">ледоход</span>
+        <div class="sea-photo"><img src="/assets/season-vesna.jpg" alt="春天的凯旋门，树木开花" loading="lazy" width="760" height="567"></div>
+        <div class="sea-m">3月 — 5月</div>
+        <h3 class="sea-h">春季</h3>
+        <div class="sea-t">阿穆尔河开江流冰</div>
+        <div class="sea-d">这个季节最大的看头是开江流冰，通常在4月下旬（2026年布拉戈维申斯克与黑河之间的江冰在4月19日开裂，比往年提前）。城市苏醒，游客还不多，价格平稳。</div>
+        <span class="sea-tag">开江流冰</span>
       </div>
       <div class="sea-c su best">
-        <div class="sea-photo"><img src="assets/season-leto.jpg" alt="Триумфальная арка летом, зелень и синее небо" loading="lazy" width="760" height="567"></div>
-        <div class="sea-m">Июнь — август</div>
-        <h3 class="sea-h">Лето</h3>
+        <div class="sea-photo"><img src="/assets/season-leto.jpg" alt="夏天的凯旋门，绿树与蓝天" loading="lazy" width="760" height="567"></div>
+        <div class="sea-m">6月 — 8月</div>
+        <h3 class="sea-h">夏季</h3>
         <div class="sea-t">+22 … +28 °C</div>
-        <div class="sea-d">Набережная, теплоходы, фонтаны. Краснокнижные лотосы Комарова у Ивановки цветут с середины июля, пик — начало августа. Самый людный сезон и самый дождливый: июль — месяц осадков.</div>
-        <span class="sea-tag">лучшее время</span>
+        <div class="sea-d">江畔步道、游船、喷泉。伊万诺夫卡附近受保护的科马罗夫莲从7月中旬开花，8月初进入盛期。这是最热闹的季节，也是雨水最多的季节：7月是雨季。</div>
+        <span class="sea-tag">最佳时节</span>
       </div>
       <div class="sea-c au">
-        <div class="sea-photo"><img src="assets/season-osen.jpg" alt="Триумфальная арка осенью, золотая листва" loading="lazy" width="760" height="567"></div>
-        <div class="sea-m">Сентябрь — ноябрь</div>
-        <h3 class="sea-h">Осень</h3>
-        <div class="sea-t">«Амурская осень»</div>
-        <div class="sea-d">В сентябре в городе кинофестиваль: премьеры, театр, звёзды на набережной. Золотая тайга вокруг, комфортное тепло в начале сезона и заметно меньше людей, чем летом.</div>
-        <span class="sea-tag">фестивали</span>
+        <div class="sea-photo"><img src="/assets/season-osen.jpg" alt="秋天的凯旋门，金黄的树叶" loading="lazy" width="760" height="567"></div>
+        <div class="sea-m">9月 — 11月</div>
+        <h3 class="sea-h">秋季</h3>
+        <div class="sea-t">“阿穆尔之秋”</div>
+        <div class="sea-d">9月城里办电影节：影片首映、戏剧演出，明星现身江畔。四周是金色的针叶林，季初气温舒适，人比夏天少很多。</div>
+        <span class="sea-tag">节庆季</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ХЭЙХЭ -->
+
 <section class="section hh s-roomy" id="heihe">
   <div class="wrap">
-    <span class="eyebrow">05 — две страны за один день</span>
-    <h2 class="section-h">Утром Россия,<br>днём <em>Китай</em></h2>
-    <p class="section-lead">Хэйхэ виден с набережной — около 750 метров воды. Для туристической поездки граждан России действует безвизовый режим. Выбирайте действующую переправу, заранее проверяйте оба билета и бюджет.</p>
+    <span class="eyebrow">05 — 一天走两国</span>
+    <h2 class="section-h">上午在俄罗斯，<br>中午到<em>中国</em></h2>
+    <p class="section-lead">黑河就在约750米宽的江面彼岸。俄罗斯公民符合规定目的（包括旅游）可免签入境。请选择已运营的过境方式，提前确认往返车票和预算。</p>
 
     <div class="hh-visa">
-      <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"></path><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z"></path></svg>
       <div>
-        <b>Безвизовый въезд — с условиями</b>
-        <p>Граждане России с обычными загранпаспортами могут въезжать в КНР без визы до 30 дней для туризма, бизнеса, визитов к близким, обменов и транзита; режим продлён до 31 декабря 2028 года (Генконсульство КНР, 04.12.2026). Для иных целей, включая плановое лечение как самостоятельную цель, заранее уточните визовый порядок у консульства. Проверьте действительность паспорта и условия въезда.</p>
+        <b>免签入境有条件</b>
+        <p>持俄罗斯普通护照人员可因旅游、商务、探亲访友、交流和过境免签入境中国，停留不超过30天；政策延长至2028年12月31日（中国总领事馆2026年12月4日公告）。其他目的，包括专程计划性就医，请提前向领事部门确认签证要求及护照有效性、入境条件。</p>
       </div>
     </div>
 
     <div class="hh-ways">
       <div class="hh-way">
-        <div class="hh-way-h"><h4>СВП «Пума»</h4><em>6 300 ₽</em></div>
-        <div class="when">зимний сезон · при наличии рейсов</div>
-        <p>По карточкам 19 декабря: 3 780 ₽ туда и 2 520 ₽ обратно на пассажира, до интернет-сбора. Летний теплоход — отдельный сезон и тариф; проверьте его при открытии навигации.</p>
+        <div class="hh-way-h"><h4>“美洲狮”气垫船</h4><em>6,300 ₽</em></div>
+        <div class="when">冬季 · 以实际班次为准</div>
+        <p>12月19日票价页面显示：每人去程3780卢布、回程2520卢布，未含网络手续费。夏季游船为另一个运营季和票价，请在通航时确认。</p>
       </div>
       <div class="hh-way bus">
-        <div class="hh-way-h"><h4>Автобусом по мосту</h4><em>5 250 ₽</em></div>
-        <div class="when">круглый год</div>
-        <p>На 19 декабря 2 625 ₽ в одну сторону; время в пути ориентировочно 2 ч 20 мин с контролем. В кассе по шесть вариантов отправления в каждую сторону, глубина продаж разная. Уточняйте конкретный рейс и часовой пояс билета.</p>
+        <div class="hh-way-h"><h4>坐班车走大桥</h4><em>5,250 ₽</em></div>
+        <div class="when">全年</div>
+        <p>12月19日单程2625卢布，含边检预计约2小时20分。售票系统两方向各有六个班次，预售期限不同。请核实实际班次及车票时区。</p>
       </div>
       <div class="hh-way rope">
-        <div class="hh-way-h"><h4>Канатная дорога и понтон</h4><em>не открыты</em></div>
-        <div class="when">статус на 20 декабря 2026</div>
-        <p>Понтон готовят к зимней эксплуатации, запуск ожидают в конце декабря — начале января после проверок. По канатной дороге 15 декабря сообщалось о строительстве пункта пропуска; пассажирский запуск и тарифы не подтверждены.</p>
+        <div class="hh-way-h"><h4>索道与浮桥</h4><em>尚未确认</em></div>
+        <div class="when">截至2026年12月20日</div>
+        <p>浮桥正在为冬季运营做准备，预计通过安全检查后于12月底至1月初开通。12月15日索道消息涉及口岸建设，客运开通及票价均未确认。</p>
       </div>
     </div>
 
-    <div class="hh-grid">
-      <div class="hh-calc">
-        <h3>Экономика поездки</h3>
-        <div class="sub">Прикиньте бюджет на свою компанию</div>
-
-        <div class="field">
-          <label class="flabel"><span>Как добираетесь</span></label>
-          <div class="tiles" data-group="hhTransport" data-multi="0">
-            <div class="tile on" data-v="bus"><span class="tile-t">Автобус</span><span class="tile-s">5 250 ₽ ↔</span></div><div class="tile" data-v="svp"><span class="tile-t">СВП «Пума»</span><span class="tile-s">6 300 ₽ ↔</span></div><div class="tile" data-v="svpBus"><span class="tile-t">СВП туда + автобус</span><span class="tile-s">6 405 ₽ ↔</span></div><div class="tile" data-v="busSvp"><span class="tile-t">Автобус туда + СВП</span><span class="tile-s">5 145 ₽ ↔</span></div>
-          </div>
-        </div>
-
-        <div class="field">
-          <label class="flabel"><span>Сколько человек</span><span class="fh" id="hh-o-size">2 чел.</span></label>
-          <input type="range" id="hh-size" min="1" max="6" value="2">
-        </div>
-
-        <div class="field">
-          <label class="flabel"><span>Ночёвок в Хэйхэ</span><span class="fh" id="hh-o-nights">0 — одним днём</span></label>
-          <input type="range" id="hh-nights" min="0" max="3" value="0">
-        </div>
-
-        <div class="field" id="hh-hotel-field">
-          <label class="flabel"><span>Уровень гостиницы</span></label>
-          <div class="tiles" data-group="hhHotel" data-multi="0">
-            <div class="tile" data-v="budget"><span class="tile-t">Бюджет</span><span class="tile-s">от 1 285 ₽</span></div>
-            <div class="tile on" data-v="mid"><span class="tile-t">3 звезды</span><span class="tile-s">~1 630 ₽</span></div>
-            <div class="tile" data-v="center"><span class="tile-t">Центр</span><span class="tile-s">от 3 870 ₽</span></div>
-          </div>
-        </div>
-
-        <div class="field" style="margin-bottom:0">
-          <label class="flabel"><span>На еду и покупки, в день</span><span class="fh" id="hh-o-spend">2 500 ₽</span></label>
-          <input type="range" id="hh-spend" min="1" max="15" value="5">
-        </div>
-      </div>
-
-      <div class="hh-out">
-        <div class="hh-total">
-          <div>
-            <div class="hh-num" style="font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.6px;text-transform:uppercase">Итого на поездку</div>
-            <div class="big" id="hh-total">—</div>
-          </div>
-          <div class="per">на человека<b id="hh-per">—</b></div>
-        </div>
-        <div id="hh-lines"></div>
-
-        <div class="hh-day">
-          <div class="hh-day-t" id="hh-day-title">Как проходит день</div>
-          <div id="hh-timeline"></div>
-        </div>
-      </div>
-    </div>
+    
 
     <div class="hh-photos">
       <div class="hh-photo" title="Фото: Sharon Hahn Darlin · CC BY 2.0 · Wikimedia Commons">
-        <img src="/assets/photo/hh-ulica-solnce.jpg" alt="Солнечная улица Хэйхэ с гостиницей" loading="lazy" onerror="this.style.display='none'">
-        <div>Хэйхэ вблизи</div><small>Отели и торговые улицы — в паре минут от причала</small>
+        <img src="/assets/photo/hh-ulica-solnce.jpg" alt="阳光下的黑河街道与一家酒店" loading="lazy" onerror="this.style.display='none'">
+        <div>近看黑河</div><small>酒店和商业街离码头只有几分钟</small>
       </div>
       <div class="hh-photo" title="Фото: Sharon Hahn Darlin · CC BY 2.0 · Wikimedia Commons">
-        <img src="/assets/photo/hh-ulica-zelen.jpg" alt="Зелёная улица Хэйхэ с велодорожкой" loading="lazy" onerror="this.style.display='none'">
-        <div>Зелёный город</div><small>Велодорожки и парки на улицах Хэйхэ</small>
+        <img src="/assets/photo/hh-ulica-zelen.jpg" alt="黑河绿树成荫的街道与自行车道" loading="lazy" onerror="this.style.display='none'">
+        <div>一座绿色的城市</div><small>黑河街道两侧的自行车道与公园</small>
       </div>
     </div>
 
     <div class="hh-tips">
-      <div class="hh-tip"><b>Время назад на час</b><p>Хэйхэ живёт по пекинскому времени, на час позади Благовещенска. Уточните часовой пояс каждого отправления в билете; не переводите время автоматически.</p></div>
-      <div class="hh-tip"><b>Торгуйтесь</b><p>На рынках и в торговых центрах цена начальная, а не окончательная. Обычная практика — сбить 10–30%. Без торга вы просто переплатите.</p></div>
-      <div class="hh-tip"><b>Обратно дольше</b><p>Туда границу проходят быстро, обратно — медленнее: досмотр покупок. Закладывайте запас и не берите последний рейс впритык.</p></div>
-      <div class="hh-tip"><b>Зачем едут</b><p>Рынки, дунбэйская кухня, прогулки и парки. Медицинские поездки — отдельное направление. <a href="/stati/medical-tourism-heihe.html">Независимый гид: что проверить перед лечением →</a></p></div>
+      <div class="hh-tip"><b>时间往回拨一小时</b><p>黑河使用北京时间，比布拉戈维申斯克晚一小时。请确认车票上每一班次的时区，不要自行假定所有时刻均用同一时区。</p></div>
+      <div class="hh-tip"><b>记得砍价</b><p>在市场和商场里，报价只是起点，不是最终价。砍下一到三成很正常。不砍价就等于白多花钱。</p></div>
+      <div class="hh-tip"><b>回程更慢</b><p>去程过关快，回程慢一些——要查你买的东西。时间留出余量，别去赶末班。</p></div>
+      <div class="hh-tip"><b>大家去那边做什么</b><p>市场、东北菜、江边散步和公园。医疗旅行需单独准备。<a href="/stati/medical-tourism-heihe.html">独立指南：就医前应核实的事项（俄语）→</a></p></div>
     </div>
 
-    <div class="hh-note">Тарифы переправ и календарь продаж — по проверке 19.12.2026; пример бюджета не включает комиссии, возможные сборы, страховку, обмен валюты и резерв. Гостиницы и траты — ориентиры, не текущие предложения. Проверяйте оба рейса. <a href="/stati/bilety-blagoveshchensk-heihe/">Подробности, расписание и официальные кассы →</a></div>
+    <div class="hh-note">过境票价及预售期按2026年12月19日核对。预算示例不含手续费、可能的收费、保险、换汇及备用金。酒店与消费为估算，并非实时报价。请确认往返班次。<a href="/stati/bilety-blagoveshchensk-heihe/">详细信息及官方售票网站（俄语）→</a></div>
   </div>
 </section>
 
-<!-- MEDICAL:START -->
-<section class="section s-tight" id="medical-tourism" style="background:var(--surf);border-block:1px solid var(--line)"><div class="wrap"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:28px;align-items:center"><div><span class="eyebrow">Поездка в Хэйхэ · здоровье</span><h2 class="section-h">Медицинский туризм <em>в Хэйхэ</em></h2><p class="section-lead">Думаете о лечении зубов в Китае? Разбираем китайскую статистику, условия приёма, проверку врача и учреждения, полную стоимость и наблюдение после возвращения.</p><p class="medical-note" style="margin:12px 0 22px;color:var(--muted);font-size:13px">Независимый гид без рекомендаций конкретных клиник и посредников. Не заменяет консультацию врача.</p><div class="medical-actions"><a class="btn btn-primary" href="/stati/medical-tourism-heihe.html">Открыть медицинский гид →</a><a class="btn btn-ghost" href="/stati/checklist-lechenie-zubov-v-heihe.html">Чек-лист</a></div></div><div><img src="/assets/photo/heihe-noch-s-naberezhnoy.jpg" alt="Хэйхэ вечером, вид с набережной Амура" width="900" height="675" loading="lazy" style="width:100%;height:auto;max-height:340px;object-fit:cover;border-radius:var(--r-lg)"><small class="medical-caption" style="display:block;color:var(--muted);margin-top:7px">Хэйхэ с российского берега · фото Евгения Ищенко</small></div></div></div></section>
-<!-- MEDICAL:END -->
 
-<!-- КАНАТКА -->
+<section class="section s-tight" id="medical-tourism" style="background:var(--surf);border-block:1px solid var(--line)"><div class="wrap"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:28px;align-items:center"><div><span class="eyebrow">黑河之旅 · 健康</span><h2 class="section-h"><em>黑河</em>医疗旅游</h2><p class="section-lead">考虑赴中国进行牙科治疗？指南介绍中国统计数据、就诊条件、医生和机构资质核查、完整费用及返乡后的随访。</p><p class="medical-note" style="margin:12px 0 22px;color:var(--muted);font-size:13px">独立指南，不推荐具体医疗机构或中介，不能代替医生咨询。</p><div class="medical-actions"><a class="btn btn-primary" href="/stati/medical-tourism-heihe.html">医疗指南（俄语）→</a><a class="btn btn-ghost" href="/stati/checklist-lechenie-zubov-v-heihe.html">核查清单（俄语）</a></div></div><div><img src="/assets/photo/heihe-noch-s-naberezhnoy.jpg" alt="阿穆尔河江畔所见黑河夜景" width="900" height="675" loading="lazy" style="width:100%;height:auto;max-height:340px;object-fit:cover;border-radius:var(--r-lg)"><small class="medical-caption" style="display:block;color:var(--muted);margin-top:7px">俄罗斯江岸所见黑河 · 叶夫根尼·伊先科摄</small></div></div></div></section>
 <section class="section cc" id="ropeway">
   <div class="wrap">
-    <span class="eyebrow">06 — скоро</span>
-    <h2 class="section-h">Первая в мире канатка<br><em>между двумя странами</em></h2>
-    <p class="section-lead">Через Амур строят первую трансграничную канатную дорогу. Стройка началась в 2019 году. Проект рассчитан на несколько минут в пути, но начало пассажирских перевозок пока не подтверждено.</p>
-    <div class="cc-badge">Пуск не подтверждён · трос протянут 2 июля 2026</div>
+    <span class="eyebrow">06 — 即将开通</span>
+    <h2 class="section-h">世界第一条<br><em>连接两国</em>的索道</h2>
+    <p class="section-lead">阿穆尔河上正在建设首条跨境索道。工程于2019年启动，计划行程仅数分钟，但客运开通尚未确认。</p>
+    <div class="cc-badge">尚未确认开通 · 2026年7月2日架通缆索</div>
 
-    <div class="cc-count" id="cc-count"><b id="cc-days">●</b><span>На 20.12.2026 пассажирские перевозки не подтверждены</span></div>
+    <div class="cc-count" id="cc-count"><b id="cc-days">●</b><span>截至2026年12月20日尚未确认客运运营</span></div>
 
     <div class="cc-grid">
       <div class="cc-photo">
-        <img src="assets/ropeway.jpg" alt="Терминал канатной дороги Благовещенск — Хэйхэ и кабина над Амуром, проектная визуализация" loading="lazy" width="960" height="575">
-        <div class="cap"><b>Терминал на «Золотой миле» и кабина над Амуром</b><span>Проектная визуализация: терминальная станция по проекту бюро UNStudio, победителя международного конкурса</span></div>
+        <img src="/assets/ropeway.jpg" alt="布拉戈维申斯克—黑河索道站房与阿穆尔河上的轿厢，设计效果图" loading="lazy" width="960" height="575">
+        <div class="cap"><b>“黄金里”上的站房与阿穆尔河上的轿厢</b><span>效果图：站房由国际竞赛中标方 UNStudio 设计</span></div>
       </div>
       <div>
         <div class="cc-nums">
-          <div class="cc-num"><b>976<small> м</small></b><span>длина трассы над Амуром и государственной границей</span></div>
-          <div class="cc-num"><b>~6<small> мин</small></b><span>в пути между двумя странами</span></div>
-          <div class="cc-num"><b>110<small> чел</small></b><span>вместимость каждой из двух кабин</span></div>
-          <div class="cc-num"><b>1788<small> /час</small></b><span>пропускная способность в одну сторону</span></div>
+          <div class="cc-num"><b>976<small> м</small></b><span>索道跨越阿穆尔河与国界的长度</span></div>
+          <div class="cc-num"><b>~6<small> мин</small></b><span>两国之间的单程时间</span></div>
+          <div class="cc-num"><b>110<small> чел</small></b><span>两个轿厢各自的载客量</span></div>
+          <div class="cc-num"><b>1788<small> /час</small></b><span>单向每小时运力</span></div>
         </div>
         <div class="cc-term">
-          <b>Что будет в терминале</b>
-          <p>Четырёхэтажное здание на набережной: пограничный и таможенный контроль, магазины duty free, торговая галерея и ресторан с видом на Амур. Работать планируют ежедневно с 07:00 до 23:00. Стоимость проекта — около 10 млрд рублей.</p>
+          <b>站房里会有什么</b>
+          <p>江畔的一座四层建筑：边检与海关、免税店、商业长廊，以及一间可俯瞰阿穆尔河的餐厅。计划每天07:00至23:00运营。项目投资约100亿卢布。</p>
         </div>
       </div>
     </div>
 
     <div class="cc-tl">
-      <div class="cc-tl-i"><div class="cc-tl-d">июль 2019</div><div class="cc-tl-t">Начало строительства на российском берегу</div></div>
-      <div class="cc-tl-i"><div class="cc-tl-d">2024</div><div class="cc-tl-t">Смонтирована опора высотой 64 метра, поднят корпус терминала</div></div>
-      <div class="cc-tl-i"><div class="cc-tl-d">январь 2026</div><div class="cc-tl-t">Китайская часть готова на 97%, идёт монтаж оборудования</div></div>
-      <div class="cc-tl-i now"><div class="cc-tl-d">2 июля 2026</div><div class="cc-tl-t">Тросы протянуты через Амур</div></div>
-      <div class="cc-tl-i"><div class="cc-tl-d">декабрь 2026</div><div class="cc-tl-t">Сообщение Росгранстроя о строительстве пункта пропуска (15 декабря)</div></div>
+      <div class="cc-tl-i"><div class="cc-tl-d">2019年7月</div><div class="cc-tl-t">俄方岸边动工</div></div>
+      <div class="cc-tl-i"><div class="cc-tl-d">2024</div><div class="cc-tl-t">64米高的支撑塔架起，站房主体封顶</div></div>
+      <div class="cc-tl-i"><div class="cc-tl-d">2026年1月</div><div class="cc-tl-t">中方一侧完成度97%，正在安装设备</div></div>
+      <div class="cc-tl-i now"><div class="cc-tl-d">2026年7月2日</div><div class="cc-tl-t">缆索跨越阿穆尔河架通</div></div>
+      <div class="cc-tl-i"><div class="cc-tl-d">2026年12月</div><div class="cc-tl-t">俄罗斯边境设施建设部门通报口岸建设（12月15日）</div></div>
     </div>
 
     <div class="cc-foot">
-      <div class="cc-note">Сроки запуска уже переносили. По сообщению Росгранстроя от 15 декабря 2026 года продолжается строительство пункта пропуска. Объявления о начале пассажирского сообщения и официального тарифа нет. Не планируйте поездку на канатке до официального открытия.</div>
-      <div class="cc-note" style="border-left-color:rgba(255,255,255,0.25)">Пока доступны автобусы через постоянный мост и сезонное речное сообщение при наличии рейсов — смотрите <a href="#heihe">варианты переправы и бюджет</a>.</div>
+      <div class="cc-note">开通日期此前已推迟。俄罗斯边境设施建设部门2026年12月15日通报口岸建设情况，客运开通及正式票价尚未确认。正式开通前不要将索道列入行程。</div>
+      <div class="cc-note" style="border-left-color:rgba(255,255,255,0.25)">目前可选择公路大桥班车或视班次情况运营的季节性水上交通，请查看<a href="#heihe">过境方式及预算</a>。</div>
     </div>
   </div>
 </section>
 
-<!-- PLANNER -->
+
 <section class="section" id="planner">
   <div class="wrap">
-    <span class="eyebrow">07 — конструктор маршрута</span>
-    <h2 class="section-h">Соберём <em>персональный</em> маршрут</h2>
-    <p class="section-lead">Алгоритм учитывает состав группы, сезон, интересы и бюджет — раскладывает активности по дням и прозрачно считает стоимость.</p>
+    <span class="eyebrow">07 — 行程规划器</span>
+    <h2 class="section-h">为你排一条<em>专属</em>路线</h2>
+    <p class="section-lead">规划器会考虑同行人数、季节、兴趣和预算，把活动分配到每一天，并把每项花费算得明明白白。</p>
     <div class="pl-grid">
       <div class="pl-form">
         <div class="field">
-          <label class="flabel"><span>Сколько человек</span><span class="fh" id="o-size">2 чел.</span></label>
+          <label class="flabel"><span>几个人</span><span class="fh" id="o-size">2人</span></label>
           <input type="range" id="q-size" min="1" max="8" value="2">
         </div>
         <div class="field">
-          <label class="flabel"><span>Состав</span></label>
+          <label class="flabel"><span>同行人数</span></label>
           <div class="tiles" data-group="group" data-multi="0">
-            <div class="tile" data-v="solo"><span class="tile-t">Соло</span><span class="tile-s">Свобода маршрута</span></div>
-            <div class="tile on" data-v="couple"><span class="tile-t">Пара</span><span class="tile-s">Отдых вдвоём</span></div>
-            <div class="tile" data-v="friends"><span class="tile-t">Друзья</span><span class="tile-s">Компания</span></div>
-            <div class="tile" data-v="family"><span class="tile-t">Семья</span><span class="tile-s">С детьми</span></div>
+            <div class="tile" data-v="solo"><span class="tile-t">一个人</span><span class="tile-s">只按自己的节奏走</span></div>
+            <div class="tile on" data-v="couple"><span class="tile-t">两个人</span><span class="tile-s">两人同行</span></div>
+            <div class="tile" data-v="friends"><span class="tile-t">朋友</span><span class="tile-s">一群人</span></div>
+            <div class="tile" data-v="family"><span class="tile-t">家庭</span><span class="tile-s">带孩子</span></div>
           </div>
         </div>
         <div class="field">
-          <label class="flabel"><span>Сезон</span></label>
+          <label class="flabel"><span>季节</span></label>
           <div class="tiles" data-group="season" data-multi="0">
-            <div class="tile" data-v="winter"><span class="tile-t">Зима</span><span class="tile-s">Лёд на Амуре</span></div>
-            <div class="tile on" data-v="spring"><span class="tile-t">Весна</span><span class="tile-s">Ледоход, тепло</span></div>
-            <div class="tile" data-v="summer"><span class="tile-t">Лето</span><span class="tile-s">Амур, лотосы</span></div>
-            <div class="tile" data-v="autumn"><span class="tile-t">Осень</span><span class="tile-s">«Амурская осень»</span></div>
+            <div class="tile" data-v="winter"><span class="tile-t">冬季</span><span class="tile-s">阿穆尔河封冻</span></div>
+            <div class="tile on" data-v="spring"><span class="tile-t">春季</span><span class="tile-s">开江流冰，天气转暖</span></div>
+            <div class="tile" data-v="summer"><span class="tile-t">夏季</span><span class="tile-s">阿穆尔河与荷花</span></div>
+            <div class="tile" data-v="autumn"><span class="tile-t">秋季</span><span class="tile-s">“阿穆尔之秋”</span></div>
           </div>
         </div>
         <div class="field">
-          <label class="flabel"><span>Сколько дней</span><span class="fh" id="o-days">5 дн.</span></label>
+          <label class="flabel"><span>住几天</span><span class="fh" id="o-days">5天</span></label>
           <input type="range" id="q-days" min="2" max="10" value="5">
         </div>
         <div class="field">
-          <label class="flabel"><span>Что интересно</span><span class="fh" id="o-int">3 выбрано</span></label>
+          <label class="flabel"><span>你对什么感兴趣</span><span class="fh" id="o-int">已选3项</span></label>
           <div class="pills" data-group="int" data-multi="1">
-            <div class="pill on" data-v="nature">Природа</div>
-            <div class="pill on" data-v="sea">Река, Амур</div>
-            <div class="pill on" data-v="gastro">Гастрономия</div>
-            <div class="pill" data-v="history">История</div>
-            <div class="pill" data-v="active">Актив</div>
-            <div class="pill" data-v="spa">Отдых</div>
-            <div class="pill" data-v="culture">Китай, казачество</div>
-            <div class="pill" data-v="fishing">Рыбалка</div>
-            <div class="pill" data-v="off">Вне маршрутов</div>
-            <div class="pill" data-v="city">Город, музеи</div>
+            <div class="pill on" data-v="nature">自然</div>
+            <div class="pill on" data-v="sea">江河与阿穆尔</div>
+            <div class="pill on" data-v="gastro">美食</div>
+            <div class="pill" data-v="history">历史</div>
+            <div class="pill" data-v="active">活力</div>
+            <div class="pill" data-v="spa">休闲</div>
+            <div class="pill" data-v="culture">中国与哥萨克</div>
+            <div class="pill" data-v="fishing">钓鱼</div>
+            <div class="pill" data-v="off">冷门去处</div>
+            <div class="pill" data-v="city">城市与博物馆</div>
           </div>
         </div>
         <div class="field">
-          <label class="flabel"><span>Бюджет на одного в день</span><span class="fh" id="o-budget">6 000 ₽</span></label>
+          <label class="flabel"><span>每人每天预算</span><span class="fh" id="o-budget">6,000 ₽</span></label>
           <input type="range" id="q-budget" min="2" max="15" value="6">
         </div>
-        <button class="btn-build" id="build">Собрать маршрут →</button>
+        <button class="btn-build" id="build">生成路线 →</button>
       </div>
       <div class="pl-result" id="result">
         <div class="pl-empty">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M3 6l9-3 9 3v15l-9-3-9 3V6z"/><path d="M12 3v18M3 9l9 3 9-3"/></svg>
-          <h3>Здесь появится маршрут</h3>
-          <p>Заполните анкету слева — алгоритм подберёт активности по дням, построит таймлайн и посчитает бюджет с разбивкой.</p>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M3 6l9-3 9 3v15l-9-3-9 3V6z"></path><path d="M12 3v18M3 9l9 3 9-3"></path></svg>
+          <h3>你的路线会出现在这里</h3>
+          <p>填好左边的表单，规划器会按天挑选活动、排出时间线，并把预算拆开算清。</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- HISTORY -->
+
 <section class="section history" id="history">
   <div class="wrap">
-    <span class="eyebrow">08 — история</span>
-    <h2 class="section-h">Четыре эпохи <em>на берегу Амура</em></h2>
-    <p class="section-lead">Албазинский острог XVII века, рождение города при Муравьёве-Амурском, купеческий «Амурский Чикаго» и приграничный город XX–XXI веков — от погранзоны до моста и канатки в Китай.</p>
+    <span class="eyebrow">08 — 历史</span>
+    <h2 class="section-h"><em>阿穆尔河畔</em>的四个时代</h2>
+    <p class="section-lead">17世纪的阿尔巴津要塞、穆拉维约夫-阿穆尔斯基时代的建城、商埠时期的“阿穆尔芝加哥”，以及20至21世纪的边境城市——从封闭的边界，到通往中国的大桥与索道。</p>
     <div class="eras" id="eras"></div>
 
     <div class="ba-wrap">
-      <h3 class="ba-h">Та же арка — сто двадцать лет спустя</h3>
-      <p class="ba-sub">Потяните ползунок. Слева — Триумфальная арка на снимке 1904 года, справа — она же в наши дни. Оригинал 1891 года не пережил XX век: нынешнюю арку восстановили в 2005-м по старым фотографиям.</p>
+      <h3 class="ba-h">同一座凯旋门，相隔一百二十年</h3>
+      <p class="ba-sub">拖动滑块。左边是1904年照片中的凯旋门，右边是今天的同一座门。1891年的原建筑没有留存到20世纪，现在这座是2005年依照旧照片重建的。</p>
       <div class="ba" id="ba">
-        <img src="assets/arch-today.jpg" alt="Триумфальная арка в Благовещенске в наши дни" loading="lazy" width="720" height="720">
-        <div class="ba-top"><img src="assets/arch-1904.jpg" alt="Триумфальная арка на фотографии 1904 года" loading="lazy" width="720" height="720"></div>
+        <img src="/assets/arch-today.jpg" alt="今天的布拉戈维申斯克凯旋门" loading="lazy" width="720" height="720">
+        <div class="ba-top"><img src="/assets/arch-1904.jpg" alt="1904年照片中的凯旋门" loading="lazy" width="720" height="720"></div>
         <div class="ba-line"></div>
-        <div class="ba-knob"><svg viewBox="0 0 24 24"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg></div>
+        <div class="ba-knob"><svg viewBox="0 0 24 24"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"></path></svg></div>
         <span class="ba-lab l">1904</span>
-        <span class="ba-lab r">наши дни</span>
+        <span class="ba-lab r">今天</span>
         <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Сравнение: арка на снимке 1904 года и в наши дни">
       </div>
-      <div class="ba-cred">Слева: фото 1904 года из книги Элима Демидова, общественное достояние. Справа: фото 2013 года, Sharon Hahn Darlin, CC BY 2.0 — обе с Wikimedia Commons. Нынешняя арка воссоздана в 2005 году по фотографиям оригинала.</div>
+      <div class="ba-cred">左图：1904年照片，出自叶利姆·德米多夫的著作，公有领域。右图：2013年照片，作者 Sharon Hahn Darlin，CC BY 2.0——两图均来自维基共享资源。现存拱门于2005年依原建筑照片重建。</div>
     </div>
   </div>
 </section>
 
-<!-- CUISINE -->
+
 <section class="section" id="cuisine">
   <div class="wrap">
-    <span class="eyebrow">09 — гастрономия</span>
-    <h2 class="section-h">Кухня <em>двух стран</em> на одном столе</h2>
-    <p class="section-lead">Дунбэйская кухня соседнего Хэйхэ давно стала городской повседневностью, а рядом — амурская речная рыба, соя «соевой столицы» России, таёжные дикоросы и наследие казачества.</p>
+    <span class="eyebrow">09 — 美食</span>
+    <h2 class="section-h">一桌<em>两国</em>风味</h2>
+    <p class="section-lead">对岸黑河的东北菜早已是这里的家常菜，和阿穆尔河鱼、俄罗斯“大豆之都”的豆制品、针叶林山货以及哥萨克的饮食传统摆在一起。</p>
     <div class="dishes" id="dishes"></div>
   </div>
 </section>
 
-<!-- FACTS -->
+
 <section class="section facts" id="facts">
   <div class="wrap">
-    <span class="eyebrow">10 — любопытное</span>
-    <h2 class="section-h">Неожиданный <em>Благовещенск</em></h2>
-    <p class="section-lead">Факты, курьёзы и городские байки, которые превращают поездку в историю — из впечатлений тех, кто уже съездил на границу двух миров.</p>
+    <span class="eyebrow">10 — 冷知识</span>
+    <h2 class="section-h">你想不到的<em>布拉戈维申斯克</em></h2>
+    <p class="section-lead">一些事实、怪事和本地传闻，能把一趟旅行变成一个故事——来自那些已经到过这条两个世界交界处的人。</p>
     <div class="facts-grid">
-      <div class="factc"><span class="factc-ico" style="background:#6FB9E822;color:#6FB9E8"><svg viewBox="0 0 24 24"><path d="M3 20V9l4-2v13M17 20V7l4 2v11"/><path d="M9.5 15c.8 0 .8.8 1.7.8s.9-.8 1.7-.8"/><path d="M2 20h20"/></svg></span><div class="factc-h">750 метров — и ты в другом мире</div><div class="factc-d">С набережной видно, как живёт китайский Хэйхэ. <b>Единственная в мире пара городов двух стран</b>, стоящих так близко: свои язык, кухня, деньги и уклад — через одну реку.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#F0BE5522;color:#F0BE55"><svg viewBox="0 0 24 24"><path d="M4 15l1.6-4.6A2 2 0 017.5 9h9a2 2 0 011.9 1.4L20 15M4 15v4h2.5M4 15h16v4h-2.5"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="16.5" cy="19" r="1.5"/></svg></span><div class="factc-h">Почти все машины — «праворульки»</div><div class="factc-d">Около <b>90% автомобилей праворульные</b>, и таксист сидит справа. Дальневосточная привычка, к которой приезжие привыкают буквально за день.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#E0A1C822;color:#E0A1C8"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="12" rx="2"/><path d="M9 8V6a2 2 0 012-2h2a2 2 0 012 2v2M9 12h6"/></svg></span><div class="factc-h">Памятник Челноку</div><div class="factc-d">В 90-е «кирпичи» — люди-перевозчики — таскали через Амур <b>больше 30 тонн товара в день</b>. Челночный бизнес держал город на плаву, когда экономика стояла. Ему поставили памятник.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#5FD8CE22;color:#5FD8CE"><svg viewBox="0 0 24 24"><path d="M4 9a8 8 0 0114-2M20 15a8 8 0 01-14 2"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></span><div class="factc-h">Юань всё перевернул</div><div class="factc-d">Когда юань стоил 3–5 ₽, русские ездили в Хэйхэ за всем подряд. Теперь юань 12–13 ₽ — и <b>уже китайцы едут скупать в Благовещенск</b>.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#F0BE5522;color:#F0BE55"><svg viewBox="0 0 24 24"><circle cx="12" cy="15.5" r="3.2"/><circle cx="6.8" cy="11.5" r="1.5"/><circle cx="10.2" cy="8.8" r="1.5"/><circle cx="13.8" cy="8.8" r="1.5"/><circle cx="17.2" cy="11.5" r="1.5"/></svg></span><div class="factc-h">Пёс Дружок с набережной</div><div class="factc-d">В наводнение 2013-го Амур поднялся до рекордных 822 см (больше 8 метров) и затопил 126 населённых пунктов области. Пёс несколько дней ждал хозяев на крыльце затопленного дома — теперь <b>бронзовый Дружок «охраняет весь город»</b>.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#E0A1C822;color:#E0A1C8"><svg viewBox="0 0 24 24"><path d="M5 20V9a7 7 0 0114 0v11"/><path d="M9 20v-5a3 3 0 016 0v5M3 20h18"/></svg></span><div class="factc-h">Арку построили за полгода</div><div class="factc-d">Триумфальную арку возвели к приезду цесаревича Николая. Такие же ставили в Хабаровске и Владивостоке, но <b>благовещенская — самая большая</b>.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#5FD8CE22;color:#5FD8CE"><svg viewBox="0 0 24 24"><path d="M2 6l20-3"/><path d="M12 4.4V9"/><rect x="8" y="9" width="8" height="7.5" rx="1.6"/><path d="M8 12.8h8"/></svg></span><div class="factc-h">Канатка из страны в страну</div><div class="factc-d">Первая в мире трансграничная канатная дорога через Амур. Кабины — <b>до 110 человек каждая</b>, и над рекой между двумя государствами всего несколько минут.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#E0A1C822;color:#E0A1C8"><svg viewBox="0 0 24 24"><path d="M9 18V5l10-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg></span><div class="factc-h">Балалайка встречает пипу</div><div class="factc-d">В парке Дружбы за китайской пагодой стоит советская панелька, а рядом — <b>памятник русской балалайке и китайской пипе</b>. Мир, дружба, музыка.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#5FD8CE22;color:#5FD8CE"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 8.5v7M8.5 12h7"/></svg></span><div class="factc-h">За здоровьем — в Китай</div><div class="factc-d">В Хэйхэ развивают обслуживание российских пациентов, включая стоматологию. <a href="/stati/medical-tourism-heihe.html">Независимый гид: условия, смета и безопасность →</a></div></div>
-      <div class="factc"><span class="factc-ico" style="background:#F0BE5522;color:#F0BE55"><svg viewBox="0 0 24 24"><path d="M4 12h16c0 3.4-2.4 6.3-5.8 7.3V21H9.8v-1.7C6.4 18.3 4 15.4 4 12z"/><path d="M9.5 9c0-1.5 1-2 1-3.5M14 9c0-1.5 1-2 1-3.5"/></svg></span><div class="factc-h">Порция — минимум 400 грамм</div><div class="factc-d">В китайских кафе блюда заказывают <b>на всех и ставят в центр стола</b>. Меньше 400 г не бывает — вдвоём осилить три блюда почти нереально.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#6FB9E822;color:#6FB9E8"><svg viewBox="0 0 24 24"><path d="M6 20V10H4V6h3v2h3V6h4v2h3V6h3v4h-2v10"/><path d="M3 20h18M10 20v-4h4v4"/></svg></span><div class="factc-h">Когда на набережной стояли пушки</div><div class="factc-d">В 1900-м, во время Боксёрского восстания в Китае, граница у города на пару месяцев стала <b>линией вооружённого противостояния</b>. Сегодня на том же берегу — прогулки и фонтаны.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#5FD8CE22;color:#5FD8CE"><svg viewBox="0 0 24 24"><path d="M12 20v-8M7 20v-5M17 20v-5M4.5 20v-3M19.5 20v-3"/><path d="M12 12c0-2.5-1.5-4-1.5-6 0-1 .6-2 1.5-2.8.9.8 1.5 1.8 1.5 2.8 0 2-1.5 3.5-1.5 6z"/><path d="M3 21h18"/></svg></span><div class="factc-h">Фонтан, по которому ходят</div><div class="factc-d">На площади Ленина — <b>крупнейший в Евразии пешеходный светомузыкальный фонтан</b>: почти 3 000 м² струй бьют прямо из мостовой. Днём в нём носятся дети, вечером — водно-световое шоу; сезон открывают 1 мая.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#F0BE5522;color:#F0BE55"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M19.4 4.6l-1.8 1.8M6.4 17.6l-1.8 1.8"/></svg></span><div class="factc-h">Солнце здесь — норма</div><div class="factc-d">По климатическим справочникам у Благовещенска <b>около 186 солнечных дней в году</b> — больше половины календаря. Июль выдаёт до 23 солнечных дней, а морозная зима — это почти всегда ясное небо.</div></div>
-      <div class="factc"><span class="factc-ico" style="background:#6FB9E822;color:#6FB9E8"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="10" rx="2.5"/><path d="M12 8V4M9 4h6"/><circle cx="9.5" cy="13" r="1"/><circle cx="14.5" cy="13" r="1"/><path d="M9.5 15.8h5M5 12H3M21 12h-2"/></svg></span><div class="factc-h">Нейросеть-цензор в музее</div><div class="factc-d">В музее спросили про тот конфликт у китайского DeepSeek — он <b>вежливо отказался отвечать</b>. ChatGPT рассказал всё. Один вопрос — разные страны, разные ответы.</div></div>
+      <div class="factc"><span class="factc-ico" style="background:#6FB9E822;color:#6FB9E8"><svg viewBox="0 0 24 24"><path d="M3 20V9l4-2v13M17 20V7l4 2v11"></path><path d="M9.5 15c.8 0 .8.8 1.7.8s.9-.8 1.7-.8"></path><path d="M2 20h20"></path></svg></span><div class="factc-h">750米之外，就是另一个世界</div><div class="factc-d">站在江畔就能看着中国黑河过日子。<b>这是全世界唯一一对</b>贴得这么近的两国城市：语言、饮食、货币和生活方式各自不同，中间只隔一条江。</div></div>
+      <div class="factc"><span class="factc-ico" style="background:#F0BE5522;color:#F0BE55"><svg viewBox="0 0 24 24"><path d="M4 15l1.6-4.6A2 2 0 017.5 9h9a2 2 0 011.9 1.4L20 15M4 15v4h2.5M4 15h16v4h-2.5"></path><circle cx="7.5" cy="19" r="1.5"></circle><circle cx="16.5" cy="19" r="1.5"></circle></svg></span><div class="factc-h">几乎每辆车都是右舵</div><div class="factc-d">本地约<b>90%的汽车是右舵车</b>，出租车司机坐在右边。这是远东的习惯，外地人一天就适应了。</div></div>
+      <div class="factc"><span class="factc-ico" style="background:#E0A1C822;color:#E0A1C8"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="12" rx="2"></rect><path d="M9 8V6a2 2 0 012-2h2a2 2 0 012 2v2M9 12h6"></path></svg></span><div class="factc-h">“倒包客”纪念碑</div><div class="factc-d">上世纪九十年代，被称作“砖头”的人力背货者每天把<b>30多吨货物</b>运过阿穆尔河。经济停滞的年头，正是这种倒包贸易养住了这座城。后来它有了自己的纪念碑。</div></div>
+      <div class="factc"><span class="factc-ico" style="background:#5FD8CE22;color:#5FD8CE"><svg viewBox="0 0 24 24"><path d="M4 9a8 8 0 0114-2M20 15a8 8 0 01-14 2"></path><path d="M18 3v4h-4M6 21v-4h4"></path></svg></span><div class="factc-h">人民币把一切翻转了</div><div class="factc-d">当一元人民币只值3到5卢布时，俄罗斯人什么都去黑河买。如今一元合12到13卢布，<b>反倒是中国人来布拉戈维申斯克购物</b>。</div></div>
+      <div class="factc"><span class="factc-ico" style="background:#F0BE5522;color:#F0BE55"><svg viewBox="0 0 24 24"><circle cx="12" cy="15.5" r="3.2"></circle><circle cx="6.8" cy="11.5" r="1.5"></circle><circle cx="10.2" cy="8.8" r="1.5"></circle><circle cx="13.8" cy="8.8" r="1.5"></circle><circle cx="17.2" cy="11.5" r="1.5"></circle></svg></span><div class="factc-h">江畔的狗“小友”</div><div class="factc-d">2013年大洪水时，阿穆尔河水位涨到创纪录的822厘米（8米多），州内126个居民点被淹。一只狗在被淹房屋的门廊上守了好几天，等主人回来——如今<b>铜铸的“小友”“守着整座城”</b>。</div></div>
+      <div class="factc"><span class="factc-ico" style="background:#E0A1C822;color:#E0A1C8"><svg viewBox="0 0 24 24"><path d="M5 20V9a7 7 0 0114 0v11"></path><path d="M9 20v-5a3 3 0 016 0v5M3 20h18"></path></svg></span><div class="factc-h">凯旋门半年就建成</div><div class="factc-d">凯旋门是为迎接皇太子尼古拉来访而建。哈巴罗夫斯克和符拉迪沃斯托克也建过类似的门，但<b>布拉戈维申斯克这座最大</b>。</div></div>
+      <div class="factc"><span class="factc-ico" style="background:#5FD8CE22;color:#5FD8CE"><svg viewBox="0 0 24 24"><path d="M2 6l20-3"></path><path d="M12 4.4V9"></path><rect x="8" y="9" width="8" height="7.5" rx="1.6"></rect><path d="M8 12.8h8"></path></svg></span><div class="factc-h">从一国到另一国的索道</div><div class="factc-d">世界第一条跨越阿穆尔河的跨境索道。轿厢<b>每个最多载110人</b>，在两国之间的江面上只需飞行几分钟。</div></div>
+      <div class="factc"><span class="factc-ico" style="background:#E0A1C822;color:#E0A1C8"><svg viewBox="0 0 24 24"><path d="M9 18V5l10-2v13"></path><circle cx="6.5" cy="18" r="2.5"></circle><circle cx="16.5" cy="16" r="2.5"></circle></svg></span><div class="factc-h">三角琴遇上琵琶</div><div class="factc-d">友谊公园里，中式凉亭后面立着一栋苏联时期的居民楼，旁边是<b>一座俄罗斯三角琴与中国琵琶的纪念雕塑</b>。和平、友谊、音乐。</div></div>
+      <div class="factc"><span class="factc-ico" style="background:#5FD8CE22;color:#5FD8CE"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 8.5v7M8.5 12h7"></path></svg></span><div class="factc-h">去中国看病</div><div class="factc-d">黑河正在发展面向俄罗斯患者的医疗服务，包括口腔科。疗效及费用节省均无保证。<a href="/stati/medical-tourism-heihe.html">独立指南（俄语）→</a></div></div>
+      <div class="factc"><span class="factc-ico" style="background:#F0BE5522;color:#F0BE55"><svg viewBox="0 0 24 24"><path d="M4 12h16c0 3.4-2.4 6.3-5.8 7.3V21H9.8v-1.7C6.4 18.3 4 15.4 4 12z"></path><path d="M9.5 9c0-1.5 1-2 1-3.5M14 9c0-1.5 1-2 1-3.5"></path></svg></span><div class="factc-h">一份至少400克</div><div class="factc-d">在中餐馆里，菜是<b>点给大家一起吃、摆在桌子中间</b>的。没有一份低于400克，两个人想吃完三道菜基本不可能。</div></div>
+      <div class="factc"><span class="factc-ico" style="background:#6FB9E822;color:#6FB9E8"><svg viewBox="0 0 24 24"><path d="M6 20V10H4V6h3v2h3V6h4v2h3V6h3v4h-2v10"></path><path d="M3 20h18M10 20v-4h4v4"></path></svg></span><div class="factc-h">江畔曾架起大炮</div><div class="factc-d">1900年中国义和团运动期间，城边的这段边界一度成为<b>持枪对峙的前线</b>，持续了两个多月。如今同一片江岸上是散步的人和喷泉。</div></div>
+      <div class="factc"><span class="factc-ico" style="background:#5FD8CE22;color:#5FD8CE"><svg viewBox="0 0 24 24"><path d="M12 20v-8M7 20v-5M17 20v-5M4.5 20v-3M19.5 20v-3"></path><path d="M12 12c0-2.5-1.5-4-1.5-6 0-1 .6-2 1.5-2.8.9.8 1.5 1.8 1.5 2.8 0 2-1.5 3.5-1.5 6z"></path><path d="M3 21h18"></path></svg></span><div class="factc-h">可以走进去的喷泉</div><div class="factc-d">列宁广场上是<b>欧亚最大的可穿行音乐灯光喷泉</b>：近3000平方米的水柱直接从地面升起。白天孩子们在水里穿来穿去，夜里则是水舞灯光秀。5月1日开季。</div></div>
+      <div class="factc"><span class="factc-ico" style="background:#F0BE5522;color:#F0BE55"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M19.4 4.6l-1.8 1.8M6.4 17.6l-1.8 1.8"></path></svg></span><div class="factc-h">这里晴天是常态</div><div class="factc-d">据气候资料，布拉戈维申斯克<b>一年约有186个晴天</b>，超过全年的一半。7月最多能有23个晴天，而严寒的冬天几乎总是晴空。</div></div>
+      <div class="factc"><span class="factc-ico" style="background:#6FB9E822;color:#6FB9E8"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="10" rx="2.5"></rect><path d="M12 8V4M9 4h6"></path><circle cx="9.5" cy="13" r="1"></circle><circle cx="14.5" cy="13" r="1"></circle><path d="M9.5 15.8h5M5 12H3M21 12h-2"></path></svg></span><div class="factc-h">博物馆里的AI审查</div><div class="factc-d">在博物馆里，有人拿那场冲突去问中国的DeepSeek，它<b>礼貌地拒绝回答</b>。ChatGPT则讲了个明白。同一个问题，不同国家，不同答案。</div></div>
     </div>
   </div>
 </section>
 
-<!-- FAQ -->
+
 <section class="section s-tight" id="faq">
   <div class="wrap">
-    <span class="eyebrow">11 — вопросы</span>
-    <h2 class="section-h">Что спрашивают <em>перед поездкой</em></h2>
-    <p class="section-lead">Короткие ответы на то, что обычно выясняют в первую очередь. Подробности — в блоках выше.</p>
+    <span class="eyebrow">11 — 常见问题</span>
+    <h2 class="section-h"><em>出发前</em>大家会问什么</h2>
+    <p class="section-lead">先给出大家最先想确认的问题的简短答案，详细内容在上面各节。</p>
     <div class="faq-list">
-      <details class="faq"><summary>Нужна ли виза, чтобы съездить в Хэйхэ?</summary>
-        <div class="faq-a">До 31 декабря 2028 года граждане России с обычными загранпаспортами могут въезжать без визы на срок до 30 дней для установленных целей. Для других целей требуется заранее уточнить визовый порядок. Проверьте действительность паспорта. По тарифам 19 декабря: автобус 5 250 ₽, СВП 6 300 ₽ туда-обратно на человека до возможных сборов.</div>
+      <details class="faq"><summary>去黑河需要签证吗？</summary>
+        <div class="faq-a">截至2028年12月31日，持俄罗斯普通护照人员可因规定目的免签入境，停留不超过30天。其他目的须提前确认签证要求，并核实护照有效性。12月19日票价：每人班车往返5250卢布，气垫船往返6300卢布，未含可能的额外收费。</div>
       </details>
-      <details class="faq"><summary>Как добраться до Благовещенска из Москвы?</summary>
-        <div class="faq-a">Прямым рейсом — 5 595 км, от 7 ч 25 мин. Билеты от ~10 000 ₽ в одну сторону при ранней покупке; для молодёжи, пенсионеров, многодетных и жителей Дальнего Востока есть субсидированный тариф 9 700 ₽. Поездом — до Белогорска на Транссибе (~110 км), дальше автобус или пригородный, 2–2,5 часа. Разница с Москвой +6 часов.</div>
+      <details class="faq"><summary>从莫斯科怎么到布拉戈维申斯克？</summary>
+        <div class="faq-a">坐直飞航班，航程5595公里，最短7小时25分。提前订票单程约1万卢布起；青年、退休人员、多子女家庭和远东居民可享9700卢布的补贴票价。坐火车则走西伯利亚大铁路到别洛戈尔斯克（约110公里），再换班车或市郊列车，2至2.5小时。莫斯科比这里晚6小时。</div>
       </details>
-      <details class="faq"><summary>Когда лучше ехать в Благовещенск?</summary>
-        <div class="faq-a">Универсальный ответ — <b>лето</b>: набережная, теплоходы, лотосы, +22…+28 °C. Но у каждого сезона свой козырь: в конце апреля — ледоход на Амуре, в сентябре — кинофестиваль «Амурская осень» и бархатное тепло, зимой — замёрзшая река, каток и огни Хэйхэ через лёд при −15…−27 °C.</div>
+      <details class="faq"><summary>什么时候来布拉戈维申斯克最好？</summary>
+        <div class="faq-a">保险的答案是<b>夏天</b>：江畔步道、游船、荷花，气温+22至+28°C。但每个季节都有自己的看头：4月下旬有阿穆尔河开江流冰，9月有“阿穆尔之秋”电影节和宜人的暖意，冬天则是封冻的江面、露天冰场，以及-15至-27°C里越过冰面看到的黑河灯火。</div>
       </details>
-      <details class="faq"><summary>Когда цветут лотосы и где их смотреть?</summary>
-        <div class="faq-a">С середины июля до середины августа, пик — начало августа. Ближайшее к городу место — озеро у села Ивановка, около часа на машине. Лотос Комарова — краснокнижный: рвать нельзя, фотографировать — сколько угодно.</div>
+      <details class="faq"><summary>荷花什么时候开，去哪儿看？</summary>
+        <div class="faq-a">从7月中旬到8月中旬，8月初最盛。离城最近的地点是伊万诺夫卡村附近的湖，开车约一小时。科马罗夫莲受保护：不可采摘，但拍照随意。</div>
       </details>
-      <details class="faq"><summary>Правда, что почти все машины — праворульные?</summary>
-        <div class="faq-a">Правда: около <b>90% автомобилей в городе с правым рулём</b>, японский автопром — дальневосточная классика. Таксист будет сидеть справа. Приезжие привыкают за день, а для местных это просто норма.</div>
+      <details class="faq"><summary>听说这里的车几乎都是右舵，真的吗？</summary>
+        <div class="faq-a">真的：城里约<b>90%的车是右舵车</b>，日系车是远东的主流。出租车司机坐在右边。外地人一天就习惯，本地人觉得这本来就正常。</div>
       </details>
-      <details class="faq"><summary>Сколько стоит день в Хэйхэ?</summary>
-        <div class="faq-a">По тарифам 19 декабря 2026 года переправа на одного: автобус 5 250 ₽ туда-обратно, СВП 6 300 ₽. Если выделить условные 2 500 ₽ на еду и покупки, получится 7 750 ₽ или 8 800 ₽ соответственно. Без дополнительных сборов, страховки, ночёвки и резерва.</div>
+      <details class="faq"><summary>在黑河待一天要花多少钱？</summary>
+        <div class="faq-a">按2026年12月19日的票价，每人班车往返5250卢布，气垫船6300卢布。若示例预算中餐饮购物为2500卢布，则合计7750或8800卢布，不含手续费、保险、住宿及备用金。</div>
       </details>
-      <details class="faq"><summary>Когда откроется канатная дорога в Китай?</summary>
-        <div class="faq-a">На 20 декабря 2026 года открытие для пассажиров не подтверждено. Росгранстрой 15 декабря сообщил о строительстве пункта пропуска, а не о начале перевозок. Проверяйте официальное объявление о запуске.</div>
+      <details class="faq"><summary>通往中国的索道什么时候通行？</summary>
+        <div class="faq-a">截至2026年12月20日，尚未确认客运开通。俄罗斯边境设施建设部门12月15日公布的是口岸建设消息，并非开始运营。请关注正式开通公告。</div>
       </details>
-      <details class="faq"><summary>Чем платить в Хэйхэ?</summary>
-        <div class="faq-a">Российские карты Visa и Mastercard в Китае не работают. Берите <b>наличные юани</b> — обменять можно в банках Благовещенска. В туристических местах Хэйхэ, ориентированных на россиян, часто принимают и рубли, но курс там хуже. Основной способ оплаты у самих китайцев — Alipay и WeChat Pay.</div>
+      <details class="faq"><summary>在黑河怎么付钱？</summary>
+        <div class="faq-a">俄罗斯的Visa和万事达卡在中国用不了。请带<b>现金人民币</b>，可以在布拉戈维申斯克的银行兑换。黑河面向俄罗斯客人的旅游点往往也收卢布，但汇率较差。中国人自己主要用支付宝和微信支付。</div>
       </details>
     </div>
   </div>
 </section>
 
-<!-- СТОРИТЕЛЛИНГ -->
+
 <section class="section s-roomy" id="walk" style="border-top:1px solid var(--line)">
   <div class="wrap">
-    <span class="eyebrow">12 — прогулка</span>
-    <h2 class="section-h">Пройдёмся по <em>набережной</em></h2>
-    <p class="section-lead">Пять шагов вдоль Амура — от Триумфальной арки до поющего фонтана. Листайте: карта идёт следом за вами.</p>
+    <span class="eyebrow">12 — 漫步</span>
+    <h2 class="section-h">沿<em>江畔</em>走一段</h2>
+    <p class="section-lead">沿阿穆尔河的五处停留，从凯旋门到音乐喷泉。往下滑动，地图会跟着你走。</p>
     <div class="story-grid">
       <div class="story-map-wrap"><div id="story-map"></div></div>
       <div class="story-steps" id="story-steps">
         <div class="story-step" data-lat="50.25686" data-lng="127.52165" data-zoom="16">
-          <div class="story-num">01 · старт</div>
+          <div class="story-num">01 · 起点</div>
           <div class="story-card">
-            <div class="story-photo"><img src="assets/photo/arka.jpg" alt="Триумфальная арка на набережной Амура" loading="lazy" width="900" height="506"></div>
-            <h3>Триумфальная арка</h3>
-            <p>Отсюда начинается парадный выход к Амуру. Двадцатиметровую арку с двуглавыми орлами поставили в 1891-м к визиту цесаревича Николая, воссоздали в 2005-м. За ней открывается река и китайский берег.</p>
-            <span class="story-tag" style="background:var(--c-his)1e;color:var(--c-his)">История</span>
-            <div class="story-hint"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg>листайте вниз — идём дальше</div>
+            <div class="story-photo"><img src="/assets/photo/arka.jpg" alt="阿穆尔河江畔的凯旋门" loading="lazy" width="900" height="506"></div>
+            <h3>凯旋门</h3>
+            <p>通往阿穆尔河的这段气派的入口从这里开始。这座顶端立有双头鹰的二十米高拱门，1891年为迎接皇太子尼古拉来访而建，2005年重建。穿过它，江面与对岸的中国便展开在眼前。</p>
+            <span class="story-tag" style="background:var(--c-his)1e;color:var(--c-his)">历史</span>
+            <div class="story-hint"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"></path></svg>向下滑动，继续往前走</div>
           </div>
         </div>
         <div class="story-step" data-lat="50.25603" data-lng="127.52677" data-zoom="16">
           <div class="story-num">02</div>
           <div class="story-card">
-            <div class="story-photo"><img src="assets/photo/pamyatnik-muravyovu.jpg" alt="Памятник Муравьёву-Амурскому в Благовещенске" loading="lazy" width="900" height="506"></div>
-            <h3>Памятник Муравьёву-Амурскому</h3>
-            <p>Основатель города и «собиратель» Приамурья стоит на набережной и смотрит на Амур с Китаем за ним. Именно он подписал Айгунский договор 1858 года, вернувший эти земли России.</p>
-            <span class="story-tag" style="background:var(--c-his)1e;color:var(--c-his)">История</span>
+            <div class="story-photo"><img src="/assets/photo/pamyatnik-muravyovu.jpg" alt="布拉戈维申斯克的穆拉维约夫-阿穆尔斯基雕像" loading="lazy" width="900" height="506"></div>
+            <h3>穆拉维约夫-阿穆尔斯基雕像</h3>
+            <p>这座城市的创建者、阿穆尔地区的“开拓者”立在江畔，遥望阿穆尔河与对岸的中国。正是他签署了1858年的《瑷珲条约》，让这片土地归入俄罗斯。</p>
+            <span class="story-tag" style="background:var(--c-his)1e;color:var(--c-his)">历史</span>
           </div>
         </div>
         <div class="story-step" data-lat="50.25606" data-lng="127.52458" data-zoom="16">
           <div class="story-num">03</div>
           <div class="story-card">
-            <div class="story-photo"><img src="assets/photo/amur-heihe.jpg" alt="Амур и китайский берег" loading="lazy" width="900" height="506"></div>
-            <h3>Лицом к Хэйхэ — 750 метров</h3>
-            <p>Здесь Амур сужается до 750 метров, и с парапета виден китайский Хэйхэ: высотки, набережная, вечерние огни. Единственная в мире пара городов двух стран, стоящих так близко, — глаза в глаза через реку.</p>
-            <span class="story-tag" style="background:var(--c-sea)1e;color:var(--c-sea)">Река</span>
+            <div class="story-photo"><img src="/assets/photo/amur-heihe.jpg" alt="阿穆尔河与中国一侧的河岸" loading="lazy" width="900" height="506"></div>
+            <h3>正对黑河，相距750米</h3>
+            <p>阿穆尔河在这里收窄到750米，站在护栏边就能看见中国黑河：高楼、江边步道、夜晚的灯火。这是全世界唯一一对贴得这么近的两国城市——隔江相望，面对面。</p>
+            <span class="story-tag" style="background:var(--c-sea)1e;color:var(--c-sea)">江河</span>
           </div>
         </div>
         <div class="story-step" data-lat="50.25580" data-lng="127.52520" data-zoom="17">
           <div class="story-num">04</div>
           <div class="story-card">
-            <div class="story-photo"><img src="assets/photo/drujok.jpg" alt="Бронзовый пёс Дружок на парапете набережной, за Амуром — огни Хэйхэ" loading="lazy" width="900" height="506"></div>
-            <h3>Пёс Дружок</h3>
-            <p>Бронзовый пёс на парапете — память о наводнении 2013 года, когда Амур поднялся выше 8 метров. Он несколько дней ждал хозяев на крыльце затопленного дома; теперь, по словам горожан, «охраняет весь город».</p>
-            <span class="story-tag" style="background:var(--c-his)1e;color:var(--c-his)">История</span>
+            <div class="story-photo"><img src="/assets/photo/drujok.jpg" alt="江畔护栏上的铜狗“小友”，阿穆尔河对岸是黑河的灯火" loading="lazy" width="900" height="506"></div>
+            <h3>名犬“小友”</h3>
+            <p>护栏边的一尊铜狗，记着2013年那场大水——阿穆尔河水位涨过8米。它在被淹房屋的门廊上守了好几天等主人；本地人说，如今它“守着整座城”。</p>
+            <span class="story-tag" style="background:var(--c-his)1e;color:var(--c-his)">历史</span>
           </div>
         </div>
         <div class="story-step" data-lat="50.25732" data-lng="127.53458" data-zoom="16">
-          <div class="story-num">05 · финал</div>
+          <div class="story-num">05 · 终点</div>
           <div class="story-card">
-            <div class="story-photo"><img src="assets/photo/ploshchad-lenina-2.jpg" alt="Площадь Ленина в Благовещенске" loading="lazy" width="900" height="506"></div>
-            <h3>Площадь Ленина и поющий фонтан</h3>
-            <p>Прогулка выводит к сердцу города: крупнейший в Евразии пешеходный светомузыкальный фонтан бьёт прямо из мостовой — почти 3 000 м² струй. Днём в нём носятся дети, вечером — водно-световое шоу под музыку.</p>
-            <span class="story-tag" style="background:var(--c-city)1e;color:var(--c-city)">Город</span>
+            <div class="story-photo"><img src="/assets/photo/ploshchad-lenina-2.jpg" alt="布拉戈维申斯克的列宁广场" loading="lazy" width="900" height="506"></div>
+            <h3>列宁广场与音乐喷泉</h3>
+            <p>这段路走到城市的心脏：欧亚最大的可穿行音乐灯光喷泉，水柱直接从地面升起，面积近3000平方米。白天孩子们在水里穿来穿去，夜里是配乐的水舞灯光秀。</p>
+            <span class="story-tag" style="background:var(--c-city)1e;color:var(--c-city)">城市</span>
           </div>
         </div>
       </div>
@@ -2415,202 +2357,157 @@ html[data-theme="dark"] .coop-status.err{color:#F09A6B}
   </div>
 </section>
 
-<!-- GALLERY -->
+
 <section class="section s-tight" id="gallery" style="background:var(--surf);border-top:1px solid var(--line)">
   <div class="wrap">
-    <span class="eyebrow">13 — галерея</span>
-    <h2 class="section-h">Благовещенск <em>в кадре</em></h2>
-    <p class="section-lead">Набережная лицом к Китаю, Триумфальная арка, мост через Амур, космос и динозавры.</p>
+    <span class="eyebrow">13 — 图集</span>
+    <h2 class="section-h">镜头里的<em>布拉戈维申斯克</em></h2>
+    <p class="section-lead">正对中国的江畔、凯旋门、跨越阿穆尔河的大桥、航天与恐龙。</p>
     <div class="gal-grid">
       <div class="gal g-a" role="button" tabindex="0" title="Фото: Sharon Hahn Darlin · CC BY 2.0 · Wikimedia Commons" data-credit="Фото: Sharon Hahn Darlin · CC BY 2.0 · Wikimedia Commons">
-        <img src="assets/photo/gal-rechnoy-vokzal.jpg" alt="Пассажирский теплоход у причала в китайском Хэйхэ" width="900" height="598" loading="lazy" decoding="async" onerror="this.style.display='none'">
-        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M4 21V6a8 8 0 0116 0v15M4 21h16M9 21v-7a3 3 0 016 0v7"/></svg></div>
-        <div class="gal-body"><span class="gal-cap">01 · Причал в Хэйхэ</span><div class="gal-h">Сюда приходят теплоходы из Благовещенска</div></div>
+        <img src="/assets/photo/gal-rechnoy-vokzal.jpg" alt="停靠在中国黑河码头的客船" width="900" height="598" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M4 21V6a8 8 0 0116 0v15M4 21h16M9 21v-7a3 3 0 016 0v7"></path></svg></div>
+        <div class="gal-body"><span class="gal-cap">01 · 黑河码头</span><div class="gal-h">布拉戈维申斯克的客船停靠于此</div></div>
       </div>
       <div class="gal g-b" role="button" tabindex="0" title="Фото: Евгений Ищенко" data-credit="Фото: Евгений Ищенко">
-        <img src="assets/photo/heihe-noch-s-naberezhnoy.jpg" alt="Ночной Хэйхэ с набережной Благовещенска: высотки в красной подсветке отражаются в Амуре" width="900" height="675" loading="lazy" decoding="async" onerror="this.style.display='none'">
-        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M3 18c3 0 4-2 7-2s4 2 7 2M3 14c3 0 4-2 7-2s4 2 7 2M3 22h18"/></svg></div>
-        <div class="gal-body"><span class="gal-cap">02 · Вид с набережной</span><div class="gal-h">Ночью Хэйхэ зажигает иероглифы</div></div>
+        <img src="/assets/photo/heihe-noch-s-naberezhnoy.jpg" alt="从布拉戈维申斯克江畔看夜色中的黑河：红光高楼倒映在阿穆尔河上" width="900" height="675" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M3 18c3 0 4-2 7-2s4 2 7 2M3 14c3 0 4-2 7-2s4 2 7 2M3 22h18"></path></svg></div>
+        <div class="gal-body"><span class="gal-cap">02 · 江畔视角</span><div class="gal-h">入夜后黑河点亮汉字灯光</div></div>
       </div>
       <div class="gal" role="button" tabindex="0" title="Фото: Jonashtand · CC BY-SA 4.0 · Wikimedia Commons" data-credit="Фото: Jonashtand · CC BY-SA 4.0 · Wikimedia Commons">
-        <img src="assets/photo/gal-sobor.jpg" alt="Кафедральный собор Благовещения в Благовещенске" width="900" height="600" loading="lazy" decoding="async" onerror="this.style.display='none'">
-        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M12 2l2 4h-4l2-4zM7 10l5-3 5 3v11H7zM10 21v-5h4v5"/></svg></div>
-        <div class="gal-body"><span class="gal-cap">03 · Собор Благовещения</span><div class="gal-h">Семь золочёных куполов</div></div>
+        <img src="/assets/photo/gal-sobor.jpg" alt="布拉戈维申斯克的报喜主教座堂" width="900" height="600" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M12 2l2 4h-4l2-4zM7 10l5-3 5 3v11H7zM10 21v-5h4v5"></path></svg></div>
+        <div class="gal-body"><span class="gal-cap">03 · 报喜主教座堂</span><div class="gal-h">七座金顶</div></div>
       </div>
       <div class="gal" role="button" tabindex="0" title="Фото: Blagjora · CC BY-SA 4.0 · Wikimedia Commons" data-credit="Фото: Blagjora · CC BY-SA 4.0 · Wikimedia Commons">
-        <img src="assets/photo/gal-most.jpg" alt="Мост через Амур" width="900" height="675" loading="lazy" decoding="async" onerror="this.style.display='none'">
-        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M2 16h20M4 16v-3M20 16v-3M8 16c0-3 8-3 8 0"/></svg></div>
-        <div class="gal-body"><span class="gal-cap">04 · Мост через Амур</span><div class="gal-h">Первый автомост в Китай, стройка 2019-го</div></div>
+        <img src="/assets/photo/gal-most.jpg" alt="跨越阿穆尔河的大桥" width="900" height="675" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M2 16h20M4 16v-3M20 16v-3M8 16c0-3 8-3 8 0"></path></svg></div>
+        <div class="gal-body"><span class="gal-cap">04 · 阿穆尔河大桥</span><div class="gal-h">通往中国的首座公路大桥，摄于2019年施工期间</div></div>
       </div>
       <div class="gal" role="button" tabindex="0" title="Фото: Евгений Ищенко" data-credit="Фото: Евгений Ищенко">
-        <img src="assets/photo/kupechesky-dom-kupol.jpg" alt="Торговый дом «И. Я. Чурин и Ко» в Благовещенске: жёлто-белый фасад с куполом и скульптурами" width="900" height="601" loading="lazy" decoding="async" onerror="this.style.display='none'">
-        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-7h6v7"/></svg></div>
-        <div class="gal-body"><span class="gal-cap">05 · Торговый дом Чурина</span><div class="gal-h">Лучший магазин Восточной Сибири</div></div>
+        <img src="/assets/photo/kupechesky-dom-kupol.jpg" alt="布拉戈维申斯克的“秋林洋行”：黄白色立面，穹顶与雕像" width="900" height="601" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-7h6v7"></path></svg></div>
+        <div class="gal-body"><span class="gal-cap">05 · 秋林商行</span><div class="gal-h">东西伯利亚最好的商店</div></div>
       </div>
       <div class="gal" role="button" tabindex="0" title="Фото: H. Zell · CC BY-SA 3.0 · Wikimedia Commons" data-credit="Фото: H. Zell · CC BY-SA 3.0 · Wikimedia Commons">
-        <img src="assets/photo/gal-lotos.jpg" alt="Лотосы Комарова" width="675" height="900" loading="lazy" decoding="async" onerror="this.style.display='none'">
-        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M12 20c-4-1-7-4-7-8 3 0 5 1 7 4 2-3 4-4 7-4 0 4-3 7-7 8zM12 20v-4"/></svg></div>
-        <div class="gal-body"><span class="gal-cap">06 · Лотосы Комарова</span><div class="gal-h">Цветут в июле у Ивановки</div></div>
+        <img src="/assets/photo/gal-lotos.jpg" alt="科马罗夫莲" width="675" height="900" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M12 20c-4-1-7-4-7-8 3 0 5 1 7 4 2-3 4-4 7-4 0 4-3 7-7 8zM12 20v-4"></path></svg></div>
+        <div class="gal-body"><span class="gal-cap">06 · 科马罗夫莲</span><div class="gal-h">7月盛开于伊万诺夫卡附近</div></div>
       </div>
       <div class="gal g-b" role="button" tabindex="0" title="Фото: Владислав Ларкин · CC BY-SA 4.0 · Wikimedia Commons" data-credit="Фото: Владислав Ларкин · CC BY-SA 4.0 · Wikimedia Commons">
-        <img src="assets/photo/gal-kosmodrom.jpg" alt="Первый пуск с космодрома Восточный" width="900" height="600" loading="lazy" decoding="async" onerror="this.style.display='none'">
-        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M12 2c3 3 4 7 4 10l-4 4-4-4c0-3 1-7 4-10zM8 16l-3 3 3-1M16 16l3 3-3-1M10 21h4"/></svg></div>
-        <div class="gal-body"><span class="gal-cap">07 · Космодром Восточный</span><div class="gal-h">Первый пуск «Союза-2» · 180 км от города</div></div>
+        <img src="/assets/photo/gal-kosmodrom.jpg" alt="东方航天发射场的首次发射" width="900" height="600" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M12 2c3 3 4 7 4 10l-4 4-4-4c0-3 1-7 4-10zM8 16l-3 3 3-1M16 16l3 3-3-1M10 21h4"></path></svg></div>
+        <div class="gal-body"><span class="gal-cap">07 · 东方航天发射场</span><div class="gal-h">联盟-2首次发射 · 距城180公里</div></div>
       </div>
       <div class="gal" role="button" tabindex="0" title="Фото: Студент АмГУ · CC BY-SA 3.0 · Wikimedia Commons" data-credit="Фото: Студент АмГУ · CC BY-SA 3.0 · Wikimedia Commons">
-        <img src="assets/photo/gal-muravyov.jpg" alt="Памятник Муравьёву-Амурскому в Благовещенске" width="900" height="675" loading="lazy" decoding="async" onerror="this.style.display='none'">
-        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M12 4a2 2 0 100 4 2 2 0 000-4zM9 22v-7l-2-2 3-3h4l3 3-2 2v7"/></svg></div>
-        <div class="gal-body"><span class="gal-cap">08 · Муравьёв-Амурский</span><div class="gal-h">Основатель города на набережной</div></div>
+        <img src="/assets/photo/gal-muravyov.jpg" alt="布拉戈维申斯克的穆拉维约夫-阿穆尔斯基雕像" width="900" height="675" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M12 4a2 2 0 100 4 2 2 0 000-4zM9 22v-7l-2-2 3-3h4l3 3-2 2v7"></path></svg></div>
+        <div class="gal-body"><span class="gal-cap">08 · 穆拉维约夫-阿穆尔斯基</span><div class="gal-h">江畔的城市创建者</div></div>
       </div>
       <div class="gal" role="button" tabindex="0" title="Фото: Artyom Svetlov · CC BY 4.0 · Wikimedia Commons" data-credit="Фото: Artyom Svetlov · CC BY 4.0 · Wikimedia Commons">
-        <img src="assets/photo/gal-fontan.jpg" alt="Пешеходный светомузыкальный фонтан на площади Ленина вечером" width="900" height="596" loading="lazy" decoding="async" onerror="this.style.display='none'">
-        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M12 20v-8M7 20v-5M17 20v-5M3 21h18"/></svg></div>
-        <div class="gal-body"><span class="gal-cap">09 · Площадь Ленина</span><div class="gal-h">Пешеходный фонтан — крупнейший в Евразии</div></div>
+        <img src="/assets/photo/gal-fontan.jpg" alt="夜晚列宁广场上的可穿行音乐灯光喷泉" width="900" height="596" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        <div class="gal-fb"><svg viewBox="0 0 24 24" fill="none" stroke-width="0.8"><path d="M12 20v-8M7 20v-5M17 20v-5M3 21h18"></path></svg></div>
+        <div class="gal-body"><span class="gal-cap">09 · 列宁广场</span><div class="gal-h">可穿行的喷泉，欧亚最大</div></div>
       </div>
     </div>
   </div>
 </section>
 
 
-<!-- COOP -->
+
 <section class="section coop" id="coop">
   <div class="wrap">
-    <span class="eyebrow">14 &mdash; сотрудничество</span>
-    <h2 class="section-h">Сайт делает <em>один человек</em><br>из Благовещенска</h2>
-    <p class="section-lead">Гостевой дом, экскурсия, кафе, событие &mdash; напишите. Точку на карту и строку в афишу добавляю бесплатно, если приезжему это правда интересно. Рекламное размещение &mdash; отдельный разговор.</p>
+    <span class="eyebrow">14 — 合作</span>
+    <h2 class="section-h">这个网站由住在布拉戈维申斯克的<br><em>一个人</em>做出来</h2>
+    <p class="section-lead">民宿、导览、咖啡馆、活动——都可以写信给我。只要对外来游客真的有意思，把地点加进地图、把活动加进日程都是免费的。付费推广另谈。</p>
     <div class="coop-grid">
       <ul class="coop-why">
-        <li><b>Объект на карту</b><span>Гостевой дом, музей, смотровая точка, мастерская, баня на Амуре</span></li>
-        <li><b>Событие в афишу</b><span>Фестиваль, ярмарка, концерт, заезд, открытие сезона</span></li>
-        <li><b>Экскурсии и гиды</b><span>Маршрут, который стоит показать человеку впервые в городе</span></li>
-        <li><b>Приём групп</b><span>Туроператоры и организаторы поездок из других регионов и из Китая</span></li>
-        <li><b>Реклама и размещение</b><span>Баннер, интеграция в раздел, отдельный спецпроект</span></li>
-        <li><b>Ошибка на сайте</b><span>Цифра, дата или координата не сходятся &mdash; скажите, поправлю</span></li>
+        <li><b>把地点加进地图</b><span>民宿、博物馆、观景点、工作室、阿穆尔河边的浴屋</span></li>
+        <li><b>把活动加进日程</b><span>节庆、集市、演出、比赛、开季活动</span></li>
+        <li><b>导览与向导</b><span>值得带第一次来的人走一遍的路线</span></li>
+        <li><b>团队接待</b><span>来自其他地区和中国的旅行社与组团方</span></li>
+        <li><b>广告与推广位</b><span>横幅、栏目内的植入、单独的专题项目</span></li>
+        <li><b>网站上的错误</b><span>数字、日期或坐标不对——告诉我，我来改</span></li>
       </ul>
 
       <form class="coop-form" id="coop-form" novalidate>
-        <h3>Написать автору</h3>
-        <p class="fnote">Заявка уходит мне в Telegram. Отвечаю обычно в тот же день.</p>
+        <h3>写信给作者</h3>
+        <p class="fnote">消息会直接发到我的 Telegram。一般当天回复。</p>
         <div class="field">
-          <label for="c-name">Как вас зовут</label>
+          <label for="c-name">怎么称呼你</label>
           <input id="c-name" name="name" type="text" autocomplete="name" maxlength="120" required>
         </div>
         <div class="field">
-          <label for="c-contact">Telegram, телефон или почта</label>
+          <label for="c-contact">Telegram、电话或邮箱</label>
           <input id="c-contact" name="contact" type="text" autocomplete="off" maxlength="160" required>
         </div>
         <div class="field">
-          <label for="c-type">Повод</label>
+          <label for="c-type">事由</label>
           <select id="c-type" name="type">
-            <option>Объект на карту</option>
-            <option>Событие в афишу</option>
-            <option>Экскурсии и гиды</option>
-            <option>Приём групп</option>
-            <option>Реклама и размещение</option>
-            <option>Ошибка на сайте</option>
-            <option>Другое</option>
+            <option>把地点加进地图</option>
+            <option>把活动加进日程</option>
+            <option>导览与向导</option>
+            <option>团队接待</option>
+            <option>广告与推广位</option>
+            <option>网站上的错误</option>
+            <option>其他</option>
           </select>
         </div>
         <div class="field">
-          <label for="c-msg">Что важно сказать сразу</label>
+          <label for="c-msg">有什么想先说明的</label>
           <textarea id="c-msg" name="msg" maxlength="2000" placeholder="Что за объект или событие, где находится, когда"></textarea>
         </div>
         <div class="coop-hp" aria-hidden="true">
-          <label for="c-company">Компания</label>
+          <label for="c-company">一群人</label>
           <input id="c-company" name="company" type="text" tabindex="-1" autocomplete="off">
         </div>
         <label class="coop-agree" for="c-agree">
           <input id="c-agree" name="agree" type="checkbox">
-          <span>Согласен на обработку данных на условиях <a href="privacy.html" target="_blank" rel="noopener">Политики</a>. Заявка идёт через сервисы за пределами России &mdash; подробности там же.</span>
+          <span>我同意按<a href="/privacy.html" target="_blank" rel="noopener">隐私政策</a>处理我的数据。消息会经由俄罗斯境外的服务传输，详情同见该政策。</span>
         </label>
-        <button class="btn btn-primary" type="submit" disabled>Отправить <span>&rarr;</span></button>
+        <button class="btn btn-primary" type="submit" disabled>发送 <span>→</span></button>
         <p class="coop-status" id="coop-status" role="status" aria-live="polite"></p>
       </form>
     </div>
   </div>
 </section>
 
-<!-- СТАТЬИ. Карточки между метками STATI собирает build/build-articles.js,
-     руками их не править. Весь раздел помечен ru-only: статьи пока только
-     по-русски, и на /en/ и /cn/ сборщик языковых версий его снимает. -->
-<section class="section s-tight ru-only" id="reading">
-  <div class="wrap">
-    <span class="eyebrow">12 — разборы</span>
-    <h2 class="section-h">Читать <em>перед поездкой</em></h2>
-    <p class="section-lead">То, что не помещается в карточку на карте: маршруты целиком, расчёты и расписания. Цены и даты сверены с источниками — они названы прямо в тексте.</p>
-    <div class="arts-grid">
-<!-- STATI:START -->
-      <a class="art art-lead" href="/stati/bilety-blagoveshchensk-heihe/">
-        <img src="assets/photo/most-zimoy.jpg" alt="Автомобильный мост Благовещенск — Хэйхэ над Амуром зимой" width="900" height="600" loading="lazy" decoding="async">
-        <div class="art-b">
-          <span class="art-e">Практика</span>
-          <div class="art-t">Билеты в Хэйхэ без турфирмы: календарь продаж, настоящая цена и инструкция при отсутствии мест</div>
-          <div class="art-d">Когда открываются продажи автобусов и «Пум», сколько стоят билеты в обе стороны и как не остаться без обратного рейса.</div>
-        </div>
-      </a>
-      <a class="art" href="/stati/heihe-zimoy/">
-        <img src="assets/photo/heihe-noch-s-naberezhnoy.jpg" alt="Огни Хэйхэ с набережной Благовещенска" width="900" height="675" loading="lazy" decoding="async">
-        <div class="art-b">
-          <span class="art-e">Зимний маршрут</span>
-          <div class="art-t">В Хэйхэ зимой: какую переправу выбрать и как спланировать праздники</div>
-          <div class="art-d">Автобус через постоянный мост, «Пума» и сезонный понтон: чем отличаются переправы, как работают пункты пропуска на Новый год и что посмотреть зимой в Хэйхэ.</div>
-        </div>
-      </a>
-      <a class="art" href="/stati/dinozavry-v-blagoveshchenske/">
-        <img src="assets/photo/muzey-dinozavrov.jpg" alt="Модель гадрозавра в натуральную величину в интерактивном музее динозавров на площади Ленина в Благовещенске" width="840" height="473" loading="lazy" decoding="async">
-        <div class="art-b">
-          <span class="art-e">Природа</span>
-          <div class="art-t">Динозавры в&nbsp;Благовещенске</div>
-          <div class="art-d">Город стоит на костеносном слое возрастом 66 миллионов лет. Кто здесь лежит, как их нашли и что можно увидеть сегодня.</div>
-        </div>
-      </a>
-      <a class="art" href="/stati/blagoveshchensk-za-odin-den/">
-        <img src="assets/photo/pamyatnik-muravyovu.jpg" alt="Памятник Муравьёву-Амурскому в Благовещенске летом, вокруг цветники и старинные кирпичные здания" width="960" height="640" loading="lazy" decoding="async">
-        <div class="art-b">
-          <span class="art-e">Маршрут</span>
-          <div class="art-t">Что посмотреть в&nbsp;Благовещенске за&nbsp;один день</div>
-          <div class="art-d">Пеший маршрут по центру с утра до вечера: набережная, арка, фонтан, купеческие кварталы и динозавры прямо в черте города.</div>
-        </div>
-      </a>
-<!-- STATI:END -->
-    </div>
-    <a class="arts-all" href="/stati/">Все статьи &rarr;</a>
-  </div>
-</section>
+
+
 
 <footer>
   <div class="foot-scene" role="img" aria-label="Благовещенск с китайского берега Амура"></div>
   <div class="wrap">
-    <div class="foot-lead">750 метров воды &mdash; и другая страна</div>
-    <h2 class="foot-h">Готовы <em>увидеть</em> Благовещенск?</h2>
-    <p class="foot-sub">Этот кадр снят с китайского берега: так город видят из Хэйхэ каждый день. Соберите маршрут под свои даты &mdash; или напишите, если вам есть что сюда добавить.</p>
-    <div class="foot-cta"><button class="btn btn-primary" onclick="document.getElementById('planner').scrollIntoView()">К конструктору маршрута →</button><button class="btn btn-ghost btn-coop" onclick="document.getElementById('coop').scrollIntoView({behavior:'smooth'})">Сотрудничество</button></div>
+    <div class="foot-lead">750米江面之外，就是另一个国家</div>
+    <h2 class="foot-h">准备好来<em>看看</em>布拉戈维申斯克了吗？</h2>
+    <p class="foot-sub">这张照片拍自中国一侧：黑河的人每天看到的就是这样的城市。按你的日期排一条路线，或者写信给我，如果你有想补充的内容。</p>
+    <div class="foot-cta"><button class="btn btn-primary" onclick="document.getElementById('planner').scrollIntoView()">去行程规划器 →</button><button class="btn btn-ghost btn-coop" onclick="document.getElementById('coop').scrollIntoView({behavior:'smooth'})">合作</button></div>
     <div class="foot-bot">
       <div class="foot-brand-box">
-        <a class="brand" href="https://t.me/Evgen_wormhole" target="_blank" rel="noopener" title="Telegram-канал ИИщенко LAB"><img class="logo" src="assets/logo-mark.png" alt="ИИщенко LAB" width="32" height="32">ИИщенко LAB</a>
-        <div class="foot-init">Сайт создан жителем Благовещенска по собственной инициативе</div>
-        <div class="foot-upd">Переправы и языковые версии обновлены 20 декабря 2026</div>
+        <a class="brand" href="https://t.me/Evgen_wormhole" target="_blank" rel="noopener" title="Telegram-канал ИИщенко LAB"><img class="logo" src="/assets/logo-mark.png" alt="Iishchenko LAB" width="32" height="32">Iishchenko LAB</a>
+        <div class="foot-init">由一位布拉戈维申斯克本地人自发制作</div>
+        <div class="foot-upd">过境指南及语言版本更新于2026年12月20日</div>
       </div>
-      <div class="foot-meta">v2.0 · Амур Атлас · Благовещенск</div>
+      <div class="foot-meta">v2.0 · 阿穆尔地图 · 布拉戈维申斯克</div>
     </div>
   </div>
 </footer>
 
-<!-- LIGHTBOX -->
+
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Просмотр фотографии">
-  <button class="lb-close" id="lb-close" aria-label="Закрыть (Esc)"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lb-close" id="lb-close" aria-label="Закрыть (Esc)"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
   <div class="lb-stage">
-    <button class="lb-btn lb-prev" id="lb-prev" aria-label="Предыдущее фото"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="lb-btn lb-prev" id="lb-prev" aria-label="Предыдущее фото"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"></path></svg></button>
     <div class="lb-figure">
       <img class="lb-img" id="lb-img" alt="">
-      <div class="lb-fail" id="lb-fail" hidden>Фото не загрузилось. Попробуйте обновить страницу.</div>
+      <div class="lb-fail" id="lb-fail" hidden>照片未能加载，请刷新页面重试。</div>
     </div>
     <div class="lb-cap">
       <div class="lb-num" id="lb-num"></div>
       <div class="lb-h" id="lb-h"></div>
       <div class="lb-src" id="lb-src"></div>
     </div>
-    <button class="lb-btn lb-next" id="lb-next" aria-label="Следующее фото"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button class="lb-btn lb-next" id="lb-next" aria-label="Следующее фото"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></svg></button>
   </div>
 </div>
 
