@@ -6,7 +6,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://yastatic.net https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://mc.yandex.ru; connect-src 'self' https://api.open-meteo.com https://ilab-form.79638134017z.workers.dev https://mc.yandex.ru https://yastatic.net wss://mc.yandex.ru; frame-src https://mc.yandex.ru; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://yastatic.net https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://mc.yandex.ru; connect-src 'self' https://api.open-meteo.com https://mc.yandex.ru https://yastatic.net wss://mc.yandex.ru; frame-src https://mc.yandex.ru; object-src 'none'; base-uri 'self'; form-action 'none'">
 
 <title>布拉戈维申斯克：看什么、怎么玩、如何去黑河 —— 阿穆尔地图指南</title>
 <meta name="description" content="本地人写的布拉戈维申斯克指南：地图上23个地点、可算预算的行程规划器、如何免签前往中国黑河、跨江索道、季节与价格。事实均经核对，2026年7月。">
@@ -953,9 +953,6 @@
 
 <script>
 window.SITE_CONFIG = {
-  /* Cloudflare Worker: принимает заявку и кладёт её в Telegram.
-     Токен бота лежит в секретах Cloudflare, в коде страницы его нет. */
-  formEndpoint: "https://ilab-form.79638134017z.workers.dev",
   /* номер счётчика Яндекс.Метрики. Пусто — статистика не собирается,
      сайт при этом работает как обычно. */
   metrikaId: 111773809
@@ -1696,14 +1693,7 @@ html[data-theme="dark"] .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) g
 
 /* --- 14. сотрудничество --- */
 .coop{background:var(--surf);border-top:1px solid var(--line)}
-.coop-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:start;margin-top:2.5rem}
-.coop-why{list-style:none;display:flex;flex-direction:column;gap:2px}
-.coop-why li{padding:15px 0 15px 20px;border-left:2px solid var(--line-2);transition:border-color .2s}
-.coop-why b{display:block;font-family:var(--disp);font-weight:600;font-size:16px;margin-bottom:3px}
-.coop-why span{font-size:14px;color:var(--muted);line-height:1.5}
-.coop-form{background:var(--bg);border:1px solid var(--line-2);border-radius:var(--r-lg);padding:30px}
-.coop-form h3{font-size:22px;margin-bottom:8px}
-.coop-form .fnote{font-size:14px;color:var(--muted);margin-bottom:22px}
+.coop-contact{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:1.3rem}.coop-contact-name{font-family:var(--disp);font-weight:600;font-size:18px;margin:0}.coop-contact-link{display:inline-flex;align-items:center;gap:9px;max-width:100%;white-space:normal;text-decoration:none}.foot-privacy{display:inline-block;margin-top:8px;color:inherit;font-size:12px;text-underline-offset:3px}@media(max-width:520px){.coop-contact{align-items:flex-start;flex-direction:column;gap:12px}.coop-contact-link{justify-content:center;width:100%}}
 .field{margin-bottom:16px}
 .field label{display:block;font-size:13px;font-weight:600;color:var(--ink-2);margin-bottom:7px}
 .field input,.field select,.field textarea{width:100%;font-family:var(--sans);font-size:15px;color:var(--ink);background:var(--surf);border:1px solid var(--line-2);border-radius:14px;padding:12px 14px;transition:border-color .2s}
@@ -1711,20 +1701,7 @@ html[data-theme="dark"] .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) g
 .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--teal)}
 .field select{appearance:none;-webkit-appearance:none;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%236E7178' stroke-width='1.6'%3E%3Cpath d='M1 1.5 6 6.5l5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 15px center;background-size:12px;padding-right:38px}
 html[data-theme="dark"] .field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%238A8F99' stroke-width='1.6'%3E%3Cpath d='M1 1.5 6 6.5l5-5'/%3E%3C/svg%3E")}
-.coop-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.coop-agree{display:flex;gap:11px;align-items:flex-start;font-size:13px;color:var(--muted);line-height:1.5;cursor:pointer;margin:4px 0 20px}
-.coop-agree input{width:17px;height:17px;flex-shrink:0;margin-top:1px;accent-color:var(--teal);cursor:pointer}
-.coop-agree a{color:var(--teal-deep);text-decoration:underline;text-underline-offset:2px}
-.coop-form .btn{width:100%;justify-content:center}
-.coop-form .btn[disabled]{opacity:.45;cursor:not-allowed}
 
-.coop-status{margin-top:14px;font-size:14px;line-height:1.5;min-height:21px}
-.coop-status.ok{color:var(--teal-deep);font-weight:600}
-.coop-status.err{color:#C0562B}
-html[data-theme="dark"] .coop-status.err{color:#F09A6B}
-@media(hover:hover){.coop-why li:hover{border-left-color:var(--teal)}}
-@media(max-width:900px){.coop-grid{grid-template-columns:1fr;gap:36px}}
-@media(max-width:520px){.coop-form{padding:22px}}
 
 /* ─── ховеры только там, где есть курсор ───
    На тач-экране :hover срабатывает по тапу и залипает до следующего
@@ -1757,7 +1734,6 @@ html[data-theme="dark"] .coop-status.err{color:#F09A6B}
 .lb-close:hover{background:rgba(255,255,255,0.24)}
 .factc:hover{transform:translateY(-4px);background:rgba(255,255,255,0.1);border-color:rgba(95,216,206,0.5)}
 .exp-b:hover{border-color:var(--teal);color:var(--teal-deep);transform:translateY(-1px)}
-.coop-form .btn[disabled]:hover{transform:none;box-shadow:none}
 }
 
 /* СТАТЬИ. Карточки нарочно разного размера: ряд одинаковых плиток —
@@ -2431,58 +2407,8 @@ html[data-theme="dark"] .coop-status.err{color:#F09A6B}
 
 <section class="section coop" id="coop">
   <div class="wrap">
-    <span class="eyebrow">14 — 合作</span>
-    <h2 class="section-h">这个网站由住在布拉戈维申斯克的<br><em>一个人</em>做出来</h2>
-    <p class="section-lead">民宿、导览、咖啡馆、活动——都可以写信给我。只要对外来游客真的有意思，把地点加进地图、把活动加进日程都是免费的。付费推广另谈。</p>
-    <div class="coop-grid">
-      <ul class="coop-why">
-        <li><b>把地点加进地图</b><span>民宿、博物馆、观景点、工作室、阿穆尔河边的浴屋</span></li>
-        <li><b>把活动加进日程</b><span>节庆、集市、演出、比赛、开季活动</span></li>
-        <li><b>导览与向导</b><span>值得带第一次来的人走一遍的路线</span></li>
-        <li><b>团队接待</b><span>来自其他地区和中国的旅行社与组团方</span></li>
-        <li><b>广告与推广位</b><span>横幅、栏目内的植入、单独的专题项目</span></li>
-        <li><b>网站上的错误</b><span>数字、日期或坐标不对——告诉我，我来改</span></li>
-      </ul>
-
-      <form class="coop-form" id="coop-form" novalidate>
-        <h3>写信给作者</h3>
-        <p class="fnote">消息会直接发到我的 Telegram。一般当天回复。</p>
-        <div class="field">
-          <label for="c-name">怎么称呼你</label>
-          <input id="c-name" name="name" type="text" autocomplete="name" maxlength="120" required>
-        </div>
-        <div class="field">
-          <label for="c-contact">Telegram、电话或邮箱</label>
-          <input id="c-contact" name="contact" type="text" autocomplete="off" maxlength="160" required>
-        </div>
-        <div class="field">
-          <label for="c-type">事由</label>
-          <select id="c-type" name="type">
-            <option>把地点加进地图</option>
-            <option>把活动加进日程</option>
-            <option>导览与向导</option>
-            <option>团队接待</option>
-            <option>广告与推广位</option>
-            <option>网站上的错误</option>
-            <option>其他</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="c-msg">有什么想先说明的</label>
-          <textarea id="c-msg" name="msg" maxlength="2000" placeholder="Что за объект или событие, где находится, когда"></textarea>
-        </div>
-        <div class="coop-hp" aria-hidden="true">
-          <label for="c-company">一群人</label>
-          <input id="c-company" name="company" type="text" tabindex="-1" autocomplete="off">
-        </div>
-        <label class="coop-agree" for="c-agree">
-          <input id="c-agree" name="agree" type="checkbox">
-          <span>我同意按<a href="/privacy.html" target="_blank" rel="noopener">隐私政策</a>处理我的数据。消息会经由俄罗斯境外的服务传输，详情同见该政策。</span>
-        </label>
-        <button class="btn btn-primary" type="submit" disabled>发送 <span>→</span></button>
-        <p class="coop-status" id="coop-status" role="status" aria-live="polite"></p>
-      </form>
-    </div>
+    <h2 class="section-h">联系作者</h2>
+    <div class="coop-contact"><p class="coop-contact-name">叶夫根尼·伊先科</p><a class="btn btn-primary coop-contact-link" href="https://t.me/evgen_isch" target="_blank" rel="noopener noreferrer">Telegram · @evgen_isch <span aria-hidden="true">↗</span></a></div>
   </div>
 </section>
 
@@ -2502,7 +2428,7 @@ html[data-theme="dark"] .coop-status.err{color:#F09A6B}
         <div class="foot-init">由一位布拉戈维申斯克本地人自发制作</div>
         <div class="foot-upd">过境指南及语言版本更新于2026年12月20日</div>
       </div>
-      <div class="foot-meta">v2.0 · 阿穆尔地图 · 布拉戈维申斯克</div>
+      <div class="foot-meta">v2.0 · 阿穆尔地图 · 布拉戈维申斯克<br><a class="foot-privacy" href="/privacy.html">数据处理政策</a></div>
     </div>
   </div>
 </footer>
@@ -3972,7 +3898,7 @@ const EN=(window.EN||{});   /* оставлено для совместимос�
 const I18N_SEL=['.nav-link','.nav-cta','.brand','.hero .eyebrow','.hero-h','.hero-sub',
   '.hero-cta .btn','.hero-pill','.hero-visual .badge','.hero-visual .flag','.stat-cap','.stat-num .u',
   '.section-h','.section-lead','.section .eyebrow','.cell h3','.cell p','.cell .lbl',
-  '.chip','.map-side h4','.map-side .sub','.live','.ev-note','.rb-t','.rb-clear','.route-t em','.fh','.coop-hp label',
+  '.chip','.map-side h4','.map-side .sub','.live','.ev-note','.rb-t','.rb-clear','.route-t em','.fh',
   '.go-card h3','.go-sub','.route-t span','.route-t em','.route-d','.cost-n','.cost-v','.cost-note',
   '.sea-m','.sea-h','.sea-t','.sea-d','.sea-tag',
   '.hh-visa b','.hh-visa p','.hh-way-h h4','.hh-way-h em','.hh-way .when','.hh-way p','.hh-calc h3','.hh-calc .sub',
@@ -3985,8 +3911,7 @@ const I18N_SEL=['.nav-link','.nav-cta','.brand','.hero .eyebrow','.hero-h','.her
   '.dish-h','.dish-d','.dish-photo-label','.factc-h','.factc-d','.faq summary','.faq-a',
   '.story-num','.story-card h3','.story-card p','.story-tag','.story-hint',
   '.gal-cap','.gal-h','.now-t','#now-text',
-  '.coop-why b','.coop-why span','.coop-form h3','.coop-form .fnote',
-  '.field label','.coop-form option','.coop-agree span','.coop-form .btn',
+  '.field label','.coop-contact-name','.foot-privacy',
   '.foot-lead','.foot-h','.foot-sub','.foot-cta .btn','.foot-init','.foot-upd','.foot-meta','#loader .lw','#map-fit-all','.map-cluster-note','.medical-note','.medical-actions a','.medical-caption'];
 const i18nNorm=s=>s.replace(/\s+/g,' ').trim();
 let LANG=(function(){
@@ -4080,66 +4005,6 @@ function hideLoader(){const l=document.getElementById('loader');if(l)l.classList
 addEventListener('load',()=>setTimeout(hideLoader,300));
 setTimeout(hideLoader,2200);
 
-/* --- форма сотрудничества -> Telegram через Cloudflare Worker --- */
-(function(){
-  const f = document.getElementById('coop-form');
-  if(!f) return;
-  const st    = document.getElementById('coop-status');
-  const btn   = f.querySelector('button[type=submit]');
-  const agree = f.querySelector('#c-agree');
-  const EP    = (window.SITE_CONFIG && window.SITE_CONFIG.formEndpoint) || '';
-
-  const MSG = {
-    ru:{fields:'Заполните имя и способ связи.', sending:'Отправляю\u2026',
-        ok:'Заявка ушла. Отвечу в течение дня.',
-        err:'Не отправилось. Напишите напрямую в Telegram \u2014 ссылка в подвале.',
-        noep:'Приём заявок ещё настраивается. Напишите в Telegram \u2014 ссылка в подвале.'},
-    en:{fields:'Please fill in your name and a way to reach you.', sending:'Sending\u2026',
-        ok:'Sent. I usually reply the same day.',
-        err:'It did not go through. Message me on Telegram \u2014 link in the footer.',
-        noep:'The form is still being set up. Message me on Telegram \u2014 link in the footer.'}
-  };
-  const m = k => (MSG[(typeof LANG !== 'undefined' ? LANG : 'ru')] || MSG.ru)[k];
-  const say = (text, cls) => { st.textContent = text; st.className = 'coop-status' + (cls ? ' ' + cls : ''); };
-
-  agree.addEventListener('change', () => { btn.disabled = !agree.checked; });
-
-  f.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const d = {
-      name:    f.name.value.trim(),
-      contact: f.contact.value.trim(),
-      type:    f.type.value,
-      msg:     f.msg.value.trim(),
-      company: f.company.value,
-      agree:   agree.checked,
-      page:    'visitblg.ru' + location.hash
-    };
-    if(!d.name || !d.contact){ say(m('fields'), 'err'); return; }
-    if(!EP){ say(m('noep'), 'err'); return; }
-
-    btn.disabled = true; say(m('sending'));
-    try{
-      const r = await fetch(EP, {
-        method: 'POST',
-        headers: {'Content-Type':'application/json'},
-        body: JSON.stringify(d)
-      });
-      const j = await r.json().catch(() => ({}));
-      if(r.ok && j.ok){
-        f.reset(); agree.checked = false;
-        say(m('ok'), 'ok');
-        if(window.ym && window.SITE_CONFIG && window.SITE_CONFIG.metrikaId){
-          try{ ym(window.SITE_CONFIG.metrikaId, 'reachGoal', 'coop_form'); }catch(_){}
-        }
-      } else {
-        say(m('err'), 'err'); btn.disabled = false;
-      }
-    }catch(_){
-      say(m('err'), 'err'); btn.disabled = false;
-    }
-  });
-})();
 </script>
 </body>
 </html>
