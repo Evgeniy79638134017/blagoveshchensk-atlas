@@ -91,7 +91,8 @@ const nodes = rolled.map(e => {
     end.setDate(end.getDate() + e.days);
     n.endDate = end.getFullYear() + '-' + pad(end.getMonth() + 1) + '-' + pad(end.getDate());
   }
-  if (e.img) n.image = SITE + '/assets/photo/' + e.img + '.jpg';
+  // Illustrative AI images must never be mistaken for documentary event photographs.
+  if (e.img && e.imageKind !== 'ai') n.image = SITE + '/assets/photo/' + e.img + '.jpg';
   if (e.link && e.link !== '#') n.url = e.link;
   return n;
 });

@@ -61,6 +61,8 @@ function homeImages() {
   for(const m of html.matchAll(/<img\b[^>]*src="(\/assets\/photo\/(?:dish-|medical-heihe-|bldg-)[^"]+\.jpg)"[^>]*alt="([^"]+)"/g)){
     if(!items.some(([u])=>u===SITE+m[1]))items.push([SITE+m[1],m[2].replace(/&amp;/g,'&').replace(/&quot;/g,'"')]);
   }
+  const events=JSON.parse(html.match(/const FALLBACK_EVENTS = (\[[\s\S]*?\n\s*\]);/)[1]);
+  for(const e of events)if(e.img && e.ialt && !items.some(([u])=>u===SITE+'/assets/photo/'+e.img+'.jpg'))items.push([SITE+'/assets/photo/'+e.img+'.jpg',e.ialt]);
   return items;
 }
 

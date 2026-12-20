@@ -27,6 +27,10 @@ for(const page of pages){
  assert(html.includes('>${i+1}</text>')&&!html.includes(">'+(i+1)+'</text>"),`${page}: story marker`);
  for(const link of ['/stati/medical-tourism-heihe.html','/stati/checklist-lechenie-zubov-v-heihe.html'])assert(html.includes(`href="${link}"`)&&fs.existsSync(path.join(base,link.slice(1))),`${page}: medical link ${link}`);
  assert.equal((html.match(/id="medical-tourism"/g)||[]).length,1,`${page}: medical section`);
+ const events=JSON.parse(html.match(/const FALLBACK_EVENTS = (\[[\s\S]*?\n\s*\]);/)[1]);
+ const eventHashes=new Set(),eventImages=new Set();
+ for(const e of events){assert(e.img&&e.ialt&&e.local?.en?.ialt&&e.local?.zh?.ialt,`${page}: event photo and localized alt: ${e.title}`);const image=path.join(base,'assets/photo',e.img+'.jpg');assert(fs.existsSync(image),`${page}: missing event image ${e.img}`);assert(!eventImages.has(e.img),`${page}: repeated event image ${e.img}`);eventImages.add(e.img);eventHashes.add(crypto.createHash('sha256').update(fs.readFileSync(image)).digest('hex'));if(e.imageKind==='ai')assert(html.includes("e.imageKind==='ai'?labels.illustration:labels.archive"));}
+ assert.equal(eventHashes.size,events.length,`${page}: event photo file hashes unique`);
  const dishes=[...html.matchAll(/<img class="dish-photo" src="([^"]+)" alt="([^"]+)"/g)];
  assert.equal(dishes.length,8,`${page}: eight static dish photos`);
  const hashes=new Set();for(const m of dishes){assert(m[2].length>=(page.startsWith('cn/')?5:9),`${page}: descriptive food alt`);const file=path.join(base,m[1].slice(1));assert(fs.existsSync(file),`${page}: food photo ${m[1]}`);hashes.add(crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex'));}
