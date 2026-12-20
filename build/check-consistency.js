@@ -8,6 +8,9 @@ const expectedVisaYear='2028', fares={bus:5250,svp:6300,svpBus:6405,busSvp:5145}
 const pages=['index.html','en/index.html','cn/index.html'];
 for(const page of pages){
  const html=read(page),blocks=[];
+ assert(!/<form\b[^>]*coop|coop-form|formEndpoint|ilab-form\.79638134017z\.workers\.dev|Заявка идёт через сервисы за пределами России|俄罗斯境外的服务|services outside Russia/i.test(html),page+': contact-only feedback');
+ assert(/<a class="btn btn-primary coop-contact-link" href="https:\/\/t\.me\/evgen_isch"/.test(html),page+': personal Telegram link');
+ assert(html.includes("form-action 'none'"),page+': no form submission');
  for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)){
   if(m[1].includes('application/ld+json'))blocks.push(JSON.parse(m[2]));else if(!m[1].includes('src='))new vm.Script(m[2],{filename:page});
  }
@@ -53,4 +56,5 @@ for(const [slug,img] of [['medical-tourism-heihe','medical-heihe-illustration'],
  assert(fs.existsSync(path.join(base,'assets/photo',img+'.jpg')),`${file}: image file`);
 }
 assert(read('llms.txt').includes(`31.12.${expectedVisaYear}`));
-console.log('PASS dictionaries, language builder, sitemap, llms.txt');
+assert(!/за пределами России|Cloudflare Workers|Форма отправляет заявку/.test(read('privacy.html')));assert(read('privacy.html').includes('https://t.me/evgen_isch'));assert(!/На странице есть форма «Сотрудничество»/.test(read('llms.txt')));
+console.log('PASS dictionaries, language builder, sitemap, llms.txt, contact-only feedback');
