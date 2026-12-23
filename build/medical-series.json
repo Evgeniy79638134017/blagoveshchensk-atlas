@@ -1,0 +1,34 @@
+{
+  "medical_publications": [
+    {
+      "path": "/stati/medical-tourism-heihe.html",
+      "topic": "Медицинский хаб",
+      "date": "2026-12-19"
+    },
+    {
+      "path": "/stati/medicinskiy-turizm-v-heihe.html",
+      "topic": "Обзор медицинского туризма",
+      "date": "2026-12-19"
+    },
+    {
+      "path": "/stati/stomatologiya-v-heihe.html",
+      "topic": "Стоматология: проверка учреждения и врача",
+      "date": "2026-12-19"
+    },
+    {
+      "path": "/stati/skolko-stoit-lechenie-zubov-v-heihe.html",
+      "topic": "Полная смета и сравнение стоимости",
+      "date": "2026-12-19"
+    },
+    {
+      "path": "/stati/checklist-lechenie-zubov-v-heihe.html",
+      "topic": "Общий чек-лист медицинской поездки",
+      "date": "2026-12-19"
+    },
+    {
+      "path": "/stati/medicinskie-dokumenty-heihe/",
+      "topic": "Получение копий медицинской документации, снимков, перевод и передача врачу после визита",
+      "date": "2026-12-23"
+    }
+  ]
+}
