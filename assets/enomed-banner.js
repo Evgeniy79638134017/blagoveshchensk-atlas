@@ -75,7 +75,7 @@
       if(meta.page==='medical-tourism-heihe'){
         for(const note of doc.querySelectorAll('.a-meta span')) if(note.textContent.trim()==='Без рекламы клиник и посредников')note.textContent='Редакционный материал; реклама обозначена отдельно';
       }
-      const send=goal=>{try{win.ym(ID,'reachGoal',goal,{enomed:{placement:meta.placement,page:meta.page}})}catch(e){/* analytics must not interrupt navigation */}};
+      const send=goal=>{try{win.ym(ID,'reachGoal',goal,{enomed:{event:goal===VIEW?'view':'click',placement:meta.placement,page:meta.page}})}catch(e){/* analytics must not interrupt navigation */}};
       track(root,a,win,doc,send);count++;
     }
     return count;
