@@ -37,5 +37,5 @@ hit(.7);doc.visibilityState='hidden';doc.visibilitychange();tick();assert.equal(
 doc.visibilityState='visible';doc.visibilitychange();hit(.5);tick();hit(1);tick();
 const link=slot.children[0].children[0];link.click();link.auxclick({button:1});link.auxclick({button:2});
 assert.deepEqual(goals.map(x=>x[2]),['enomed_banner_view','enomed_banner_click','enomed_banner_click']);
-for(const g of goals)assert.deepEqual(g,[111773809,'reachGoal',g[2],{enomed:{placement:'article_end',page:'new-heihe-med'}}]);
+for(const g of goals)assert.deepEqual(g,[111773809,'reachGoal',g[2],{enomed:{event:g[2]==='enomed_banner_view'?'view':'click',placement:'article_end',page:'new-heihe-med'}}]);
 console.log('PASS: disabled campaign, future article recognition, untouched general articles, idempotent placement, CSP, page UTM, 50%/1-second view, clicks, per-page event parameters');
