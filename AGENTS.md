@@ -1,0 +1,6 @@
+# Publishing articles on VisitBLG
+
+- For new articles about medical tourism in Heihe, keep the editorial category `<span class="eyebrow">Медицинский туризм</span>` in the article header (or explicitly set `<meta name="atlas-topic" content="medical-tourism-heihe">`). Register the article's canonical URL in sitemap.xml.
+- Before committing any article or regenerating the homepage, run `node build/place-enomed-slots.js --write`, then `node build/place-enomed-slots.js` and `node build/test-enomed-placement.js`. The script automatically adds a single hidden campaign slot at the end of qualifying medical articles and after the medical-tourism section of the Russian homepage. It leaves general articles untouched.
+- Maintain the single campaign configuration in `assets/enomed-banner.js`. Never enable it or supply creative without the issued ERID and approved creative. Do not add advertising markup inline in article content; it must be separate from editorial copy. The disabled component does not show an ad or make additional analytics requests.
+- After activation, verify the link, marking, mobile and desktop layouts, actual Metrika goal delivery, and that all intended pages have a single slot. Retain the existing site consistency checks.
