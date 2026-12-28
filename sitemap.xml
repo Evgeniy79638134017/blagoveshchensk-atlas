@@ -4,7 +4,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
       <loc>https://visitblg.ru/</loc>
-      <lastmod>2026-12-26</lastmod>
+      <lastmod>2026-12-28</lastmod>
       <changefreq>weekly</changefreq>
       <priority>1.0</priority>
       <xhtml:link rel="alternate" hreflang="ru" href="https://visitblg.ru/"/>
@@ -242,7 +242,7 @@
     </url>
     <url>
       <loc>https://visitblg.ru/en/</loc>
-      <lastmod>2026-12-26</lastmod>
+      <lastmod>2026-12-28</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="ru" href="https://visitblg.ru/"/>
@@ -480,7 +480,7 @@
     </url>
     <url>
       <loc>https://visitblg.ru/cn/</loc>
-      <lastmod>2026-12-26</lastmod>
+      <lastmod>2026-12-28</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="ru" href="https://visitblg.ru/"/>
@@ -718,9 +718,29 @@
     </url>
     <url>
       <loc>https://visitblg.ru/stati/</loc>
-      <lastmod>2026-12-26</lastmod>
+      <lastmod>2026-12-28</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.7</priority>
+    </url>
+    <url>
+      <loc>https://visitblg.ru/stati/dostupnaya-medicinskaya-poezdka-heihe/</loc>
+      <lastmod>2026-12-28</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/heihe-accessible-medical-trip-illustration.jpg</image:loc>
+        <image:title>Условный доступный вход в общественное здание, складная инвалидная коляска и дорожная сумка</image:title>
+      </image:image>
+    </url>
+    <url>
+      <loc>https://visitblg.ru/stati/kitayskiy-novyy-god-heihe/</loc>
+      <lastmod>2026-12-28</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/heihe-spring-festival-illustration.jpg</image:loc>
+        <image:title>Заснеженная улица северокитайского города в сумерках с красными фонарями</image:title>
+      </image:image>
     </url>
     <url>
       <loc>https://visitblg.ru/stati/heihe-gde-poest/</loc>
@@ -804,7 +824,7 @@
     </url>
     <url>
       <loc>https://visitblg.ru/stati/bilety-blagoveshchensk-heihe/</loc>
-      <lastmod>2026-12-19</lastmod>
+      <lastmod>2026-12-28</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
       <image:image>
@@ -814,7 +834,7 @@
     </url>
     <url>
       <loc>https://visitblg.ru/stati/heihe-zimoy/</loc>
-      <lastmod>2026-12-18</lastmod>
+      <lastmod>2026-12-28</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
       <image:image>
@@ -854,7 +874,7 @@
     </url>
     <url>
       <loc>https://visitblg.ru/stati/poezdka-v-heihe/</loc>
-      <lastmod>2026-12-26</lastmod>
+      <lastmod>2026-12-28</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
       <image:image>
@@ -874,7 +894,7 @@
     </url>
     <url>
       <loc>https://visitblg.ru/stati/medical-tourism-heihe.html</loc>
-      <lastmod>2026-12-26</lastmod>
+      <lastmod>2026-12-28</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
       <image:image>
