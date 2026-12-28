@@ -37,7 +37,7 @@ function makeEl(){return {dataset:{},children:[],append(...kids){this.children.p
 const slot=makeEl();slot.dataset={enomedSlot:'article_end',enomedPage:'new-heihe-med'};slot.hidden=true;
 const goals=[],timer=new Map(),doc={head:makeEl(),visibilityState:'visible',querySelectorAll(q){return q==='[data-enomed-slot]'?[slot]:[]},createElement:makeEl,createTextNode:x=>x,addEventListener(n,f){this[n]=f}};
 let ob,next=0;const win={location:{pathname:'/stati/new-heihe-med/',href:'https://visitblg.ru/stati/new-heihe-med/'},ym(...args){goals.push(args)},setTimeout(f,ms){assert.equal(ms,1000);timer.set(++next,f);return next},clearTimeout(c){timer.delete(c)},IntersectionObserver:class{constructor(cb){this.cb=cb;ob=this}observe(root){this.root=root}unobserve(){}disconnect(){}}};
-assert.equal(launch(win,doc,testCampaign),1);assert.equal(launch(win,doc,testCampaign),0);assert.equal(slot.hidden,false);assert.equal(goals.length,0);
+assert.equal(launch(win,doc,testCampaign),1);assert.equal(launch(win,doc,testCampaign),0);assert.equal(slot.hidden,false);assert.equal(slot.children[0].className,'atlas-enomed');assert.equal(goals.length,0);
 const hit=ratio=>ob.cb([{target:ob.root,isIntersecting:ratio>0,intersectionRatio:ratio}]);const tick=()=>{for(const [id,f]of [...timer]){timer.delete(id);f()}};
 hit(.49);tick();assert.equal(goals.length,0);hit(.7);hit(.2);tick();assert.equal(goals.length,0);
 hit(.7);doc.visibilityState='hidden';doc.visibilitychange();tick();assert.equal(goals.length,0);
@@ -45,4 +45,16 @@ doc.visibilityState='visible';doc.visibilitychange();hit(.5);tick();hit(1);tick(
 const link=slot.children[0].children[0];link.click();link.auxclick({button:1});link.auxclick({button:2});
 assert.deepEqual(goals.map(x=>x[2]),['enomed_banner_view','enomed_banner_click','enomed_banner_click']);
 for(const g of goals)assert.deepEqual(g,[111773809,'reachGoal',g[2],{enomed:{event:g[2]==='enomed_banner_view'?'view':'click',placement:'article_end',page:'new-heihe-med'}}]);
-console.log('PASS: disabled campaign, future article recognition, Heihe tourist and medical articles, untouched unrelated articles, idempotent placement, CSP, page UTM, 50%/1-second view, clicks, per-page event parameters');
+// The same approved creative gets the compact class only at the homepage slot.
+const homeSlot=makeEl();homeSlot.dataset={enomedSlot:'home',enomedPage:'homepage'};homeSlot.hidden=true;
+const homeDoc={...doc,head:makeEl(),querySelectorAll(q){return q==='[data-enomed-slot]'?[homeSlot]:[]}};
+const homeWin={...win,location:{pathname:'/',href:'https://visitblg.ru/'}};
+assert.equal(launch(homeWin,homeDoc,testCampaign),1);
+assert.equal(launch(homeWin,homeDoc,testCampaign),0);
+const root=homeSlot.children[0];assert.equal(root.className,'atlas-enomed atlas-enomed--home');
+assert.equal(new URL(root.children[0].href).searchParams.get('utm_content'),'homepage');
+assert.equal(root.children[1].children[0].className,'atlas-enomed__warning');
+assert.match(root.children[1].children[1].textContent,/Реклама/);
+assert.ok(homeDoc.head.children[0].textContent.includes('.atlas-enomed--home .atlas-enomed__content'));
+assert.ok(!homeSlot.hidden);
+console.log('PASS: compact homepage variant,  disabled campaign, future article recognition, Heihe tourist and medical articles, untouched unrelated articles, idempotent placement, CSP, page UTM, 50%/1-second view, clicks, per-page event parameters');
