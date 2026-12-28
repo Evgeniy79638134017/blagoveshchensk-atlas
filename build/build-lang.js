@@ -42,7 +42,7 @@ const LANGS = [
       description: "Heihe is across roughly 750 metres of water. Visa-free entry applies to Russian citizens travelling for eligible purposes, including tourism. Choose an operating crossing, and check both tickets and your budget in advance.",
       steps: [
         ["Check passport and entry conditions","Russian citizens with ordinary passports may enter China visa-free for up to 30 days for tourism, business, family or friend visits, exchanges and transit. The arrangement is extended through 31 December 2028 (Chinese Consulate General, 4 December 2026). For other purposes, including a trip specifically for planned medical treatment, ask the consulate about visa requirements in advance. Check passport validity and entry conditions."],
-        ["Pick an operating crossing","On 19 December, 2,625 ₽ one way; roughly 2 h 20 min including controls. The ticket office lists six departures in each direction, with different booking windows. Check the specific service and the time zone shown on the ticket. Fares observed on 19 December: 3,780 ₽ outbound and 2,520 ₽ return per passenger, before the online fee. Summer riverboats are a separate season and fare; check when navigation opens. The pontoon is being prepared for winter operation, expected in late December or early January after safety checks. A 15 December update described construction of the cable-car checkpoint; passenger opening and fares are not confirmed."],
+        ["Pick an operating crossing","Selected services on 28 December: 2,625 ₽ one way before online fees; roughly 2 h 20 min including controls as listed. Check availability, booking window and time zone. Selected services on 28 December: 3,780 ₽ outbound and 2,520 ₽ return per passenger before online fees. Buses replaced hovercraft on 26 December. Summer riverboats are a separate season. A 15 December update described construction of the cable-car checkpoint; passenger opening and fares are not confirmed."],
         ["Prepare payment","Confirm accepted payment methods before departure."],
         ["Mind the time difference","Heihe uses Beijing time, one hour behind Blagoveshchensk. Check the time zone for each departure on your ticket; do not assume all times use the same zone."]
       ]
@@ -60,7 +60,7 @@ const LANGS = [
       description: "黑河就在约750米宽的江面彼岸。俄罗斯公民符合规定目的（包括旅游）可免签入境。请选择已运营的过境方式，提前确认往返车票和预算。",
       steps: [
         ["确认护照及入境条件","持俄罗斯普通护照人员可因旅游、商务、探亲访友、交流和过境免签入境中国，停留不超过30天；政策延长至2028年12月31日（中国总领事馆2026年12月4日公告）。其他目的，包括专程计划性就医，请提前向领事部门确认签证要求及护照有效性、入境条件。"],
-        ["选择正在运营的过境方式","12月19日单程2625卢布，含边检预计约2小时20分。售票系统两方向各有六个班次，预售期限不同。请核实实际班次及车票时区。 12月19日票价页面显示：每人去程3780卢布、回程2520卢布，未含网络手续费。夏季游船为另一个运营季和票价，请在通航时确认。 浮桥正在为冬季运营做准备，预计通过安全检查后于12月底至1月初开通。12月15日索道消息涉及口岸建设，客运开通及票价均未确认。"],
+        ["选择正在运营的过境方式","12月28日部分班次显示：单程2625卢布，未含网络手续费；时刻表含边检约2小时20分。请核实余票、预售期和车票时区。 12月28日部分班次显示：每人去程3780卢布、回程2520卢布，未含网络手续费。12月26日起班车替代气垫船；夏季游船另行运营。 12月15日的索道消息涉及口岸建设；客运开通及票价尚未确认。"],
         ["提前准备付款","出发前确认可用的付款方式。"],
         ["注意时差","黑河使用北京时间，比布拉戈维申斯克晚一小时。请确认车票上每一班次的时区，不要自行假定所有时刻均用同一时区。"]
       ]

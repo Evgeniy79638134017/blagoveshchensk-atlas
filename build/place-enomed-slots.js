@@ -1,6 +1,8 @@
 'use strict';
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const HUB = 'stati/medical-tourism-heihe.html';
+// Mixed-city seasonal guide includes substantial actual China trip planning.
+const MIXED_GUIDES = new Set(['stati/kogda-ehat-v-blagoveshchensk/index.html']);
 const START = '<!-- ENOMED:SLOT:START -->', END = '<!-- ENOMED:SLOT:END -->';
 const HOME_ANCHOR = '<!-- MEDICAL:END -->';
 const SCRIPT = '/assets/enomed-banner.js';
@@ -12,8 +14,12 @@ function classify(file, html) {
   if (file === 'stati/index.html') return null;
   if (!/^stati\/[a-z0-9-]+(?:\/index\.html|\.html)$/.test(file)) return null;
   const eyebrow = html.match(/<span\s+class=["']eyebrow["'][^>]*>\s*([^<]+)/i)?.[1] || '';
-  return file === HUB || /медицинский туризм|медицинск[а-яё]* поездк/i.test(eyebrow) ||
-    /<meta\s+name=["']atlas-topic["']\s+content=["']medical-tourism-heihe["']\s*\/?\s*>/i.test(html) ? 'article_end' : null;
+  const title = html.match(/<title[^>]*>([^<]+)/i)?.[1] || '';
+  const h1 = (html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || '').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ');
+  const explicitlyHeihe = /<meta\s+name=["']atlas-topic["']\s+content=["'](?:medical-tourism-heihe|heihe-travel|china-travel)["']\s*\/?\s*>/i.test(html);
+  const mainTopic = /(?:Х[эе]йх[эе]|\bHeihe\b|(?:поездк[а-яё]*|путешеств[а-яё]*|границ[а-яё]*|виз[а-яё]*|документ[а-яё]*|маршрут[а-яё]*|китайск[а-яё]* Новый год)[^.!?]{0,60}(?:Кита[йяюем]|КНР))/i;
+  return file === HUB || MIXED_GUIDES.has(file) || explicitlyHeihe ||
+    mainTopic.test(title) || mainTopic.test(h1) || /медицинский туризм|медицинск[а-яё]* поездк/i.test(eyebrow) ? 'article_end' : null;
 }
 
 function slug(file) {
@@ -44,7 +50,7 @@ function analyticsPolicy(html) {
 }
 function patch(file,html) {
   const placement=classify(file,html);
-  if(!placement) { assert(!html.includes(START),file+': unexpected medical banner slot'); return html; }
+  if(!placement) { assert(!html.includes(START),file+': unexpected Heihe banner slot'); return html; }
   const starts=html.split(START).length-1, ends=html.split(END).length-1;
   assert.equal(starts,ends,file+': broken markers');
   assert(starts<=1,file+': duplicate slots');
@@ -72,6 +78,6 @@ function run(root,write=false) {
 }
 if(require.main===module) {
   const results=run(path.resolve(__dirname,'..'),process.argv.includes('--write'));
-  console.log('Enomed slots: '+results.length+' (home + '+(results.length-1)+' medical articles)');for(const r of results) console.log(r.placement+' '+r.file);
+  console.log('Enomed slots: '+results.length+' (home + '+(results.length-1)+' Heihe-related articles)');for(const r of results) console.log(r.placement+' '+r.file);
 }
 module.exports={pageList,classify,slug,patch,run};

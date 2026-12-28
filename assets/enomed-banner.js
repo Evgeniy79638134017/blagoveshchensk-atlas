@@ -1,18 +1,27 @@
-/* Амур Атлас: one shared campaign; deliberately inactive until an issued ERID
-   and the approved creative are supplied. No ad markup or extra analytics
-   requests are produced in the disabled state. */
+/* Амур Атлас: approved visual kept as a draft. Activation requires verified
+   advertiser/offer information, issued ERID and compliant marking. Disabled
+   state adds no ad markup or analytics. Source image is a generated illustration;
+   only its right-hand picture region is shown by CSS, main text is live HTML. */
 (function () {
   'use strict';
-  const CAMPAIGN = Object.freeze({enabled:false,erid:'',creative:null});
+  const CAMPAIGN = Object.freeze({enabled:false,erid:'',creative:Object.freeze({
+    verified:false, advertiser:'',
+    headline:'Лечение зубов в Хэйхэ',
+    offer:'Весь спектр стоматологических услуг',
+    cta:'Узнать подробности',
+    warning:'Имеются противопоказания. Необходима консультация специалиста.',
+    image:'/assets/enomed-heihe-approved.webp',
+    imageAlt:'ИИ-иллюстрация: улыбающаяся женщина на китайской улице, не фотография пациентки'
+  })});
   const ID = 111773809, VIEW = 'enomed_banner_view', CLICK = 'enomed_banner_click';
   const HOST = 'https://eno-med.ru/';
-  const CSS = '.atlas-enomed{box-sizing:border-box;width:min(calc(100% - 32px),1100px);margin:28px auto;border:1px solid #d7e3e7;border-radius:20px;overflow:hidden;background:#eef6f6;color:#163e42;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 12px 32px #193e4714}.atlas-enomed *{box-sizing:border-box}.atlas-enomed__link{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);min-height:260px;text-decoration:none!important;color:inherit!important}.atlas-enomed__link:focus-visible{outline:3px solid #076a68;outline-offset:-5px}.atlas-enomed__content{padding:27px 28px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:9px}.atlas-enomed__mark{font-size:12px;font-weight:600;color:#466d71;overflow-wrap:anywhere}.atlas-enomed__title{font-size:clamp(26px,3.4vw,40px);font-weight:800;line-height:1.13;letter-spacing:-.034em;color:#103c40;margin:0}.atlas-enomed__offer{font-size:clamp(17px,2.05vw,24px);font-weight:750;line-height:1.25;color:#096664;margin:0}.atlas-enomed__details{font-size:14px;line-height:1.5;color:#385b60;margin:0}.atlas-enomed__cta{margin-top:7px;padding:12px 18px;background:#076a68;color:white;border-radius:10px;font-weight:750}.atlas-enomed__link:hover .atlas-enomed__cta{background:#004b49}.atlas-enomed__art{min-height:100%;position:relative;overflow:hidden;display:grid;place-items:center;text-align:center;padding:24px;background:linear-gradient(140deg,#dceceb,#bcd9d6);color:#145a59;font-size:clamp(38px,5vw,64px);font-weight:750;letter-spacing:-.065em;line-height:1.08}.atlas-enomed__art img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;object-position:center 46%}.atlas-enomed__foot{background:#fff;border-top:1px solid #d7e3e7;color:#395659;padding:10px 19px 13px;font-size:12px;line-height:1.5}.atlas-enomed__warning{display:block;font-weight:700;color:#233f43;margin-bottom:3px;min-height:25px}@media(max-width:620px){.atlas-enomed{width:100%;margin:20px auto;border-radius:14px}.atlas-enomed__link{min-height:0;grid-template-columns:1fr}.atlas-enomed__content{padding:18px;gap:8px}.atlas-enomed__art{height:152px;min-height:0;grid-row:1}.atlas-enomed__title{font-size:28px}.atlas-enomed__offer{font-size:19px}.atlas-enomed__foot{padding:10px 13px;font-size:12px}}';
+  const CSS = ".atlas-enomed{box-sizing:border-box;width:min(calc(100% - 32px),1100px);margin:28px auto;border:1px solid #d7e3db;border-radius:22px;overflow:hidden;background:#f4f1df;color:#153b31;font:15px/1.5 system-ui,-apple-system,\"Segoe UI\",sans-serif}.atlas-enomed *{box-sizing:border-box}.atlas-enomed__link{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);text-decoration:none!important;color:inherit!important;background:linear-gradient(115deg,#fdf5e4,#e2eddf)}.atlas-enomed__link:focus-visible{outline:3px solid #076a68;outline-offset:-5px}.atlas-enomed__content{padding:clamp(20px,3.5vw,40px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:12px}.atlas-enomed__title{font-family:Georgia,serif;font-size:clamp(27px,4.1vw,48px);font-weight:700;line-height:1.08;letter-spacing:-.035em;color:#153b31;margin:0}.atlas-enomed__offer{font-size:clamp(17px,2.05vw,22px);line-height:1.35;color:#153b31;margin:0}.atlas-enomed__cta{margin-top:5px;padding:11px 20px;background:#07584f;color:white;border-radius:999px;font-weight:750;line-height:1.4}.atlas-enomed__link:hover .atlas-enomed__cta{background:#00463f}.atlas-enomed__art{position:relative;overflow:hidden;aspect-ratio:1.65;min-width:0;min-height:100%;background:#e0e9da}.atlas-enomed__art img{position:absolute;display:block;max-width:none;width:200%;height:114.4%;right:0;top:0;object-fit:fill}.atlas-enomed__foot{background:#f7f7ef;border-top:1px solid #d7e3db;color:#153b31;padding:12px 19px;font-size:13px;line-height:1.4}.atlas-enomed__warning{display:block;font-weight:600;margin-bottom:7px;min-height:28px;font-size:14px}.atlas-enomed__mark{display:block;overflow-wrap:anywhere;font-size:12px;line-height:1.5;font-weight:600;color:#284d43}@media(max-width:620px){.atlas-enomed{width:100%;margin:20px auto;border-radius:14px}.atlas-enomed__link{grid-template-columns:1fr}.atlas-enomed__content{padding:20px;gap:9px}.atlas-enomed__art{grid-row:1;min-height:0;aspect-ratio:1.65}.atlas-enomed__title{font-size:30px}.atlas-enomed__offer{font-size:18px}.atlas-enomed__foot{padding:12px 14px}}";
 
   function valid(camp) {
     if(camp?.enabled!==true || !/^[A-Za-z0-9_-]{5,100}$/.test(camp.erid||'')) return false;
     const c=camp.creative;
-    return !!c && ['advertiser','headline','offer','details','cta','warning','qualification'].every(key=>typeof c[key]==='string'&&c[key].trim()) &&
-      (!c.image || /^\/assets\/[A-Za-z0-9_./-]+\.(jpeg|jpg|webp|png)$/i.test(c.image)&&!c.image.includes('..')&&typeof c.imageAlt==='string');
+    return !!c && c.verified===true && ['advertiser','headline','offer','cta','warning','image','imageAlt'].every(key=>typeof c[key]==='string'&&c[key].trim()) &&
+      /^\/assets\/[A-Za-z0-9_./-]+\.(jpeg|jpg|webp|png)$/i.test(c.image)&&!c.image.includes('..');
   }
   function destination(erid,placement,page) {
     const u=new URL(HOST);
@@ -62,13 +71,12 @@
       const root=el('aside','atlas-enomed');root.setAttribute('aria-label','Партнёрское предложение');
       const a=el('a','atlas-enomed__link');a.href=destination(camp.erid,meta.placement,meta.page);a.target='_blank';a.rel='sponsored noopener';
       const content=el('div','atlas-enomed__content');
-      content.append(el('span','atlas-enomed__mark','Реклама · '+c.advertiser+' · erid: '+camp.erid),
-        el('p','atlas-enomed__title',c.headline),el('p','atlas-enomed__offer',c.offer),
-        el('p','atlas-enomed__details',c.details),el('span','atlas-enomed__cta',c.cta+' →'));
-      const art=el('div','atlas-enomed__art',c.brand||c.advertiser);
+      content.append(el('p','atlas-enomed__title',c.headline),el('p','atlas-enomed__offer',c.offer),
+        el('span','atlas-enomed__cta',c.cta+' →'));
+      const art=el('div','atlas-enomed__art');
       if(c.image){art.textContent='';const img=doc.createElement('img');img.src=c.image;img.alt=c.imageAlt;img.loading='lazy';img.decoding='async';art.append(img)}
       a.append(content,art);
-      const foot=el('div','atlas-enomed__foot');foot.append(el('span','atlas-enomed__warning',c.warning),doc.createTextNode(c.qualification));
+      const foot=el('div','atlas-enomed__foot');foot.append(el('span','atlas-enomed__warning',c.warning),el('span','atlas-enomed__mark','Реклама · '+c.advertiser+' · erid: '+camp.erid));
       root.append(a,foot);
       if(count===0){const style=doc.createElement('style');style.textContent=CSS;doc.head.append(style);metrika(win,doc)}
       slot.append(root);slot.hidden=false;slot.removeAttribute('aria-hidden');slot.dataset.enomedMounted='yes';
