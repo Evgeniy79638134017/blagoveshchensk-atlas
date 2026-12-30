@@ -4,7 +4,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
       <loc>https://visitblg.ru/</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>weekly</changefreq>
       <priority>1.0</priority>
       <xhtml:link rel="alternate" hreflang="ru" href="https://visitblg.ru/"/>
@@ -242,7 +242,7 @@
     </url>
     <url>
       <loc>https://visitblg.ru/en/</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="ru" href="https://visitblg.ru/"/>
@@ -480,7 +480,7 @@
     </url>
     <url>
       <loc>https://visitblg.ru/cn/</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="ru" href="https://visitblg.ru/"/>
@@ -718,9 +718,29 @@
     </url>
     <url>
       <loc>https://visitblg.ru/stati/</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.7</priority>
+    </url>
+    <url>
+      <loc>https://visitblg.ru/stati/lekarstva-pered-poezdkoy-v-heihe/</loc>
+      <lastmod>2026-12-30</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/heihe-medication-list-illustration.jpg</image:loc>
+        <image:title>Пустые упаковки без названий, блокнот и ручка для составления списка лекарств</image:title>
+      </image:image>
+    </url>
+    <url>
+      <loc>https://visitblg.ru/stati/udalianchi-iz-heihe/</loc>
+      <lastmod>2026-12-30</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/wudalianchi-volcanic-landscape-illustration.jpg</image:loc>
+        <image:title>Условный заснеженный ландшафт с чёрной застывшей лавой, озером и вулканическим конусом</image:title>
+      </image:image>
     </url>
     <url>
       <loc>https://visitblg.ru/stati/analizy-v-heihe/</loc>
@@ -894,7 +914,7 @@
     </url>
     <url>
       <loc>https://visitblg.ru/stati/poezdka-v-heihe/</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
       <image:image>
@@ -914,7 +934,7 @@
     </url>
     <url>
       <loc>https://visitblg.ru/stati/medical-tourism-heihe.html</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
       <image:image>
