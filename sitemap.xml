@@ -4,7 +4,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
       <loc>https://visitblg.ru/</loc>
-      <lastmod>2026-12-30</lastmod>
+      <lastmod>2026-12-31</lastmod>
       <changefreq>weekly</changefreq>
       <priority>1.0</priority>
       <xhtml:link rel="alternate" hreflang="ru" href="https://visitblg.ru/"/>
@@ -242,7 +242,7 @@
     </url>
     <url>
       <loc>https://visitblg.ru/en/</loc>
-      <lastmod>2026-12-30</lastmod>
+      <lastmod>2026-12-31</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="ru" href="https://visitblg.ru/"/>
@@ -480,7 +480,7 @@
     </url>
     <url>
       <loc>https://visitblg.ru/cn/</loc>
-      <lastmod>2026-12-30</lastmod>
+      <lastmod>2026-12-31</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="ru" href="https://visitblg.ru/"/>
@@ -718,9 +718,29 @@
     </url>
     <url>
       <loc>https://visitblg.ru/stati/</loc>
-      <lastmod>2026-12-30</lastmod>
+      <lastmod>2026-12-31</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.7</priority>
+    </url>
+    <url>
+      <loc>https://visitblg.ru/stati/harbin-iz-blagoveshchenska/</loc>
+      <lastmod>2026-12-31</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/harbin-rail-travel-illustration.jpg</image:loc>
+        <image:title>Условный зимний железнодорожный перрон и пассажирский поезд на фоне города</image:title>
+      </image:image>
+    </url>
+    <url>
+      <loc>https://visitblg.ru/stati/vtoroe-mnenie-v-heihe/</loc>
+      <lastmod>2026-12-31</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+      <image:image>
+        <image:loc>https://visitblg.ru/assets/photo/heihe-second-opinion-illustration.jpg</image:loc>
+        <image:title>Две папки без персональных данных и лист с пустыми отметками для обсуждения медицинских заключений</image:title>
+      </image:image>
     </url>
     <url>
       <loc>https://visitblg.ru/stati/lekarstva-pered-poezdkoy-v-heihe/</loc>
@@ -914,7 +934,7 @@
     </url>
     <url>
       <loc>https://visitblg.ru/stati/poezdka-v-heihe/</loc>
-      <lastmod>2026-12-30</lastmod>
+      <lastmod>2026-12-31</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
       <image:image>
@@ -934,7 +954,7 @@
     </url>
     <url>
       <loc>https://visitblg.ru/stati/medical-tourism-heihe.html</loc>
-      <lastmod>2026-12-30</lastmod>
+      <lastmod>2026-12-31</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
       <image:image>
